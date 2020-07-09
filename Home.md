@@ -1,6 +1,6 @@
 Welcome to the deus-ex-randomizer wiki!
 
-Key Randomization
+# Key Randomization
 
 If we look at the DuClare Chateau, we see the key is supposed to be on the 2nd floor, and the door goes down from the kitchen
 ![](https://i.imgur.com/6KOyqwA.png)
@@ -13,7 +13,7 @@ Here is a smarter method. We make sure we place the key closer to the original k
 ![](https://i.imgur.com/U1WuJKT.png)
 This no longer relies on the player's starting position, but it still allows some key locations in the cellar that shouldn't be allowed.
 
-Here is the method used in v1.0
+Here is the "Smart" method used in v1.0
 ![](https://i.imgur.com/2Pb6E4R.png)
 Here we calculate the distance on each axis independently. So we make sure that the key ends up closer to the original position than to the door, not the overall distance, but the X-distance, Y-distance, and Z-distance.
 
