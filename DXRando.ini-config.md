@@ -1,4 +1,4 @@
-default v1.4 DXRando.ini file: (usually located in `C:\Users\die4e\Documents\Deus Ex\System\DXRando.ini`)
+default v1.4 DXRando.ini file: (located in `Documents\Deus Ex\System\DXRando.ini`)
 ```
 [DeusEx.DXRFlags]
 config_version=4
