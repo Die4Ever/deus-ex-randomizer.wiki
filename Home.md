@@ -1,2 +1,5 @@
-Welcome to the deus-ex-randomizer wiki!
+Welcome to the Deus Ex Randomizer wiki!
 
+[[DXRando.ini config]]
+
+[[Key Randomization]]
