@@ -2,10 +2,10 @@ Look for object/class names [here](https://www.ign.com/wikis/deus-ex/PC_Cheats#E
 
 [DXRMemes](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DeusEx/Classes/DXRMemes.uc#L235) also has a lot of class names in it that you can try out in the config
 
-default v1.4 DXRando.ini file: (located in `Documents\Deus Ex\System\DXRando.ini`)
+default v1.4.2 DXRando.ini file: (located in `Documents\Deus Ex\System\DXRando.ini`)
 ```
 [DeusEx.DXRFlags]
-config_version=4
+config_version=10402
 
 [DeusEx.DXRando]
 modules_to_load[0]=DXRKeys
@@ -39,7 +39,7 @@ modules_to_load[27]=
 modules_to_load[28]=
 modules_to_load[29]=
 modules_to_load[30]=
-config_version=4
+config_version=10402
 
 [DeusEx.DXRActorsBase]
 skipactor_types[0]=BarrelAmbrosia
@@ -50,7 +50,7 @@ skipactor_types[4]=
 skipactor_types[5]=
 
 [DeusEx.DXRKeys]
-config_version=4
+config_version=10402
 
 [DeusEx.DXREnemies]
 chance_clone_nonhumans=70
@@ -128,7 +128,7 @@ randomenemies[29]=(Type="",chance=0)
 randomenemies[30]=(Type="",chance=0)
 randomenemies[31]=(Type="",chance=0)
 defaultOrders=Wandering
-config_version=4
+config_version=10402
 
 [DeusEx.DXRSkills]
 SkillCostMultipliers[0]=(Type="",Percent=100,minLevel=1,maxLevel=3)
@@ -147,13 +147,13 @@ SkillCostMultipliers[12]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[13]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[14]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[15]=(Type="",Percent=100,minLevel=1,maxLevel=3)
-config_version=4
+config_version=10402
 
 [DeusEx.DXRPasswords]
-config_version=4
+config_version=10402
 
 [DeusEx.DXRAugmentations]
-config_version=4
+config_version=10402
 
 [DeusEx.DXRSwapItems]
 swap_actors[0]=Engine.Inventory
@@ -172,7 +172,7 @@ swap_actors[12]=
 swap_actors[13]=
 swap_actors[14]=
 swap_actors[15]=
-config_version=4
+config_version=10402
 
 [DeusEx.DXRReduceItems]
 mission_scaling[0]=100
@@ -255,10 +255,10 @@ max_ammo[12]=(Type="",Percent=0)
 max_ammo[13]=(Type="",Percent=0)
 max_ammo[14]=(Type="",Percent=0)
 max_ammo[15]=(Type="",Percent=0)
-config_version=4
+config_version=10402
 
 [DeusEx.DXRNames]
-config_version=4
+config_version=10402
 
 [DeusEx.DXRFixup]
 DecorationsOverwrites[0]=(Type="CrateUnbreakableLarge",bInvincible=False,HitPoints=2000,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
@@ -277,13 +277,14 @@ DecorationsOverwrites[12]=(Type="",bInvincible=False,HitPoints=0,minDamageThresh
 DecorationsOverwrites[13]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[14]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[15]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
-config_version=4
+config_version=10402
 
 [DeusEx.DXRAutosave]
-config_version=4
+save_delay=1.500000
+config_version=10402
 
 [DeusEx.DXRMemes]
-config_version=4
+config_version=10402
 
 [DeusEx.DXREntranceRando]
 BannedConnections[0]=(map_a="02_NYC_BatteryPark",map_b="02_NYC_Underground")
@@ -318,10 +319,10 @@ BannedConnections[28]=(map_a="",map_b="")
 BannedConnections[29]=(map_a="",map_b="")
 BannedConnections[30]=(map_a="",map_b="")
 BannedConnections[31]=(map_a="",map_b="")
-config_version=4
+config_version=10402
 
 [DeusEx.DXRHordeMode]
-time_between_waves=95
+time_between_waves=65
 time_before_damage=180
 damage_timer=10
 time_before_teleport_enemies=3
@@ -333,6 +334,38 @@ items_per_wave=25
 difficulty_per_wave=1.500000
 difficulty_first_wave=2.000000
 wine_bottles_per_enemy=2
+default_orders=Attacking
+default_order_tag=None
+map_name=11_PARIS_CATHEDRAL
+remove_objects[0]=MapExit
+remove_objects[1]=ScriptedPawn
+remove_objects[2]=DataLinkTrigger
+remove_objects[3]=MapExit
+remove_objects[4]=Teleporter
+remove_objects[5]=SecurityCamera
+remove_objects[6]=AutoTurret
+remove_objects[7]=None
+remove_objects[8]=None
+remove_objects[9]=None
+remove_objects[10]=None
+remove_objects[11]=None
+unlock_doors[0]=DeusExMover19
+unlock_doors[1]=None
+unlock_doors[2]=None
+unlock_doors[3]=None
+unlock_doors[4]=None
+unlock_doors[5]=None
+unlock_doors[6]=None
+unlock_doors[7]=None
+lock_doors[0]=BreakableGlass0
+lock_doors[1]=BreakableGlass1
+lock_doors[2]=BreakableGlass2
+lock_doors[3]=BreakableGlass3
+lock_doors[4]=DeusExMover8
+lock_doors[5]=DeusExMover9
+lock_doors[6]=DeusExMover17
+lock_doors[7]=None
+starting_location=(X=-3811.785156,Y=2170.053223,Z=-774.903442)
 enemies[0]=(Type="Terrorist",Difficulty=1.000000,minWave=1,maxWave=99999,chance=10)
 enemies[1]=(Type="UNATCOTroop",Difficulty=1.000000,minWave=1,maxWave=99999,chance=10)
 enemies[2]=(Type="ThugMale",Difficulty=1.000000,minWave=1,maxWave=99999,chance=10)
@@ -365,13 +398,13 @@ enemies[28]=(Type="",Difficulty=1.000000,minWave=1,maxWave=99999,chance=0)
 enemies[29]=(Type="",Difficulty=1.000000,minWave=1,maxWave=99999,chance=0)
 enemies[30]=(Type="",Difficulty=1.000000,minWave=1,maxWave=99999,chance=0)
 enemies[31]=(Type="",Difficulty=1.000000,minWave=1,maxWave=99999,chance=0)
-Items[0]=(Type="BioelectricCell",chance=10)
+Items[0]=(Type="BioelectricCell",chance=6)
 Items[1]=(Type="CrateExplosiveSmall",chance=9)
 Items[2]=(Type="Barrel1",chance=10)
-Items[3]=(Type="WeaponGasGrenade",chance=6)
-Items[4]=(Type="WeaponLAM",chance=6)
-Items[5]=(Type="WeaponEMPGrenade",chance=6)
-Items[6]=(Type="WeaponNanoVirusGrenade",chance=6)
+Items[3]=(Type="WeaponGasGrenade",chance=7)
+Items[4]=(Type="WeaponLAM",chance=7)
+Items[5]=(Type="WeaponEMPGrenade",chance=7)
+Items[6]=(Type="WeaponNanoVirusGrenade",chance=7)
 Items[7]=(Type="FireExtinguisher",chance=6)
 Items[8]=(Type="Ammo10mm",chance=7)
 Items[9]=(Type="Ammo762mm",chance=7)
@@ -397,25 +430,22 @@ Items[28]=(Type="",chance=0)
 Items[29]=(Type="",chance=0)
 Items[30]=(Type="",chance=0)
 Items[31]=(Type="",chance=0)
-config_version=4
+config_version=10402
 
 [DeusEx.DXRKillBobPage]
 BobPageClass=BobPage
 minDistance=5000.000000
 endgamemap=99_Endgame4.dx
-config_version=4
+config_version=10402
 
 [DeusEx.DXREnemyRespawn]
-config_version=4
-
-[DeusEx.DXRMenuSetupRando]
-config_version=4
-num_rows=12
-num_cols=4
-col_width_even=140
-col_width_odd=160
-row_height=20
-padding_width=20
-padding_height=10
-
+dont_respawn[0]=None
+dont_respawn[1]=None
+dont_respawn[2]=None
+dont_respawn[3]=None
+dont_respawn[4]=None
+dont_respawn[5]=None
+dont_respawn[6]=None
+dont_respawn[7]=None
+config_version=10402
 ```
