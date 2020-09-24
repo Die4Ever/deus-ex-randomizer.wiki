@@ -86,6 +86,8 @@ To prevent robots from respawning:
 dont_respawn[0]=Robot
 ```
 
+`[DeusEx.DXRHordeMode]` and `[DeusEx.DXREntranceRando]` also have interesting settings in them.
+
 # Default v1.4.3 DXRando.ini file
 
 (located in `Documents\Deus Ex\System\DXRando.ini`)
