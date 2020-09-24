@@ -86,7 +86,17 @@ To prevent robots from respawning:
 dont_respawn[0]=Robot
 ```
 
-`[DeusEx.DXRHordeMode]` and `[DeusEx.DXREntranceRando]` also have interesting settings in them.
+`[DeusEx.DXRHordeMode]` has some settings you can play with like the `enemies` list of enemy types, the `Items` list of what to spawn between waves. If you want to adjust the difficulty you can try changing settings like `time_between_waves`, `damage_timer` (lower number is more difficult), `skill_points_award`, `items_per_wave`, `difficulty_per_wave` which affects how many enemies are spawned in each wave, and `wine_bottles_per_enemy`.
+
+If you want to change the map that Horde Mode is played on, change `map_name`, and then you'll also want to change `starting_location` usually this will work:
+
+```
+starting_location=(X=0,Y=0,Z=0)
+```
+
+You'll also want to adjust the list of `lock_doors` (probably just set them all to `None`), and `unlock_doors` (probably just set them all to `None`).
+
+`[DeusEx.DXREntranceRando]` also has interesting settings to try to avoid soft-locks, I'm still working on the defaults for this.
 
 # Default v1.4.3 DXRando.ini file
 
