@@ -64,6 +64,28 @@ To reduce the maximum amount of 10mm ammo you can carry:
 max_ammo[0]=(Type="Ammo10mm",Percent=50)
 ```
 
+To make all the metal crates destructible:
+
+```
+[DeusEx.DXRFixup]
+DecorationsOverwrites[2]=(Type="CrateUnbreakableMed",bInvincible=False,HitPoints=200,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
+DecorationsOverwrites[3]=(Type="CrateUnbreakableSmall",bInvincible=False,HitPoints=200,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
+```
+
+To fix crashes with autosaving, try something like this:
+
+```
+[DeusEx.DXRAutosave]
+save_delay=3.000000
+```
+
+To prevent robots from respawning:
+
+```
+[DeusEx.DXREnemyRespawn]
+dont_respawn[0]=Robot
+```
+
 # Default v1.4.3 DXRando.ini file
 
 (located in `Documents\Deus Ex\System\DXRando.ini`)
