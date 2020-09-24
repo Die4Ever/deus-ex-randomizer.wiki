@@ -4,7 +4,70 @@ Look for object/class names [here](https://www.ign.com/wikis/deus-ex/PC_Cheats#E
 
 For an exhaustive list of object/class names, see [the Full List of Classes wiki page here](https://github.com/Die4Ever/deus-ex-randomizer/wiki/Full-List-of-Classes)
 
-default v1.4.3 DXRando.ini file: (located in `Documents\Deus Ex\System\DXRando.ini`)
+# Some Things to Try
+
+In the `[DeusEx.DXREnemies]` section, try this for adding random MIBs:
+
+`randomenemies[0]=(Type="MIB",chance=10)`
+
+To make the swimming skill much cheaper, try this:
+
+```
+[DeusEx.DXRSkills]
+SkillCostMultipliers[0]=(Type="SkillSwimming",Percent=10,minLevel=1,maxLevel=3)
+```
+
+To swap characters around each map:
+
+```
+[DeusEx.DXRSwapItems]
+swap_actors[2]=ScriptedPawn
+```
+
+For less items towards the end of the game:
+
+```
+[DeusEx.DXRReduceItems]
+mission_scaling[10]=50
+mission_scaling[11]=50
+mission_scaling[12]=50
+mission_scaling[13]=50
+mission_scaling[14]=50
+mission_scaling[15]=50
+```
+
+For less 10mm ammo:
+
+```
+[DeusEx.DXRReduceItems]
+ammo_reductions[0]=(Type="Ammo10mm",Percent=50)
+```
+
+For less crowbars:
+
+```
+[DeusEx.DXRReduceItems]
+reduce_items[0]=(Type="WeaponCrowbar",Percent=50)
+```
+
+To reduce how many medkits you can carry at once:
+
+```
+[DeusEx.DXRReduceItems]
+max_copies[0]=(Type="MedKit",Percent=50)
+```
+
+To reduce the maximum amount of 10mm ammo you can carry:
+
+```
+[DeusEx.DXRReduceItems]
+max_ammo[0]=(Type="Ammo10mm",Percent=50)
+```
+
+# Default v1.4.3 DXRando.ini file
+
+(located in `Documents\Deus Ex\System\DXRando.ini`)
+
 ```
 [DeusEx.DXRFlags]
 config_version=10403
