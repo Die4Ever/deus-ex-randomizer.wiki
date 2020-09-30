@@ -98,13 +98,13 @@ You'll also want to adjust the list of `lock_doors` (probably just set them all 
 
 `[DeusEx.DXREntranceRando]` also has interesting settings to try to avoid soft-locks, I'm still working on the defaults for this.
 
-# Default v1.4.3 DXRando.ini file
+# Default v1.4.4 DXRando.ini file
 
 (located in `Documents\Deus Ex\System\DXRando.ini`)
 
 ```
 [DeusEx.DXRFlags]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRando]
 modules_to_load[0]=DXRKeys
@@ -138,7 +138,7 @@ modules_to_load[27]=
 modules_to_load[28]=
 modules_to_load[29]=
 modules_to_load[30]=
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRActorsBase]
 skipactor_types[0]=BarrelAmbrosia
@@ -149,7 +149,7 @@ skipactor_types[4]=
 skipactor_types[5]=
 
 [DeusEx.DXRKeys]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXREnemies]
 chance_clone_nonhumans=70
@@ -227,7 +227,7 @@ randomenemies[29]=(Type="",chance=0)
 randomenemies[30]=(Type="",chance=0)
 randomenemies[31]=(Type="",chance=0)
 defaultOrders=Wandering
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRSkills]
 SkillCostMultipliers[0]=(Type="",Percent=100,minLevel=1,maxLevel=3)
@@ -246,13 +246,13 @@ SkillCostMultipliers[12]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[13]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[14]=(Type="",Percent=100,minLevel=1,maxLevel=3)
 SkillCostMultipliers[15]=(Type="",Percent=100,minLevel=1,maxLevel=3)
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRPasswords]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRAugmentations]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRSwapItems]
 swap_actors[0]=Engine.Inventory
@@ -271,7 +271,7 @@ swap_actors[12]=
 swap_actors[13]=
 swap_actors[14]=
 swap_actors[15]=
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRReduceItems]
 mission_scaling[0]=100
@@ -354,15 +354,15 @@ max_ammo[12]=(Type="",Percent=0)
 max_ammo[13]=(Type="",Percent=0)
 max_ammo[14]=(Type="",Percent=0)
 max_ammo[15]=(Type="",Percent=0)
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRNames]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRFixup]
 DecorationsOverwrites[0]=(Type="CrateUnbreakableLarge",bInvincible=False,HitPoints=2000,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
 DecorationsOverwrites[1]=(Type="BarrelFire",bInvincible=False,HitPoints=50,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
-DecorationsOverwrites[2]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
+DecorationsOverwrites[2]=(Type="Van",bInvincible=False,HitPoints=500,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=False)
 DecorationsOverwrites[3]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[4]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[5]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
@@ -376,18 +376,18 @@ DecorationsOverwrites[12]=(Type="",bInvincible=False,HitPoints=0,minDamageThresh
 DecorationsOverwrites[13]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[14]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[15]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRAutosave]
 save_delay=1.500000
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRMemes]
-config_version=10403
+config_version=10404
 
 [DeusEx.DXREntranceRando]
-BannedConnections[0]=(map_a="02_NYC_BatteryPark",map_b="02_NYC_Underground")
-BannedConnections[1]=(map_a="02_NYC_BatteryPark",map_b="02_NYC_Warehouse")
+BannedConnections[0]=(map_a="02_NYC_BATTERYPARK",map_b="02_NYC_UNDERGROUND")
+BannedConnections[1]=(map_a="02_NYC_BATTERYPARK",map_b="02_NYC_WAREHOUSE")
 BannedConnections[2]=(map_a="",map_b="")
 BannedConnections[3]=(map_a="",map_b="")
 BannedConnections[4]=(map_a="",map_b="")
@@ -418,7 +418,6 @@ BannedConnections[28]=(map_a="",map_b="")
 BannedConnections[29]=(map_a="",map_b="")
 BannedConnections[30]=(map_a="",map_b="")
 BannedConnections[31]=(map_a="",map_b="")
-min_connections_selfconnect=999
 dead_ends[0]=03_NYC_AIRFIELDHELIBASE#FROMOCEAN
 dead_ends[1]=
 dead_ends[2]=
@@ -451,7 +450,8 @@ dead_ends[28]=
 dead_ends[29]=
 dead_ends[30]=
 dead_ends[31]=
-config_version=10403
+min_connections_selfconnect=999
+config_version=10404
 
 [DeusEx.DXRHordeMode]
 time_between_waves=65
@@ -562,13 +562,13 @@ Items[28]=(Type="",chance=0)
 Items[29]=(Type="",chance=0)
 Items[30]=(Type="",chance=0)
 Items[31]=(Type="",chance=0)
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRKillBobPage]
 BobPageClass=BobPage
 minDistance=5000.000000
 endgamemap=99_Endgame4.dx
-config_version=10403
+config_version=10404
 
 [DeusEx.DXREnemyRespawn]
 dont_respawn[0]=None
@@ -579,10 +579,10 @@ dont_respawn[4]=None
 dont_respawn[5]=None
 dont_respawn[6]=None
 dont_respawn[7]=None
-config_version=10403
+config_version=10404
 
 [DeusEx.DXRMenuSetupRando]
-config_version=10403
+config_version=10404
 num_rows=12
 num_cols=4
 col_width_even=140
