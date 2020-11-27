@@ -17,6 +17,14 @@ To make the swimming skill much cheaper, try this:
 SkillCostMultipliers[0]=(Type="SkillSwimming",Percent=10,minLevel=1,maxLevel=3)
 ```
 
+You can also adjust the percent chances for banned skills and banned skill levels
+
+```
+[DeusEx.DXRSkills]
+banned_skill_chances=0
+banned_skill_level_chances=15
+```
+
 To swap characters around each map:
 
 ```
