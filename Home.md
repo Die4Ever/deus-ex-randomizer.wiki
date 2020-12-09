@@ -6,4 +6,4 @@ Welcome to the Deus Ex Randomizer wiki!
 
 [[Full List of Classes]]
 
-[[compiler]]
+[[compiler.py]]
