@@ -106,13 +106,13 @@ You'll also want to adjust the list of `lock_doors` (probably just set them all 
 
 `[DeusEx.DXREntranceRando]` also has interesting settings to try to avoid soft-locks, I'm still working on the defaults for this.
 
-# Default v1.4.9 DXRando.ini file
+# Default v1.5 DXRando.ini file
 
 (located in `Documents\Deus Ex\System\DXRando.ini`)
 
 ```
 [DeusEx.DXRFlags]
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRando]
 modules_to_load[0]=DXRMissions
@@ -134,9 +134,9 @@ modules_to_load[15]=DXRKillBobPage
 modules_to_load[16]=DXREnemyRespawn
 modules_to_load[17]=DXRBannedItems
 modules_to_load[18]=DXRWeapons
-modules_to_load[19]=
-modules_to_load[20]=
-modules_to_load[21]=
+modules_to_load[19]=DXRCrowdControl
+modules_to_load[20]=DXRMachines
+modules_to_load[21]=DXRTelemetry
 modules_to_load[22]=
 modules_to_load[23]=
 modules_to_load[24]=
@@ -146,7 +146,7 @@ modules_to_load[27]=
 modules_to_load[28]=
 modules_to_load[29]=
 modules_to_load[30]=
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRMissions]
 remove_actors[0]=(map_name="01_NYC_UNATCOISLAND",actor_name=OrdersTrigger2)
@@ -220,26 +220,26 @@ goals[35]=(map_name="09_NYC_GRAVEYARD",actor_name=TriggerLight0,group_radius=0.0
 goals[36]=(map_name="09_NYC_GRAVEYARD",actor_name=TriggerLight1,group_radius=0.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
 goals[37]=(map_name="09_NYC_GRAVEYARD",actor_name=TriggerLight2,group_radius=0.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
 goals[38]=(map_name="09_NYC_GRAVEYARD",actor_name=AmbientSoundTriggered0,group_radius=0.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[39]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover40,group_radius=80.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[40]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover16,group_radius=80.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[41]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover33,group_radius=80.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[42]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover31,group_radius=80.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[43]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover32,group_radius=80.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[44]=(map_name="11_PARIS_CATHEDRAL",actor_name=ComputerPersonal0,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[45]=(map_name="11_PARIS_CATHEDRAL",actor_name=GuntherHermann0,group_radius=1.000000,Physics=PHYS_Falling,move_with_previous=True,allow_vanilla=False)
-goals[46]=(map_name="11_PARIS_CATHEDRAL",actor_name=OrdersTrigger0,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[47]=(map_name="11_PARIS_CATHEDRAL",actor_name=GoalCompleteTrigger0,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[48]=(map_name="11_PARIS_CATHEDRAL",actor_name=SkillAwardTrigger3,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[49]=(map_name="11_PARIS_CATHEDRAL",actor_name=FlagTrigger2,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[50]=(map_name="11_PARIS_CATHEDRAL",actor_name=DataLinkTrigger8,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
-goals[51]=(map_name="12_VANDENBERG_CMD",actor_name=Keypad0,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[52]=(map_name="12_VANDENBERG_CMD",actor_name=Keypad1,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
-goals[53]=(map_name="14_OCEANLAB_SILO",actor_name=HowardStrong0,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=True)
-goals[54]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
-goals[55]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
-goals[56]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
-goals[57]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
-goals[58]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
+goals[39]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover40,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[40]=(map_name="09_NYC_SHIPBELOW",actor_name=ParticleGenerator10,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[41]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover16,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[42]=(map_name="09_NYC_SHIPBELOW",actor_name=ParticleGenerator4,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[43]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover33,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[44]=(map_name="09_NYC_SHIPBELOW",actor_name=ParticleGenerator7,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[45]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover31,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[46]=(map_name="09_NYC_SHIPBELOW",actor_name=ParticleGenerator5,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[47]=(map_name="09_NYC_SHIPBELOW",actor_name=DeusExMover32,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[48]=(map_name="09_NYC_SHIPBELOW",actor_name=ParticleGenerator6,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[49]=(map_name="11_PARIS_CATHEDRAL",actor_name=ComputerPersonal0,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[50]=(map_name="11_PARIS_CATHEDRAL",actor_name=GuntherHermann0,group_radius=1.000000,Physics=PHYS_Falling,move_with_previous=True,allow_vanilla=False)
+goals[51]=(map_name="11_PARIS_CATHEDRAL",actor_name=OrdersTrigger0,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[52]=(map_name="11_PARIS_CATHEDRAL",actor_name=GoalCompleteTrigger0,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[53]=(map_name="11_PARIS_CATHEDRAL",actor_name=SkillAwardTrigger3,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[54]=(map_name="11_PARIS_CATHEDRAL",actor_name=FlagTrigger2,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[55]=(map_name="11_PARIS_CATHEDRAL",actor_name=DataLinkTrigger8,group_radius=1.000000,Physics=PHYS_None,move_with_previous=True,allow_vanilla=False)
+goals[56]=(map_name="12_VANDENBERG_CMD",actor_name=Keypad0,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[57]=(map_name="12_VANDENBERG_CMD",actor_name=Keypad1,group_radius=0.000000,Physics=PHYS_None,move_with_previous=False,allow_vanilla=True)
+goals[58]=(map_name="14_OCEANLAB_SILO",actor_name=HowardStrong0,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=True)
 goals[59]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
 goals[60]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
 goals[61]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Falling,move_with_previous=False,allow_vanilla=False)
@@ -284,84 +284,84 @@ goals[99]=(map_name="",actor_name=None,group_radius=0.000000,Physics=PHYS_Fallin
 important_locations[0]=(map_name="01_NYC_UNATCOISLAND",Location=(X=-6348.445313,Y=1912.637207,Z=-111.428482),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
 important_locations[1]=(map_name="01_NYC_UNATCOISLAND",Location=(X=1297.173096,Y=-10257.972656,Z=-287.428131),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
 important_locations[2]=(map_name="01_NYC_UNATCOISLAND",Location=(X=6552.227539,Y=-3246.095703,Z=-447.438049),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[3]=(map_name="01_NYC_UNATCOISLAND",Location=(X=2321.717041,Y=-2045.296753,Z=-159.436096),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[4]=(map_name="01_NYC_UNATCOISLAND",Location=(X=-2407.206787,Y=205.915558,Z=-128.899979),Rotation=(Pitch=0,Yaw=30472,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[3]=(map_name="01_NYC_UNATCOISLAND",Location=(X=2127.692139,Y=-1774.869141,Z=-149.140366),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[4]=(map_name="01_NYC_UNATCOISLAND",Location=(X=-2407.206787,Y=205.915558,Z=-128.899979),Rotation=(Pitch=0,Yaw=30472,Roll=0),is_player_start=False,is_goal_position=True)
 important_locations[5]=(map_name="01_NYC_UNATCOISLAND",Location=(X=2931.230957,Y=27.495235,Z=2527.800049),Rotation=(Pitch=0,Yaw=14832,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[6]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4310.507813,Y=2237.952637,Z=189.843536),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[7]=(map_name="02_NYC_BATTERYPARK",Location=(X=353.434570,Y=-1123.060547,Z=-416.488281),Rotation=(Pitch=0,Yaw=16536,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[8]=(map_name="02_NYC_BATTERYPARK",Location=(X=650.060547,Y=-989.234863,Z=-178.095200),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[9]=(map_name="02_NYC_BATTERYPARK",Location=(X=58.725319,Y=-446.887207,Z=-416.899323),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[10]=(map_name="02_NYC_BATTERYPARK",Location=(X=-644.152161,Y=-676.281738,Z=-379.581146),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[11]=(map_name="02_NYC_BATTERYPARK",Location=(X=-444.113403,Y=-2055.208252,Z=-420.899750),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[12]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4993.205078,Y=1919.453003,Z=-73.239639),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[13]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4727.703613,Y=3116.336670,Z=-336.900604),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[14]=(map_name="03_NYC_BATTERYPARK",Location=(X=-4819.345215,Y=3478.138916,Z=-304.225006),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[15]=(map_name="03_NYC_BATTERYPARK",Location=(X=-2763.231689,Y=1370.594604,Z=369.799988),Rotation=(Pitch=0,Yaw=7272,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[16]=(map_name="03_NYC_BATTERYPARK",Location=(X=1082.374023,Y=1458.807617,Z=334.248260),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[17]=(map_name="03_NYC_BATTERYPARK",Location=(X=-4340.930664,Y=2332.365234,Z=244.506165),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[18]=(map_name="03_NYC_BATTERYPARK",Location=(X=-2968.101563,Y=-1407.404419,Z=334.242554),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
-important_locations[19]=(map_name="03_NYC_AIRFIELD",Location=(X=223.719452,Y=3689.905273,Z=15.100115),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[20]=(map_name="03_NYC_AIRFIELD",Location=(X=-2103.891113,Y=3689.706299,Z=15.091076),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[21]=(map_name="03_NYC_AIRFIELD",Location=(X=-2060.626465,Y=-2013.138672,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[22]=(map_name="03_NYC_AIRFIELD",Location=(X=729.454651,Y=-4151.924805,Z=15.079981),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[23]=(map_name="03_NYC_AIRFIELD",Location=(X=5215.076660,Y=-4134.674316,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[24]=(map_name="03_NYC_AIRFIELD",Location=(X=941.941895,Y=283.418152,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[25]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=975.220337,Y=1208.224854,Z=111.775002),Rotation=(Pitch=0,Yaw=43128,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[26]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-1248.503662,Y=-2870.117432,Z=109.675003),Rotation=(Pitch=0,Yaw=44456,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[27]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=1003.048767,Y=-2519.280762,Z=111.775002),Rotation=(Pitch=0,Yaw=13576,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[28]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-2978.629639,Y=-2281.836670,Z=415.774994),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[29]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-988.025696,Y=-3381.119385,Z=111.600235),Rotation=(Pitch=0,Yaw=-22608,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[30]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=2893.466064,Y=-4513.004395,Z=104.099274),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[31]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=1755.025391,Y=-847.637695,Z=382.144287),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[32]=(map_name="04_NYC_NSFHQ",Location=(X=-460.091187,Y=1011.083496,Z=551.367859),Rotation=(Pitch=0,Yaw=16672,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[33]=(map_name="04_NYC_NSFHQ",Location=(X=206.654617,Y=1340.000000,Z=311.652832),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[34]=(map_name="04_NYC_NSFHQ",Location=(X=381.117371,Y=-696.875671,Z=63.615902),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[35]=(map_name="04_NYC_NSFHQ",Location=(X=42.340145,Y=1104.667480,Z=73.610352),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[36]=(map_name="04_NYC_NSFHQ",Location=(X=1290.299927,Y=1385.000000,Z=-185.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[37]=(map_name="04_NYC_NSFHQ",Location=(X=-617.888855,Y=141.699875,Z=-208.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[38]=(map_name="05_NYC_UNATCOMJ12LAB",Location=(X=-8548.773438,Y=1074.370850,Z=-20.860909),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[39]=(map_name="05_NYC_UNATCOHQ",Location=(X=-2478.156738,Y=-1123.645874,Z=-16.399887),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[40]=(map_name="05_NYC_UNATCOHQ",Location=(X=121.921074,Y=287.711243,Z=39.599487),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[41]=(map_name="05_NYC_UNATCOHQ",Location=(X=261.019775,Y=-403.939575,Z=287.600586),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[42]=(map_name="05_NYC_UNATCOHQ",Location=(X=718.820068,Y=1411.137451,Z=287.598999),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[43]=(map_name="05_NYC_UNATCOHQ",Location=(X=-666.268066,Y=-460.813965,Z=463.598083),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[44]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-140.163544,Y=1705.130127,Z=-583.495483),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[45]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-1273.699951,Y=803.588745,Z=-792.499512),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[46]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-1712.699951,Y=-809.700012,Z=-744.500610),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[47]=(map_name="09_NYC_GRAVEYARD",Location=(X=-283.503448,Y=-787.867920,Z=-184.000000),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
-important_locations[48]=(map_name="09_NYC_GRAVEYARD",Location=(X=-766.879333,Y=501.505676,Z=-88.109619),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
-important_locations[49]=(map_name="09_NYC_GRAVEYARD",Location=(X=-1530.000000,Y=845.000000,Z=-107.000000),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
-important_locations[50]=(map_name="09_NYC_SHIPBELOW",Location=(X=-384.000000,Y=1024.000000,Z=-272.000000),Rotation=(Pitch=0,Yaw=49152,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[51]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3296.000000,Y=-1664.000000,Z=-112.000000),Rotation=(Pitch=0,Yaw=81920,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[52]=(map_name="09_NYC_SHIPBELOW",Location=(X=-2480.000000,Y=-448.000000,Z=-144.000000),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[53]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3952.000000,Y=768.000000,Z=-416.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[54]=(map_name="09_NYC_SHIPBELOW",Location=(X=-5664.000000,Y=-928.000000,Z=-432.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[55]=(map_name="09_NYC_SHIPBELOW",Location=(X=-4336.000000,Y=-150.000000,Z=-176.000000),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[56]=(map_name="09_NYC_SHIPBELOW",Location=(X=-5152.000000,Y=1536.000000,Z=-160.000000),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[57]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3072.000000,Y=64.000000,Z=816.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[58]=(map_name="09_NYC_SHIPBELOW",Location=(X=-320.000000,Y=-784.000000,Z=32.000000),Rotation=(Pitch=3800,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[59]=(map_name="11_PARIS_CATHEDRAL",Location=(X=2990.853516,Y=30.971684,Z=-392.498993),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[60]=(map_name="11_PARIS_CATHEDRAL",Location=(X=1860.275635,Y=-9.666374,Z=-371.286804),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[61]=(map_name="11_PARIS_CATHEDRAL",Location=(X=1511.325317,Y=-3204.465088,Z=-680.498413),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[62]=(map_name="11_PARIS_CATHEDRAL",Location=(X=3480.141602,Y=-3180.397949,Z=-704.496704),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[63]=(map_name="11_PARIS_CATHEDRAL",Location=(X=3527.593750,Y=-1992.829834,Z=-100.499969),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[64]=(map_name="12_VANDENBERG_CMD",Location=(X=1895.174561,Y=1405.394287,Z=-1656.404175),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[65]=(map_name="12_VANDENBERG_CMD",Location=(X=444.509338,Y=1503.229126,Z=-1415.007568),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[66]=(map_name="12_VANDENBERG_CMD",Location=(X=-288.769806,Y=1103.257813,Z=-1984.334717),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[67]=(map_name="12_VANDENBERG_CMD",Location=(X=-1276.664063,Y=1168.599854,Z=-1685.868042),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[68]=(map_name="12_VANDENBERG_CMD",Location=(X=657.233215,Y=2501.673096,Z=-908.798096),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[69]=(map_name="12_VANDENBERG_CMD",Location=(X=6750.350586,Y=7763.461426,Z=-3092.699951),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[70]=(map_name="12_VANDENBERG_CMD",Location=(X=-214.927200,Y=888.034485,Z=-2043.409302),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[71]=(map_name="12_VANDENBERG_CMD",Location=(X=-1879.828003,Y=1820.156006,Z=-1777.113892),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[72]=(map_name="14_OCEANLAB_SILO",Location=(X=-264.838135,Y=-6829.463379,Z=55.600639),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[73]=(map_name="14_OCEANLAB_SILO",Location=(X=-259.846710,Y=-6848.406250,Z=326.598969),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[74]=(map_name="14_OCEANLAB_SILO",Location=(X=-271.341187,Y=-6832.150391,Z=535.596741),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[75]=(map_name="14_OCEANLAB_SILO",Location=(X=-266.569397,Y=-6868.054199,Z=775.592590),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[76]=(map_name="15_AREA51_BUNKER",Location=(X=-1778.574707,Y=1741.028320,Z=-213.732849),Rotation=(Pitch=0,Yaw=-12416,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[77]=(map_name="15_AREA51_BUNKER",Location=(X=-493.825836,Y=3099.697510,Z=-512.897827),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[78]=(map_name="15_AREA51_BUNKER",Location=(X=1137.405762,Y=-2744.735107,Z=-135.899963),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
-important_locations[79]=(map_name="",Location=(X=0.000000,Y=0.000000,Z=0.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
-important_locations[80]=(map_name="",Location=(X=0.000000,Y=0.000000,Z=0.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[6]=(map_name="01_NYC_UNATCOISLAND",Location=(X=2980.058105,Y=-669.242554,Z=1056.577271),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[7]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4310.507813,Y=2237.952637,Z=189.843536),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[8]=(map_name="02_NYC_BATTERYPARK",Location=(X=353.434570,Y=-1123.060547,Z=-416.488281),Rotation=(Pitch=0,Yaw=16536,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[9]=(map_name="02_NYC_BATTERYPARK",Location=(X=650.060547,Y=-989.234863,Z=-178.095200),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[10]=(map_name="02_NYC_BATTERYPARK",Location=(X=58.725319,Y=-446.887207,Z=-416.899323),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[11]=(map_name="02_NYC_BATTERYPARK",Location=(X=-644.152161,Y=-676.281738,Z=-379.581146),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[12]=(map_name="02_NYC_BATTERYPARK",Location=(X=-444.113403,Y=-2055.208252,Z=-420.899750),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[13]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4993.205078,Y=1919.453003,Z=-73.239639),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[14]=(map_name="02_NYC_BATTERYPARK",Location=(X=-4727.703613,Y=3116.336670,Z=-336.900604),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[15]=(map_name="03_NYC_BATTERYPARK",Location=(X=-4819.345215,Y=3478.138916,Z=-304.225006),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[16]=(map_name="03_NYC_BATTERYPARK",Location=(X=-2763.231689,Y=1370.594604,Z=369.799988),Rotation=(Pitch=0,Yaw=7272,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[17]=(map_name="03_NYC_BATTERYPARK",Location=(X=1082.374023,Y=1458.807617,Z=334.248260),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[18]=(map_name="03_NYC_BATTERYPARK",Location=(X=-4340.930664,Y=2332.365234,Z=244.506165),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[19]=(map_name="03_NYC_BATTERYPARK",Location=(X=-2968.101563,Y=-1407.404419,Z=334.242554),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[20]=(map_name="03_NYC_BATTERYPARK",Location=(X=-1079.890625,Y=-3412.052002,Z=270.581390),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=True)
+important_locations[21]=(map_name="03_NYC_AIRFIELD",Location=(X=223.719452,Y=3689.905273,Z=15.100115),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[22]=(map_name="03_NYC_AIRFIELD",Location=(X=-2103.891113,Y=3689.706299,Z=15.091076),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[23]=(map_name="03_NYC_AIRFIELD",Location=(X=-2060.626465,Y=-2013.138672,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[24]=(map_name="03_NYC_AIRFIELD",Location=(X=729.454651,Y=-4151.924805,Z=15.079981),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[25]=(map_name="03_NYC_AIRFIELD",Location=(X=5215.076660,Y=-4134.674316,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[26]=(map_name="03_NYC_AIRFIELD",Location=(X=941.941895,Y=283.418152,Z=15.090023),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[27]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=941.022522,Y=1098.468140,Z=111.775002),Rotation=(Pitch=0,Yaw=43128,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[28]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-1250.199707,Y=-2800.906738,Z=109.675003),Rotation=(Pitch=0,Yaw=44456,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[29]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=1030.150635,Y=-2417.651611,Z=111.775002),Rotation=(Pitch=0,Yaw=13576,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[30]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-2978.763916,Y=-2397.429443,Z=415.774994),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[31]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=-1038.972412,Y=-3333.837646,Z=111.600235),Rotation=(Pitch=0,Yaw=-22608,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[32]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=2893.466064,Y=-4513.004395,Z=104.099274),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[33]=(map_name="03_NYC_BROOKLYNBRIDGESTATION",Location=(X=1755.025391,Y=-847.637695,Z=382.144287),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[34]=(map_name="04_NYC_NSFHQ",Location=(X=-460.091187,Y=1011.083496,Z=551.367859),Rotation=(Pitch=0,Yaw=16672,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[35]=(map_name="04_NYC_NSFHQ",Location=(X=206.654617,Y=1340.000000,Z=311.652832),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[36]=(map_name="04_NYC_NSFHQ",Location=(X=381.117371,Y=-696.875671,Z=63.615902),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[37]=(map_name="04_NYC_NSFHQ",Location=(X=42.340145,Y=1104.667480,Z=73.610352),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[38]=(map_name="04_NYC_NSFHQ",Location=(X=1290.299927,Y=1385.000000,Z=-185.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[39]=(map_name="04_NYC_NSFHQ",Location=(X=-617.888855,Y=141.699875,Z=-208.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[40]=(map_name="05_NYC_UNATCOMJ12LAB",Location=(X=-8548.773438,Y=1074.370850,Z=-20.860909),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[41]=(map_name="05_NYC_UNATCOHQ",Location=(X=-2478.156738,Y=-1123.645874,Z=-16.399887),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[42]=(map_name="05_NYC_UNATCOHQ",Location=(X=121.921074,Y=287.711243,Z=39.599487),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[43]=(map_name="05_NYC_UNATCOHQ",Location=(X=261.019775,Y=-403.939575,Z=287.600586),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[44]=(map_name="05_NYC_UNATCOHQ",Location=(X=718.820068,Y=1411.137451,Z=287.598999),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[45]=(map_name="05_NYC_UNATCOHQ",Location=(X=-666.268066,Y=-460.813965,Z=463.598083),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[46]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-140.163544,Y=1705.130127,Z=-583.495483),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[47]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-1273.699951,Y=803.588745,Z=-792.499512),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[48]=(map_name="06_HONGKONG_MJ12LAB",Location=(X=-1712.699951,Y=-809.700012,Z=-744.500610),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[49]=(map_name="09_NYC_GRAVEYARD",Location=(X=-283.503448,Y=-787.867920,Z=-184.000000),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
+important_locations[50]=(map_name="09_NYC_GRAVEYARD",Location=(X=-766.879333,Y=501.505676,Z=-88.109619),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
+important_locations[51]=(map_name="09_NYC_GRAVEYARD",Location=(X=-1530.000000,Y=845.000000,Z=-107.000000),Rotation=(Pitch=0,Yaw=0,Roll=-32768),is_player_start=False,is_goal_position=True)
+important_locations[52]=(map_name="09_NYC_SHIPBELOW",Location=(X=-384.000000,Y=1024.000000,Z=-272.000000),Rotation=(Pitch=0,Yaw=49152,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[53]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3296.000000,Y=-1664.000000,Z=-112.000000),Rotation=(Pitch=0,Yaw=81920,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[54]=(map_name="09_NYC_SHIPBELOW",Location=(X=-2480.000000,Y=-448.000000,Z=-144.000000),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[55]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3952.000000,Y=768.000000,Z=-416.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[56]=(map_name="09_NYC_SHIPBELOW",Location=(X=-5664.000000,Y=-928.000000,Z=-432.000000),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[57]=(map_name="09_NYC_SHIPBELOW",Location=(X=-4336.000000,Y=-150.000000,Z=-176.000000),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[58]=(map_name="09_NYC_SHIPBELOW",Location=(X=-5152.000000,Y=1536.000000,Z=-160.000000),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[59]=(map_name="09_NYC_SHIPBELOW",Location=(X=-3072.000000,Y=64.000000,Z=816.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[60]=(map_name="09_NYC_SHIPBELOW",Location=(X=-320.000000,Y=-784.000000,Z=32.000000),Rotation=(Pitch=3800,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[61]=(map_name="11_PARIS_CATHEDRAL",Location=(X=2990.853516,Y=30.971684,Z=-392.498993),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[62]=(map_name="11_PARIS_CATHEDRAL",Location=(X=1860.275635,Y=-9.666374,Z=-371.286804),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[63]=(map_name="11_PARIS_CATHEDRAL",Location=(X=1511.325317,Y=-3204.465088,Z=-680.498413),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[64]=(map_name="11_PARIS_CATHEDRAL",Location=(X=3480.141602,Y=-3180.397949,Z=-704.496704),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[65]=(map_name="11_PARIS_CATHEDRAL",Location=(X=3527.593750,Y=-1992.829834,Z=-100.499969),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[66]=(map_name="12_VANDENBERG_CMD",Location=(X=1895.174561,Y=1405.394287,Z=-1656.404175),Rotation=(Pitch=0,Yaw=32768,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[67]=(map_name="12_VANDENBERG_CMD",Location=(X=444.509338,Y=1503.229126,Z=-1415.007568),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[68]=(map_name="12_VANDENBERG_CMD",Location=(X=-288.769806,Y=1103.257813,Z=-1984.334717),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[69]=(map_name="12_VANDENBERG_CMD",Location=(X=-1276.664063,Y=1168.599854,Z=-1685.868042),Rotation=(Pitch=0,Yaw=16384,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[70]=(map_name="12_VANDENBERG_CMD",Location=(X=657.233215,Y=2501.673096,Z=-908.798096),Rotation=(Pitch=0,Yaw=-16384,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[71]=(map_name="12_VANDENBERG_CMD",Location=(X=6750.350586,Y=7763.461426,Z=-3092.699951),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[72]=(map_name="12_VANDENBERG_CMD",Location=(X=-214.927200,Y=888.034485,Z=-2043.409302),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[73]=(map_name="12_VANDENBERG_CMD",Location=(X=-1879.828003,Y=1820.156006,Z=-1777.113892),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[74]=(map_name="14_OCEANLAB_SILO",Location=(X=-264.838135,Y=-6829.463379,Z=55.600639),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[75]=(map_name="14_OCEANLAB_SILO",Location=(X=-259.846710,Y=-6848.406250,Z=326.598969),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[76]=(map_name="14_OCEANLAB_SILO",Location=(X=-271.341187,Y=-6832.150391,Z=535.596741),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[77]=(map_name="14_OCEANLAB_SILO",Location=(X=-266.569397,Y=-6868.054199,Z=775.592590),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
+important_locations[78]=(map_name="15_AREA51_BUNKER",Location=(X=-1778.574707,Y=1741.028320,Z=-213.732849),Rotation=(Pitch=0,Yaw=-12416,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[79]=(map_name="15_AREA51_BUNKER",Location=(X=-493.825836,Y=3099.697510,Z=-512.897827),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
+important_locations[80]=(map_name="15_AREA51_BUNKER",Location=(X=1137.405762,Y=-2744.735107,Z=-135.899963),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=True,is_goal_position=False)
 important_locations[81]=(map_name="",Location=(X=0.000000,Y=0.000000,Z=0.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
 important_locations[82]=(map_name="",Location=(X=0.000000,Y=0.000000,Z=0.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
 important_locations[83]=(map_name="",Location=(X=0.000000,Y=0.000000,Z=0.000000),Rotation=(Pitch=0,Yaw=0,Roll=0),is_player_start=False,is_goal_position=True)
@@ -426,7 +426,7 @@ randomitems[12]=(Type="",chance=0)
 randomitems[13]=(Type="",chance=0)
 randomitems[14]=(Type="",chance=0)
 randomitems[15]=(Type="",chance=0)
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRActorsBase]
 skipactor_types[0]=BarrelAmbrosia
@@ -453,7 +453,7 @@ swap_actors[12]=
 swap_actors[13]=
 swap_actors[14]=
 swap_actors[15]=
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRFixup]
 DecorationsOverwrites[0]=(Type="CrateUnbreakableLarge",bInvincible=False,HitPoints=2000,minDamageThreshold=0,bFlammable=False,Flammability=30.000000,bExplosive=False,explosionDamage=100,explosionRadius=768.000000,bPushable=True)
@@ -472,10 +472,10 @@ DecorationsOverwrites[12]=(Type="",bInvincible=False,HitPoints=0,minDamageThresh
 DecorationsOverwrites[13]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[14]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
 DecorationsOverwrites[15]=(Type="",bInvincible=False,HitPoints=0,minDamageThreshold=0,bFlammable=False,Flammability=0.000000,bExplosive=False,explosionDamage=0,explosionRadius=0.000000,bPushable=False)
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRBacktracking]
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRKeys]
 keys_rules[0]=(Map="03_NYC_747",key_id=lebedevdoor,min_pos=(X=166.000000,Y=-99999.000000,Z=-99999.000000),max_pos=(X=99999.000000,Y=99999.000000,Z=99999.000000),allow=True)
@@ -546,7 +546,7 @@ min_lock_adjust=0.500000
 max_lock_adjust=1.500000
 min_door_adjust=0.500000
 max_door_adjust=1.500000
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRSkills]
 SkillCostMultipliers[0]=(Type="",Percent=100,minLevel=1,maxLevel=3)
@@ -569,17 +569,17 @@ banned_skill_chances=5
 banned_skill_level_chances=5
 min_skill_str=0.500000
 max_skill_str=1.500000
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRPasswords]
 min_hack_adjust=0.500000
 max_hack_adjust=1.500000
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRAugmentations]
 min_aug_str=0.500000
 max_aug_str=1.500000
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRReduceItems]
 mission_scaling[0]=100
@@ -662,17 +662,17 @@ max_ammo[12]=(Type="",Percent=0)
 max_ammo[13]=(Type="",Percent=0)
 max_ammo[14]=(Type="",Percent=0)
 max_ammo[15]=(Type="",Percent=0)
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRNames]
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRAutosave]
 save_delay=1.500000
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRMemes]
-config_version=10409
+config_version=10500
 
 [DeusEx.DXREnemies]
 chance_clone_nonhumans=60
@@ -750,7 +750,7 @@ randomenemies[29]=(Type="",chance=0)
 randomenemies[30]=(Type="",chance=0)
 randomenemies[31]=(Type="",chance=0)
 defaultOrders=Wandering
-config_version=10409
+config_version=10500
 
 [DeusEx.DXREntranceRando]
 BannedConnections[0]=(map_a="02_NYC_BATTERYPARK",map_b="02_NYC_UNDERGROUND")
@@ -818,7 +818,7 @@ dead_ends[29]=
 dead_ends[30]=
 dead_ends[31]=
 min_connections_selfconnect=999
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRHordeMode]
 time_between_waves=65
@@ -929,13 +929,13 @@ Items[28]=(Type="",chance=0)
 Items[29]=(Type="",chance=0)
 Items[30]=(Type="",chance=0)
 Items[31]=(Type="",chance=0)
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRKillBobPage]
 BobPageClass=BobPage
 minDistance=5000.000000
 endgamemap=99_Endgame4.dx
-config_version=10409
+config_version=10500
 
 [DeusEx.DXREnemyRespawn]
 dont_respawn[0]=None
@@ -946,7 +946,7 @@ dont_respawn[4]=None
 dont_respawn[5]=None
 dont_respawn[6]=None
 dont_respawn[7]=None
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRBannedItems]
 stick_with_the_prod_player_message=Stick with the prod!
@@ -991,32 +991,88 @@ stick_with_the_prod_plus_allows[6]=WeaponPepperGun
 stick_with_the_prod_plus_allows[7]=
 stick_with_the_prod_plus_allows[8]=
 stick_with_the_prod_plus_allows[9]=
-config_version=10409
+config_version=10500
 
 [DeusEx.DXRWeapons]
 min_weapon_dmg=0.500000
 max_weapon_dmg=1.500000
 min_weapon_shottime=0.500000
 max_weapon_shottime=1.500000
-config_version=10409
+config_version=10500
 
-[DeusEx.MenuSelectDifficulty]
-config_version=10409
-num_rows=6
-num_cols=2
-col_width_even=220
-col_width_odd=160
-row_height=20
-padding_width=20
-padding_height=10
+[DeusEx.DXRCrowdControl]
+crowd_control_addr=localhost
+numStupidQuestions=23
+StupidQuestions[0]=(question="Do you like me?  Check one.",numAnswers=3,answerOne="No",answerTwo="Yes",answerThree="<3")
+StupidQuestions[1]=(question="Are you in danger right now?",numAnswers=3,answerOne="No",answerTwo="*Chuckles*",answerThree="Yes")
+StupidQuestions[2]=(question="Is a greasel actually greasy?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[3]=(question="Has Anyone Really Been Far Even as Decided to Use Even Go Want to do Look More Like?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[4]=(question="Would you rather own a horse the size of a cat or a cat the size of a mouse?",numAnswers=2,answerOne="Small Horse",answerTwo="Tiny Cat",answerThree="")
+StupidQuestions[5]=(question="Would you watch a smurf die?",numAnswers=3,answerOne="No",answerTwo="Yes",answerThree="Excuse me?")
+StupidQuestions[6]=(question="Is your vision augmented?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[7]=(question="Do fish get thirsty?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[8]=(question="If you have a cold hot pocket, is it just a pocket?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[9]=(question="Is it really chili if it's hot?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[10]=(question="If you pamper a cow, do you get spoiled milk?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[11]=(question="Are you not entertained?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[12]=(question="Are hot dogs a sandwich?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[13]=(question="Huh?",numAnswers=2,answerOne="What?",answerTwo="???",answerThree="")
+StupidQuestions[14]=(question="If you enjoy wasting time, is that time really wasted?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[15]=(question="If anything is possible, is it possible for anything to be impossible?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[16]=(question="Is there such a thing as a stupid question?",numAnswers=3,answerOne="No",answerTwo="This is one",answerThree="Yes")
+StupidQuestions[17]=(question="How is babby formed?",numAnswers=2,answerOne="instain mother",answerTwo="too lady to rest",answerThree="")
+StupidQuestions[18]=(question="Do stairs go up or down?",numAnswers=3,answerOne="Up",answerTwo="Down",answerThree="Yes")
+StupidQuestions[19]=(question="Did you ever ask for this?",numAnswers=2,answerOne="Never",answerTwo="Yes",answerThree="")
+StupidQuestions[20]=(question="Can you name the Backstreet Boys?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[21]=(question="If a fork was made of gold, would it still be considered silverware?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[22]=(question="Are Pop Tarts are a ravioli?",numAnswers=2,answerOne="No",answerTwo="Yes",answerThree="")
+StupidQuestions[23]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[24]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[25]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[26]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[27]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[28]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[29]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[30]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[31]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[32]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[33]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[34]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[35]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[36]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[37]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[38]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[39]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[40]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[41]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[42]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[43]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[44]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[45]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[46]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[47]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[48]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+StupidQuestions[49]=(question="",numAnswers=0,answerOne="",answerTwo="",answerThree="")
+config_version=10500
 
-[DeusEx.DXRMenuSetupRando]
-config_version=10409
-num_rows=12
-num_cols=4
-col_width_even=140
-col_width_odd=160
-row_height=20
-padding_width=20
-padding_height=10
+[DeusEx.DXRMachines]
+max_turrets=3
+turret_move_min_distance=160
+turret_move_max_distance=8000
+max_datacube_distance=3200
+min_datacube_distance=1200
+camera_swing_angle=8192
+camera_fov=5000
+camera_range=1600
+camera_swing_period=8
+camera_ceiling_pitch=-4000
+config_version=10500
+
+[DeusEx.DXRTelemetry]
+config_version=10500
+enabled=False
+Server=raycarro.com
+cache_addr=0
+last_notification=
+
 ```
