@@ -1,5 +1,7 @@
 ## Welcome to the Deus Ex Randomizer wiki!
 
+[[Difficulty Choices and Settings Pages]]
+
 [[DXRando.ini config]]
 
 [[Key Randomization]]
