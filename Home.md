@@ -7,3 +7,9 @@ Welcome to the Deus Ex Randomizer wiki!
 [[Full List of Classes]]
 
 [[compiler.py]]
+
+[See here for an overview of the balance changes](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/DXRBalance/DeusEx/Classes)
+
+[See here for an overview of the fixes and QoL changes](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/DXRFixes/DeusEx/Classes), [also here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRFixup.uc), [and here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRBacktracking.uc)
+
+[These files are the core of how Deus Ex Randomizer works](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/DXRando/DeusEx/Classes) and [the DXRModules handle the actual randomization elements](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/DXRModules/DeusEx/Classes)
