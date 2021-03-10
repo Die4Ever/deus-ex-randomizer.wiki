@@ -1,5 +1,7 @@
 # Key Randomization
 
+The code for determining where a key can end up is here [DXRKeys.uc#L329](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRKeys.uc#L329) and here [DXRActorsBase.uc#L675](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRando/DeusEx/Classes/DXRActorsBase.uc#L675)
+
 If we look at the DuClare Chateau, we see the key is supposed to be on the 2nd floor, and the door goes down from the kitchen
 ![](https://i.imgur.com/6KOyqwA.png)
 
