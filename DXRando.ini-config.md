@@ -1,6 +1,6 @@
 Look for object/class names [here](https://www.ign.com/wikis/deus-ex/PC_Cheats#Enable_Cheats) or [here](https://deusex.fandom.com/wiki/Deus_Ex_console_commands)
 
-[DXRMemes](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DeusEx/Classes/DXRMemes.uc#L235) also has a lot of class names in it that you can try out in the config
+[DXRMemes](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRMemes.uc#L242) also has a lot of class names in it that you can try out in the config
 
 For an exhaustive list of object/class names, see [the Full List of Classes wiki page here](https://github.com/Die4Ever/deus-ex-randomizer/wiki/Full-List-of-Classes)
 
