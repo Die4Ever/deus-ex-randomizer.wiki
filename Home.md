@@ -2,6 +2,8 @@
 
 [[Difficulty Choices and Settings Pages]]
 
+[[Balance Changes]]
+
 [[DXRando.ini config]]
 
 [[Key Randomization]]
