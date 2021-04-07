@@ -4,7 +4,9 @@ Paul is now mortal during the raid in mission 4, so you need to help him fight!
 
 Items like ballistic armor and rebreathers now free up the inventory space immediately when you equip them.
 
-Damage to the player's torso has been reduced, and to the head slightly reduced.
+Damage to the player's torso has been reduced from 2x down to 1.3x
+
+Damage to the player's head has been reduced from 2x down to 1.6x
 
 The large metal crates are now destructible, they have 2000 hp.
 
