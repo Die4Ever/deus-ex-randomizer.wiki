@@ -1,4 +1,4 @@
-use the `injects` or `merges` keyword
+Use the `injects`, `shims`, or `merges` keyword (see the [injects.py](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/compiler/injects.py), [shims.py](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/compiler/shims.py), and [merges.py](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/compiler/merges.py) files).
 
 in my repo folder I have BalancePS40.uc, which starts with this
 ```
@@ -19,38 +19,51 @@ and
 class WeaponHideAGun extends WeaponHideAGunBase;
 ```
 
-the merges keyword appends your code to the original file, any functions you overwrite will have the original function renamed to have an underscore in the front, for example the game requires `DeusExPlayer` to inherit directly from `PlayerPawnExt` so we can't use `injects` for it, we instead use `merges`
+the merges keyword appends your code to the original file, any functions you overwrite will have the original function renamed to have an underscore in the front, for example the game requires `DeusExLevelInfo` to inherit directly from `Info` so we can't use `injects` for it, we instead use `merges`
 
-from my repo folder `Player.uc`
+from my repo folder `LevelInfo.uc`
 ```
-class DXRPlayer merges DeusExPlayer;
+class DXRLevelInfo merges DeusExLevelInfo;
 
-function bool AddInventory( inventory NewItem )
+function SpawnScript()
 {
-    local DXRBannedItems ban_items;
+    local DXRando dxr;
+    local bool bFound;
 
-    foreach AllActors(class'DXRBannedItems', ban_items) {
-        if ( ban_items.ban(self, NewItem) ) return true;
+    bFound = False;
+    foreach AllActors(class'DXRando', dxr)
+        bFound = True;
+    
+    if (!bFound) {
+        dxr = Spawn(class'DXRando');
+        dxr.SetdxInfo(Self);
     }
-    return _AddInventory(NewItem);
+
+    _SpawnScript();
 }
 ```
 
-this results in the original `AddInventory` function in `DeusExPlayer` to be renamed to `_AddInventory`, you can see my code calling that function, and then the compiler adds this to the bottom of the `DeusExPlayer.uc` file
+this results in the original `SpawnScript` function in `DeusExLevelInfo` to be renamed to `_SpawnScript`, you can see my code calling that function, and then the compiler adds this to the bottom of the `DeusExLevelInfo.uc` file
 ```
-// === merged from DXRPlayer
+// === merged from .//DXRLevelInfo
 
-/* class DXRPlayer merges DeusExPlayer; */
+/* class DXRLevelInfo merges DeusExLevelInfo; */
 
-function bool AddInventory( inventory NewItem )
+function SpawnScript()
 {
-    local DXRBannedItems ban_items;
+    local DXRando dxr;
+    local bool bFound;
 
-    foreach AllActors(class'DXRBannedItems', ban_items) {
-        if ( ban_items.ban(self, NewItem) ) return true;
+    bFound = False;
+    foreach AllActors(class'DXRando', dxr)
+        bFound = True;
+    
+    if (!bFound) {
+        dxr = Spawn(class'DXRando');
+        dxr.SetdxInfo(Self);
     }
-    return _AddInventory(NewItem);
-}
-```
 
-You can see another example of `merges` by looking at `LevelInfo.uc` in this repo.
+    _SpawnScript();
+}
+
+```
