@@ -14,6 +14,14 @@ Gibbed enemies now drop all their items.
 
 ChargedPickups (hazmat suit, ballistic armor, thermoptic camo, rebreather, and tech googles) now immediately free up an inventory space when you use them.
 
+Medkits and alcohol now give 1 health to any dead legs before healing anything else.
+
+Wine now gives 3 health and 1 energy.
+
+Forty now gives 2 health and 1 energy.
+
+Liquor now gives 2 health and 2 energy.
+
 # Skills
 
 Hacking computers now uses bioelectric energy.
