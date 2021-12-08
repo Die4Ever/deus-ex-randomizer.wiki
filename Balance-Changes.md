@@ -22,9 +22,11 @@ Forty now gives 2 health and 1 energy.
 
 Liquor now gives 2 health and 2 energy.
 
+Buffed water fountains and water coolers so you can heal way faster.
+
 # Skills
 
-Hacking computers now uses bioelectric energy.
+Hacking computers now uses 5 bioelectric energy per second. Also slightly reduced the hacking speed for Trained and slightly increased the hacking speed for Master.
 
 Fire extinguishers now stack in your inventory, and the Environmental skill allows you to carry more.
 
@@ -34,6 +36,8 @@ Hazmat suit now also helps against fire, electricity, and explosions.
 
 Enviro skill now gives a little passive damage resistance for the same damage types as Hazmat suits. Demolition skill allows you to carry more grenades at once.
 
+Master pistol skill has slightly reduced base strength.
+
 # Augmentations
 
 The healing aug gives way less health.
@@ -41,6 +45,8 @@ The healing aug gives way less health.
 Level 1 of the speed aug has been buffed, but max level remains the same.
 
 Spy Drone aug has improved speed and the emp blast now also does explosive damage.
+
+The flashlight aug uses 0 energy and is also brighter.
 
 # Weapons
 
@@ -51,3 +57,5 @@ Thowing knives deal more damage, and their speed and range increase with your lo
 The PS20 has been upgraded to the PS40 and does significantly more damage.
 
 Flare darts now set enemies on fire for 3 seconds.
+
+Pistol now has a base damage of 12 instead of 14.
