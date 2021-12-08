@@ -24,6 +24,8 @@ Liquor now gives 2 health and 2 energy.
 
 Buffed water fountains and water coolers so you can heal way faster.
 
+Flares are a bit brighter.
+
 # Skills
 
 Hacking computers now uses 5 bioelectric energy per second. Also slightly reduced the hacking speed for Trained and slightly increased the hacking speed for Master.
