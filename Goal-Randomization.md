@@ -45,46 +45,181 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 # Battery Park (Mission 3)
 
+## Front Door of Castle Clinton
+
+## Hut Outside Subway
+
+## Eagle Statue
+
+## Inside Subway
+
+## Vending Machine at the Docks
+
 ***
 
 # Brooklyn Bridge Station (Mission 3)
+
+## East of the Tracks
+
+## North End of Tracks
+
+## South End of Tracks
+
+## Mens Bathroom
+
+## Water Valves to the East
+
+## Upstairs East Side
+
+## Upstairs North West Side
 
 ***
 
 # Airfield (Mission 3)
 
+## Hangar Door
+
+## South Gate
+
+## North-East Tower Near Helipad
+
+## North-West Tower Near Helipad
+
+## North-West Tower
+
+## South-West Tower
+
 ***
 
 # NSF HQ (Mission 4)
+
+## First Floor Break Room
+
+## First Floor Table
+
+## Second Floor Room
+
+## Third Floor Room
+
+## Basement First Room
+
+## Basement Back Room
 
 ***
 
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
+## Armoury Second Floor
+
+## Lab (Vanilla)
+
 ***
 
 # UNATCO HQ (Mission 5)
+
+## Jail Cells
+
+## Men's Bathroom
+
+## Alex's Office (Vanilla)
+
+## Break Room
+
+## Manderley's Bathroom
+
+## West Office
+
 
 ***
 
 # Versalife Labs (Mission 6)
 
+## ROM Encoding Room (Vanilla)
+
+## Barracks
+
+## Main Lab Area
+
+## Radioactive Chamber
+
 ***
 
 # Graveyard (Mission 9)
+
+## Behind Bookshelf (Vanilla)
+
+## Open Grave
+
+## Grave Tunnel
+
+## Hidden Tunnel under Gravestone
 
 ***
 
 # Inside the Superfreighter (Mission 9)
 
+## Big Fan
+
+## Arcing Electricity Room
+
+## Engine Control Room
+
+## Main Engine Room
+
+## Hallway Above Bilge Pumps
+
+## Helipad
+
+## Helipad Air Control
+
+## Helipad Storage Room
+
+## Bilge Pump Balcony
+
+## All Vanilla Locations (TBD)
+
 ***
 
 # Cathedral of the Knights Templar (Mission 11)
+
+## Barracks
+
+## Chapel
+
+## Gold Vault
+
+## Kitchen
+
+## WIB Bedroom
+
+## Vanilla Spot in Basement
 
 ***
 
 # Vandenberg Command Center (Mission 12)
 
+## Globe Room
+
+## Near Pipes
+
+## Outside Third Floor Elevator
+
+## Second Floor Near Stairwell
+
+## Inside Power Generator (Vanilla)
+
+## Outside Power Generator (Vanilla)
+
 ***
 
 # Silo (Mission 14)
+
+## Third Floor
+
+## Fourth Floor
+
+## Fifth Floor
+
+## Sixth Floor
+
+## Cherry Picker (Vanilla)
