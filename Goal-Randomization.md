@@ -1,6 +1,8 @@
 # Introduction
 When "Randomize Goal Locations" is enabled, the Deus Ex Randomizer will move certain goal objects/characters to a preset list of locations in order to spice things up a little bit more.  In order to provide some clarity to this functionality, this page will document what can be moved in each level, along with showing each of the potential locations these objects could appear.
 
+![Goal Randomization](images/GoalRandomization.png)
+
 ***
 
 # Liberty Island (Mission 1)
@@ -9,6 +11,7 @@ In the first mission, the location of the NSF Commander has been randomized into
 
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
+
 
 ## Storage Hut
 The commander can be found hiding in the small storage hut opposite the entrance to the statue.  This area is usually heavily patrolled.
