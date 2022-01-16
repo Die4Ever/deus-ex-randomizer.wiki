@@ -41,29 +41,43 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Control Room
 
+This small control room overlooks the dock area and can be accessed by going down the stairs from the Castle Clinton kiosk and then going down the deeper stairwell with a railing
+
 ![](images/2_BatteryParkAmbrosia/ControlRoom.png)
 
 ## Storage Room
+
+The Ambrosia can be tucked away in the corner of the storage room near the entrance of the NSF base.  It can be accessed by going down the stairs from the Castle Clinton kiosk and going through the first door and down the stairs.
 
 ![](images/2_BatteryParkAmbrosia/StorageRoom.png)
 
 ## Subway
 
+The ambrosia can be in the middle of the hostage situation in the Battery Park subway area
+
 ![](images/2_BatteryParkAmbrosia/Subway.png)
 
 ## Subway Stairs
+
+The ambrosia can appear right in the middle of the stairs leading down to the Battery Park subway
 
 ![](images/2_BatteryParkAmbrosia/SubwayStairs.png)
 
 ## Table under Castle Clinton
 
+Going straight past the storage room (above) will get you to a small room with a table in the corner.  The ambrosia can sometimes be found here
+
 ![](images/2_BatteryParkAmbrosia/Table.png)
 
 ## Hidden Dock Area (Vanilla)
 
+The dock can be found off to the side from the storage room.  This is where the Ambrosia is normally found in the original game.
+
 ![](images/2_BatteryParkAmbrosia/Vanilla.png)
 
 ## Walkway next to Water
+
+Continuing past the room with the table will lead you to a small walkway next to a narrow canal.  The Ambrosia can be moved to this walkway.
 
 ![](images/2_BatteryParkAmbrosia/Walkway.png)
 
@@ -71,27 +85,35 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 # Battery Park (Mission 3)
 
+When revisiting Battery Park, Harley Filben and a pair of bums (Curly and a woman) are randomized.  Harley Filben will sell you the password that you can give to Curly so that he can tell you the code to the phone booth that takes you to the mole people.  The code can also be found in a book (Curly's Journal), which will be randomized in the level also.  Depending on your settings and your inventory, you may also be able to hack the keypad in the phone booth making this whole adventure optional.
+
 ## Front Door of Castle Clinton
+
+Harley or the bums can be moved to the front door of Castle Clinton
 
 ![](images/3_BatteryParkMolePeople/CastleClinton.png)
 
 ## Hut Outside Subway
 
-Mole People Vanilla location
+Harley or the bums can sometimes be found in this shack across from the subway entrance.  This is where the bums can be found in the unrandomized game.
 
 ![](images/3_BatteryParkMolePeople/Hut.png)
 
 ## Eagle Statue
 
+Harley or the bums can be moved to the Eagle Statue at the end of the East Coast Memorial
+
 ![](images/3_BatteryParkMolePeople/Statue.png)
 
 ## Inside Subway
 
-Harley Vanilla location
+Harley or the bums can be moved into the subway.  This is where you would normally find Harley.
 
 ![](images/3_BatteryParkMolePeople/Subway.png)
 
 ## Vending Machine at the Docks
+
+Harley or the bums can be moved near the vending machine at the docks that used to be the secret entrance to the castle.
 
 ![](images/3_BatteryParkMolePeople/VendingMachine.png)
 
@@ -99,31 +121,57 @@ Harley Vanilla location
 
 # Brooklyn Bridge Station (Mission 3)
 
+The goal of this mission is to get into the secret tunnel inside the Women's Bathroom.  The secret door can usually be blown up, but there is also a keypad under the sink that you can find the code for or hack.  The code can be gotten from a bum who asks you to fix the water in the station
+![](images/3_BrooklynBridgeStation/CodeGuy.png)
+
+You can also get LAMs by either providing Zyme to the junkie who threatens to blow you up (You can buy Zyme from the Drug Dealer), or you can buy a LAM from the leader of the Rooks (You can also get the LAM for free by killing the Drug Dealer)
+![](images/3_BrooklynBridgeStation/RookLeader.png)
+
+There are 5 character who are randomized in this level, but talking to them is not mandatory.  They are:
+* The Drug Dealer (Rock)
+* The Junkie (with a LAM)
+* The Bum (Charlie) who asks you to fix the water in exchange for the keypad code
+* The Rook Leader (El Rey) who can provide you with a LAM
+* The Useless Bum (Gives some information, but nothing of value)
+
 ## East of the Tracks
+
+Any of the shuffled characters can appear on the East side of the tracks near the stairs.  This is where the bum would normally ask you to fix the water.
 
 ![](images/3_BrooklynBridgeStation/EastOfTracks.png)
 
 ## North End of Tracks
 
+Any of the shuffled characters can appear at the North end of the tracks.  This is where the useless bum would normally be.
 ![](images/3_BrooklynBridgeStation/NorthEndOfTracks.png)
 
 ## South End of Tracks
+
+Any of the shuffled characters can appear at the South end of the tracks.  This is where the drug dealer would normally be.
 
 ![](images/3_BrooklynBridgeStation/SouthEndOfTracks.png)
 
 ## Men's Bathroom
 
+Any of the shuffled characters can appear in the Men's Bathroom.  This is where the junkie would normally be.
+
 ![](images/3_BrooklynBridgeStation/MensBathroom.png)
 
 ## Water Valves to the East
+
+Any of the shuffled characters can appear next to the broken water valves off to the East.  You need to hop down on the tracks to get to the access door.  You'll likely need explosives to clear the debris blocking the path.
 
 ![](images/3_BrooklynBridgeStation/WaterValves.png)
 
 ## Upstairs East Side
 
+Any of the shuffled characters can appear on the East side of the upper level.
+
 ![](images/3_BrooklynBridgeStation/EastSideUpstairs.png)
 
 ## Upstairs North West Side
+
+Any of the shuffled characters can appear on the North-West side of the upper level.  This is where you would normally find the leader of the Rooks.
 
 ![](images/3_BrooklynBridgeStation/NorthWestUpstairs.png)
 
@@ -131,31 +179,47 @@ Harley Vanilla location
 
 # Airfield (Mission 3)
 
+One NSF soldier is shuffled in this level, as he is the one holding the key to get through the East gate you go through to get into the hangar.  This is technically optional since you can jump through the holes in the gate, or often you can coax an enemy into opening the gate for you.  In the pictures here, the soldier is the one identified as Terrorist13.
+
 ## Hangar Door
+
+The soldier can appear in front of the large (unopenable) hangar doors
 
 ![](images/3_AirfieldKeyGuy/HangarDoor.png)
 
 ## South Gate
 
+The soldier can appear in front of the (unopenable) South Gate, which looks just like the East Gate.
+
 ![](images/3_AirfieldKeyGuy/SouthGate.png)
 
 ## North-East Tower Near Helipad
+
+The soldier can appear in front of the security tower to the North-East of the helipad
 
 ![](images/3_AirfieldKeyGuy/NorthEastTowerNearHeli.png)
 
 ## North-West Tower Near Helipad
 
+The soldier can appear in front of the security tower to the North-West of the helipad
+
 ![](images/3_AirfieldKeyGuy/NorthWestTowerNearHeli.png)
 
 ## North-West Tower
+
+The soldier can appear in front of the security tower to the North-West
 
 ![](images/3_AirfieldKeyGuy/NorthWestTower.png)
 
 ## South-West Tower
 
+The soldier can appear in front of the security tower to the South-West
+
 ![](images/3_AirfieldKeyGuy/SouthWestTower.png)
 
 ## Docks (Vanilla)
+
+The soldier can appear on the docks to the West.  This is where he would normally be in an unrandomized game.
 
 ![](images/3_AirfieldKeyGuy/Vanilla.png)
 
@@ -163,31 +227,47 @@ Harley Vanilla location
 
 # NSF HQ (Mission 4)
 
+In this level, the computer that opens the door in the rooftop building has been moved.  Keep in mind that on top of finding the computer, you need to either hack it or use the password (that you will likely need to find) to log in.
+
 ## First Floor Break Room
+
+The computer can appear on the table in the break room on the first floor of the HQ.
 
 ![](images/4_NSFHQ/1stFloorBreakRoom.png)
 
 ## First Floor Table
 
+The computer can appear on a table in the corner of the first floor of the HQ.
+
 ![](images/4_NSFHQ/1stFloorTable.png)
 
 ## Second Floor Room
+
+The computer can appear in the corner of a server room on the second floor of the HQ.  This is right next to the side entrance to the building
 
 ![](images/4_NSFHQ/2ndFloorRoom.png)
 
 ## Third Floor Room
 
+The computer can appear in this lab room on the third floor of the HQ, next to the server room filled with halon.
+
 ![](images/4_NSFHQ/3rdFloorRoom.png)
 
 ## Basement First Room
+
+The computer can appear on the table in the first room you encounter when you go down to the basement.
 
 ![](images/4_NSFHQ/BasementFirstRoom.png)
 
 ## Basement Back Room
 
+The computer can appear in the corner of the furthest back room of the basement, past all the traps.  This is the room where you would normally find evidence of Manderley's corruption in the regular game.
+
 ![](images/4_NSFHQ/BasementBackRoom.png)
 
 ## Rooftop (Vanilla)
+
+The computer can also stay in its standard spot next to the sealed door on the rooftop.
 
 ![](images/4_NSFHQ/Vanilla.png)
 
