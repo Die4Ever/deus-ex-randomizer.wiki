@@ -336,7 +336,7 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Versalife Labs (Mission 6)
 
-The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.
+The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.  Uploading the ROM encoding is mandatory before you can progress.
 
 ## ROM Encoding Room (Vanilla)
 
@@ -399,7 +399,7 @@ The jammer can occasionally be found in a ledge in this tunnel.
 
 # Inside the Superfreighter (Mission 9)
 
-The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!
+The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
 
 ## Big Fan
 
@@ -489,7 +489,7 @@ A weld point can appear in this vanilla location on the North wall of the electr
 
 # Cathedral of the Knights Templar (Mission 11)
 
-Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.
+Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.  Establishing the system uplink is mandatory before you can progress.
 
 ## Barracks
 
@@ -531,27 +531,41 @@ The computer can sometimes be found in its standard location in the basement at 
 
 # Vandenberg Command Center (Mission 12)
 
+Two keypads must be activated in order to restore power to the bot garage.  This will allow you to release two Military Bots which can assist in destroying the enemy Military Bots (Once all enemy bots are destroyed, you will be able to access the Comm Station).  The Comm Station allows you to access the tunnels, where you can find the key that lets you open the doors to the actual computer area of the base where Gary Savage is hiding (along with Daedalus).  Releasing the bots is optional (since you can destroy the enemy bots with rockets, LAMs, etc).  Going through the tunnels to get the key may even be optional as well, as (depending on your settings) you may be able to use lockpicks or destroy the doors it unlocks.
+
 ## Globe Room
+
+One of the keypads can appear on the wall of the Globe meeting room just above the main lobby of the building.
 
 ![](images/12_VandenbergCmd/GlobeRoom.png)
 
 ## Near Pipes
 
+One of the keypads can appear on the wall in the back room of the main building near some pipes.  This room can be accessed through a door in the back of the building, or through a small opening vent in the back wall of the main lobby.
+
 ![](images/12_VandenbergCmd/NearPipes.png)
 
 ## Outside Third Floor Elevator
+
+A keypad can appear on the wall next to the third floor of the elevator.
 
 ![](images/12_VandenbergCmd/RoofElevator.png)
 
 ## Second Floor Near Stairwell
 
+A keypad can appear on the wall next to the stairwell on the second floor of the main hallway.
+
 ![](images/12_VandenbergCmd/UpstairsBrosOnCouch.png)
 
 ## Inside Power Generator (Vanilla)
 
+A keypad can appear in the standard location on the inside power generator.
+
 ![](images/12_VandenbergCmd/VanillaInside.png)
 
 ## Outside Power Generator (Vanilla)
+
+A keypad can appear in the standard location in a small compartment on the outside power generators.
 
 ![](images/12_VandenbergCmd/VanillaOutside.png)
 
@@ -559,23 +573,35 @@ The computer can sometimes be found in its standard location in the basement at 
 
 # Silo (Mission 14)
 
+In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.
+
 ## Third Floor
+
+Howard Strong can appear on the third floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
 
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Fourth Floor
 
+Howard Strong can appear on the fourth floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
+
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Fifth Floor
+
+Howard Strong can appear on the fifth floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
 
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Sixth Floor
 
+Howard Strong can appear on the sixth floor of the silo (Hey, this is a real picture of him on the sixth floor!)
+
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Cherry Picker (Vanilla)
+
+Howard Strong can also appear in his standard location on a cherry picker on the second floor of the silo.  He'll probably just kill himself with LAMs here.
 
 ![](images/14_Silo/Vanilla.png)
 
