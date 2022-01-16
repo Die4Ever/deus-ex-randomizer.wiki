@@ -12,19 +12,27 @@ In the first mission, the location of the NSF Commander has been randomized into
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
 
-![Goal Randomization](images/1_LibertyIsland/Bunker.png)
+![Commander in Bunker](images/1_LibertyIsland/Bunker.png)
 
 ## Storage Hut
 The commander can be found hiding in the small storage hut opposite the entrance to the statue.  This area is usually heavily patrolled.
 
+![Commander in Hut](images/1_LibertyIsland/Hut.png)
+
 ## Jail Cell
 The commander can be found in the jail cell where Gunther is.
+
+![Commander in Jail Cell](images/1_LibertyIsland/JailCell.png)
 
 ## Upper Level of the Statue Base
 The commander can spawn on the upper level of the outside area of the statue base, near where there are two NSF troopers having a conversation (just inside).  Note that the commander is easily spooked, so if you kill an enemy near him, or set off an explosion, he can start running and can end up stopping somewhere else in the outside area (Often on one of the ramps, which can be tricky to see)
 
+![Commander Outside Statue](images/1_LibertyIsland/UpperOutside.png)
+
 ## Top of the Statue (Vanilla)
 The commander can also stay in his vanilla location at the top of the statue
+
+![Commander at top of statue](images/1_LibertyIsland/Vanilla.png)
 
 ***
 
