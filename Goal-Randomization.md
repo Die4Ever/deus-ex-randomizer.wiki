@@ -153,7 +153,7 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Docks (Vanilla)
 
-Need Picture
+![](images/3_AirfieldKeyGuy/Vanilla.png)
 
 ***
 
@@ -183,6 +183,10 @@ Need Picture
 
 ![](images/4_NSFHQ/BasementBackRoom.png)
 
+## Rooftop (Vanilla)
+
+Need Picture
+
 ***
 
 # MJ12 Lab under UNATCO HQ (Mission 5)
@@ -193,7 +197,7 @@ Need Picture
 
 ## Lab (Vanilla)
 
-Need Picture
+![](images/5_UnatcoMJ12Lab/Vanilla.png)
 
 ***
 
@@ -209,7 +213,7 @@ Need Picture
 
 ## Alex's Office (Vanilla)
 
-Need Picture
+![](images/5_UnatcoHQ/Vanilla.png)
 
 ## Break Room
 
@@ -307,23 +311,23 @@ Need Picture
 
 ## First Engine Room in Corner (Vanilla)
 
-Need Picture
+![](images/9_ShipBelow/VanillaFirstRoomCorner.png)
 
 ## First Engine Room Behind Wall (Vanilla)
 
-Need Picture
+![](images/9_ShipBelow/VanillaFirstRoomBehindWall.png)
 
 ## Helipad (Vanilla)
 
-Need Picture
+![](images/9_ShipBelow/VanillaHelipad.png)
 
 ## Bilge Pumps (Vanilla)
 
-Need Picture
+![](images/9_ShipBelow/VanillaBilgePumps.png)
 
 ## Electrical Room (Vanilla)
 
-Need Picture
+![](images/9_ShipBelow/VanillaElectrical.png)
 
 ***
 
@@ -351,7 +355,7 @@ Need Picture
 
 ## Vanilla Spot in Basement
 
-Need Picture
+![](images/11_Cathedral/Vanilla.png)
 
 ***
 
@@ -379,7 +383,7 @@ Need Picture
 
 ## Outside Power Generator (Vanilla)
 
-Need Picture
+![](images/12_VandenbergCmd/VanillaOutside.png)
 
 ***
 
@@ -403,5 +407,5 @@ Need Picture
 
 ## Cherry Picker (Vanilla)
 
-Need Picture
+![](images/14_Silo/Vanilla.png)
 
