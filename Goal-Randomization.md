@@ -41,17 +41,31 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Control Room
 
+![](images/2_BatteryParkAmbrosia/ControlRoom.png)
+
 ## Storage Room
+
+![](images/2_BatteryParkAmbrosia/StorageRoom.png)
 
 ## Subway
 
+![](images/2_BatteryParkAmbrosia/Subway.png)
+
 ## Subway Stairs
+
+![](images/2_BatteryParkAmbrosia/SubwayStairs.png)
 
 ## Table under Castle Clinton
 
+![](images/2_BatteryParkAmbrosia/Table.png)
+
 ## Hidden Dock Area (Vanilla)
 
+![](images/2_BatteryParkAmbrosia/Vanilla.png)
+
 ## Walkway next to Water
+
+![](images/2_BatteryParkAmbrosia/Walkway.png)
 
 ***
 
