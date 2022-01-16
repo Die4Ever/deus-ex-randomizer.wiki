@@ -275,11 +275,17 @@ The computer can also stay in its standard spot next to the sealed door on the r
 
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
+In order to leave the lab, you are supposed to receive a keycode from Daedalus after finding Paul.  The keypad to leave the facility can potentially be hacked, which makes this potentially an optional objective.  Depending on whether or not you saved Paul, you will either be looking for (living) Paul or his (dead) body.
+
 ## Armoury Second Floor
+
+Paul can sometimes be found on the upper floor of the Armoury to the South.
 
 ![](images/5_UnatcoMJ12Lab/ArmouryUpstairs.png)
 
 ## Lab (Vanilla)
+
+Paul can sometimes be found in his standard location in the lab to the North.
 
 ![](images/5_UnatcoMJ12Lab/Vanilla.png)
 
@@ -287,27 +293,41 @@ The computer can also stay in its standard spot next to the sealed door on the r
 
 # UNATCO HQ (Mission 5)
 
+In order to leave UNATCO HQ, you need to get a nanokey from Alex Jacobson and as such, his location has been randomized.
+
 ## Jail Cells
+
+Alex can appear between the jail cells
 
 ![](images/5_UnatcoHQ/Jail.png)
 
 ## Men's Bathroom
 
+Alex can sometimes be found hiding in the men's bathroom of UNATCO HQ
+
 ![](images/5_UnatcoHQ/MensBathroom.png)
 
 ## Alex's Office (Vanilla)
+
+Sometimes Alex will be found in his office, which is where he is normally found
 
 ![](images/5_UnatcoHQ/Vanilla.png)
 
 ## Break Room
 
+Alex can sometimes be found grabbing a drink in the break room
+
 ![](images/5_UnatcoHQ/Breakroom.png)
 
 ## Manderley's Bathroom
 
+Sometimes Alex needs a bit of privacy and likes to use Manderley's private bathroom
+
 ![](images/5_UnatcoHQ/ManderleyBathroom.png)
 
 ## West Office
+
+Alex will occasionally hang out in the office on the west side of the upper floor
 
 ![](images/5_UnatcoHQ/WestOffice.png)
 
