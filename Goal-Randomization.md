@@ -151,6 +151,8 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ![](images/3_AirfieldKeyGuy/SouthWestTower.png)
 
+## Docks (Vanilla)
+
 ***
 
 # NSF HQ (Mission 4)
@@ -203,6 +205,7 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Alex's Office (Vanilla)
 
+Picture Needed
 
 ## Break Room
 
@@ -223,11 +226,19 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## ROM Encoding Room (Vanilla)
 
+![](images/6_HKMJ12Lab/Vanilla.png)
+
 ## Barracks
+
+![](images/6_HKMJ12Lab/Barracks.png)
 
 ## Main Lab Area
 
+![](images/6_HKMJ12Lab/MainLabs.png)
+
 ## Radioactive Chamber
+
+![](images/6_HKMJ12Lab/RadioactiveRoom.png)
 
 ***
 
@@ -235,11 +246,20 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Behind Bookshelf (Vanilla)
 
+![](images/9_Graveyard/Vanilla.png)
+
 ## Open Grave
+
+![](images/9_Graveyard/OpenGrave.png)
 
 ## Grave Tunnel
 
+![](images/9_Graveyard/TunnelsDownLadder.png)
+
 ## Hidden Tunnel under Gravestone
+
+![](images/9_Graveyard/MovableGrave.png)
+![](images/9_Graveyard/OnLedgeUnderMovableGrave.png)
 
 ***
 
@@ -247,23 +267,50 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Big Fan
 
+![](images/9_ShipBelow/BigFan.png)
+
 ## Arcing Electricity Room
+
+![](images/9_ShipBelow/ElectricalRoom.png)
 
 ## Engine Control Room
 
+![](images/9_ShipBelow/EngineControlRoom.png)
+
 ## Main Engine Room
+
+![](images/9_ShipBelow/FirstEngineRoom.png)
 
 ## Hallway Above Bilge Pumps
 
+![](images/9_ShipBelow/HallwayAboveBilgePump.png)
+
 ## Helipad
+
+![](images/9_ShipBelow/Helipad.png)
 
 ## Helipad Air Control
 
+![](images/9_ShipBelow/HelipadAirControl.png)
+
 ## Helipad Storage Room
+
+![](images/9_ShipBelow/HelipadStorageRoom.png)
 
 ## Bilge Pump Balcony
 
-## All Vanilla Locations (TBD)
+![](images/9_ShipBelow/UpperBilgePump.png)
+
+## First Engine Room in Corner (Vanilla)
+
+## First Engine Room Behind Wall (Vanilla)
+
+## Helipad (Vanilla)
+
+## Bilge Pumps (Vanilla)
+
+## Electrical Room (Vanilla)
+
 
 ***
 
@@ -271,13 +318,23 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Barracks
 
+![](images/11_Cathedral/Barracks.png)
+
 ## Chapel
+
+![](images/11_Cathedral/Chapel.png)
 
 ## Gold Vault
 
+![](images/11_Cathedral/GoldVault.png)
+
 ## Kitchen
 
+![](images/11_Cathedral/Kitchen.png)
+
 ## WIB Bedroom
+
+![](images/11_Cathedral/WiBBedroom.png)
 
 ## Vanilla Spot in Basement
 
@@ -287,13 +344,23 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Globe Room
 
+![](images/12_VandenbergCmd/GlobeRoom.png)
+
 ## Near Pipes
+
+![](images/12_VandenbergCmd/NearPipes.png)
 
 ## Outside Third Floor Elevator
 
+![](images/12_VandenbergCmd/RoofElevator.png)
+
 ## Second Floor Near Stairwell
 
+![](images/12_VandenbergCmd/UpstairsBrosOnCouch.png)
+
 ## Inside Power Generator (Vanilla)
+
+![](images/12_VandenbergCmd/VanillaInside.png)
 
 ## Outside Power Generator (Vanilla)
 
@@ -303,10 +370,18 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Third Floor
 
+![](images/14_Silo/HowardStrong6thFloor.png)
+
 ## Fourth Floor
+
+![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Fifth Floor
 
+![](images/14_Silo/HowardStrong6thFloor.png)
+
 ## Sixth Floor
+
+![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Cherry Picker (Vanilla)
