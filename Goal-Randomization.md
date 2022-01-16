@@ -336,19 +336,29 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Versalife Labs (Mission 6)
 
+The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.
+
 ## ROM Encoding Room (Vanilla)
+
+The computer can sometimes be found in its original location down the ramps underneath the MJ12 Hand
 
 ![](images/6_HKMJ12Lab/Vanilla.png)
 
 ## Barracks
 
+The computer can sometimes be found on a table in the barracks just down the hall from the vanilla location
+
 ![](images/6_HKMJ12Lab/Barracks.png)
 
 ## Main Lab Area
 
+Sometimes the computer will be in a corner of the main lab
+
 ![](images/6_HKMJ12Lab/MainLabs.png)
 
 ## Radioactive Chamber
+
+Occasionally the computer will be on the floor inside the radioactive test chamber
 
 ![](images/6_HKMJ12Lab/RadioactiveRoom.png)
 
@@ -356,21 +366,33 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Graveyard (Mission 9)
 
+The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.
+
 ## Behind Bookshelf (Vanilla)
+
+The jammer can sometimes be found in its standard location behind the bookshelf in the gatekeepers hut.
 
 ![](images/9_Graveyard/Vanilla.png)
 
 ## Open Grave
 
+Sometimes the jammer will be tucked away in the open grave
+
 ![](images/9_Graveyard/OpenGrave.png)
 
 ## Grave Tunnel
+
+One of the open graves has ladders leading down into a tunnel system.  The jammer will sometimes be in a corner of that tunnel system
 
 ![](images/9_Graveyard/TunnelsDownLadder.png)
 
 ## Hidden Tunnel under Gravestone
 
+One of the gravestones in the graveyard can be opened, revealing a tunnel underneath.
 ![](images/9_Graveyard/MovableGrave.png)
+
+The jammer can occasionally be found in a ledge in this tunnel.
+
 ![](images/9_Graveyard/OnLedgeUnderMovableGrave.png)
 
 ***
