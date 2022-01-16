@@ -73,13 +73,23 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Front Door of Castle Clinton
 
+![](images/3_BatteryParkMolePeople/CastleClinton.png)
+
 ## Hut Outside Subway
+
+![](images/3_BatteryParkMolePeople/Hut.png)
 
 ## Eagle Statue
 
+![](images/3_BatteryParkMolePeople/Statue.png)
+
 ## Inside Subway
 
+![](images/3_BatteryParkMolePeople/Subway.png)
+
 ## Vending Machine at the Docks
+
+![](images/3_BatteryParkMolePeople/VendingMachine.png)
 
 ***
 
@@ -87,17 +97,31 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## East of the Tracks
 
+![](images/3_BrooklynBridgeStation/EastOfTracks.png)
+
 ## North End of Tracks
+
+![](images/3_BrooklynBridgeStation/NorthEndOfTracks.png)
 
 ## South End of Tracks
 
-## Mens Bathroom
+![](images/3_BrooklynBridgeStation/SouthEndOfTracks.png)
+
+## Men's Bathroom
+
+![](images/3_BrooklynBridgeStation/MensBathroom.png)
 
 ## Water Valves to the East
 
+![](images/3_BrooklynBridgeStation/WaterValves.png)
+
 ## Upstairs East Side
 
+![](images/3_BrooklynBridgeStation/EastSideUpstairs.png)
+
 ## Upstairs North West Side
+
+![](images/3_BrooklynBridgeStation/NorthWestUpstairs.png)
 
 ***
 
@@ -105,15 +129,27 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Hangar Door
 
+![](images/3_AirfieldKeyGuy/HangarDoor.png)
+
 ## South Gate
+
+![](images/3_AirfieldKeyGuy/SouthGate.png)
 
 ## North-East Tower Near Helipad
 
+![](images/3_AirfieldKeyGuy/NorthEastTowerNearHeli.png)
+
 ## North-West Tower Near Helipad
+
+![](images/3_AirfieldKeyGuy/NorthWestTowerNearHeli.png)
 
 ## North-West Tower
 
+![](images/3_AirfieldKeyGuy/NorthWestTower.png)
+
 ## South-West Tower
+
+![](images/3_AirfieldKeyGuy/SouthWestTower.png)
 
 ***
 
@@ -121,21 +157,35 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## First Floor Break Room
 
+![](images/4_NSFHQ/1stFloorBreakRoom.png)
+
 ## First Floor Table
+
+![](images/4_NSFHQ/1stFloorTable.png)
 
 ## Second Floor Room
 
+![](images/4_NSFHQ/2ndFloorRoom.png)
+
 ## Third Floor Room
+
+![](images/4_NSFHQ/3rdFloorRoom.png)
 
 ## Basement First Room
 
+![](images/4_NSFHQ/BasementFirstRoom.png)
+
 ## Basement Back Room
+
+![](images/4_NSFHQ/BasementBackRoom.png)
 
 ***
 
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
 ## Armoury Second Floor
+
+![](images/5_UnatcoMJ12Lab/ArmouryUpstairs.png)
 
 ## Lab (Vanilla)
 
@@ -145,15 +195,26 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Jail Cells
 
+![](images/5_UnatcoHQ/Jail.png)
+
 ## Men's Bathroom
+
+![](images/5_UnatcoHQ/Jail.png)
 
 ## Alex's Office (Vanilla)
 
+
 ## Break Room
+
+![](images/5_UnatcoHQ/Breakroom.png)
 
 ## Manderley's Bathroom
 
+![](images/5_UnatcoHQ/ManderleyBathroom.png)
+
 ## West Office
+
+![](images/5_UnatcoHQ/WestOffice.png)
 
 
 ***
