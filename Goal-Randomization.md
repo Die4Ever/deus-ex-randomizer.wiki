@@ -77,6 +77,8 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Hut Outside Subway
 
+Mole People Vanilla location
+
 ![](images/3_BatteryParkMolePeople/Hut.png)
 
 ## Eagle Statue
