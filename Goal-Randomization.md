@@ -153,6 +153,8 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Docks (Vanilla)
 
+Need Picture
+
 ***
 
 # NSF HQ (Mission 4)
@@ -191,6 +193,8 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Lab (Vanilla)
 
+Need Picture
+
 ***
 
 # UNATCO HQ (Mission 5)
@@ -205,7 +209,7 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Alex's Office (Vanilla)
 
-Picture Needed
+Need Picture
 
 ## Break Room
 
@@ -303,14 +307,23 @@ Picture Needed
 
 ## First Engine Room in Corner (Vanilla)
 
+Need Picture
+
 ## First Engine Room Behind Wall (Vanilla)
+
+Need Picture
 
 ## Helipad (Vanilla)
 
+Need Picture
+
 ## Bilge Pumps (Vanilla)
+
+Need Picture
 
 ## Electrical Room (Vanilla)
 
+Need Picture
 
 ***
 
@@ -338,6 +351,8 @@ Picture Needed
 
 ## Vanilla Spot in Basement
 
+Need Picture
+
 ***
 
 # Vandenberg Command Center (Mission 12)
@@ -364,6 +379,8 @@ Picture Needed
 
 ## Outside Power Generator (Vanilla)
 
+Need Picture
+
 ***
 
 # Silo (Mission 14)
@@ -385,3 +402,6 @@ Picture Needed
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
 ## Cherry Picker (Vanilla)
+
+Need Picture
+
