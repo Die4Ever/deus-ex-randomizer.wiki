@@ -185,7 +185,7 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Rooftop (Vanilla)
 
-Need Picture
+![](images/4_NSFHQ/Vanilla.png)
 
 ***
 
