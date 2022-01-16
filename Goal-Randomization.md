@@ -399,59 +399,89 @@ The jammer can occasionally be found in a ledge in this tunnel.
 
 # Inside the Superfreighter (Mission 9)
 
+The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!
+
 ## Big Fan
+
+A weld point can appear inside the large fan chamber, near the bottom.  You can see the weld point through the window if it is there.  This location can be tricky to deal with, as LAMs will float up and away due to the fan
 
 ![](images/9_ShipBelow/BigFan.png)
 
 ## Arcing Electricity Room
 
+A weld point can appear in the back corner of the electrical room
+
 ![](images/9_ShipBelow/ElectricalRoom.png)
 
 ## Engine Control Room
+
+A weld point can appear on the ceiling of the control room in the main engine room.  This is the large tower right near the entrance to the level.  You should be able to see this from the ground if you look up through the window.
 
 ![](images/9_ShipBelow/EngineControlRoom.png)
 
 ## Main Engine Room
 
+A weld point can appear on the North wall of the main engine room
+
 ![](images/9_ShipBelow/FirstEngineRoom.png)
 
 ## Hallway Above Bilge Pumps
+
+A weld point can appear on the wall of the hallway above the bilge pump room.  Note that this is the hallway next to the large fan room.
 
 ![](images/9_ShipBelow/HallwayAboveBilgePump.png)
 
 ## Helipad
 
+A weld point can appear on the East wall of the helipad area
+
 ![](images/9_ShipBelow/Helipad.png)
 
 ## Helipad Air Control
+
+A weld point can appear in the Air Control room of the Helipad.  This should be visible looking through the window from the helipad.
 
 ![](images/9_ShipBelow/HelipadAirControl.png)
 
 ## Helipad Storage Room
 
+A weld point can appear in the storage room next to the helipad.  As with many of the weld points, this one should be visible through the window from the helipad.
+
 ![](images/9_ShipBelow/HelipadStorageRoom.png)
 
 ## Bilge Pump Balcony
+
+A weld point can appear on the small balcony in the bilge pump room.
 
 ![](images/9_ShipBelow/UpperBilgePump.png)
 
 ## First Engine Room in Corner (Vanilla)
 
+A weld point can appear in this vanilla location in the North-West corner of the main engine room.
+
 ![](images/9_ShipBelow/VanillaFirstRoomCorner.png)
 
 ## First Engine Room Behind Wall (Vanilla)
+
+A weld point can appear in this vanilla location behind a wall in the corner of the main engine room
 
 ![](images/9_ShipBelow/VanillaFirstRoomBehindWall.png)
 
 ## Helipad (Vanilla)
 
+A weld point can appear in this vanilla location on the East wall of the helipad
+
 ![](images/9_ShipBelow/VanillaHelipad.png)
 
 ## Bilge Pumps (Vanilla)
 
+A weld point can appear in this vanilla location underneath the balcony in the bilge pump room
+
 ![](images/9_ShipBelow/VanillaBilgePumps.png)
 
 ## Electrical Room (Vanilla)
+
+A weld point can appear in this vanilla location on the North wall of the electrical room
 
 ![](images/9_ShipBelow/VanillaElectrical.png)
 
