@@ -12,6 +12,7 @@ In the first mission, the location of the NSF Commander has been randomized into
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
 
+![Goal Randomization](images/1_LibertyIsland/Bunker.png)
 
 ## Storage Hut
 The commander can be found hiding in the small storage hut opposite the entrance to the statue.  This area is usually heavily patrolled.
