@@ -85,6 +85,8 @@ In the second mission, the barrel of ambrosia has been randomized.  This is an o
 
 ## Inside Subway
 
+Harley Vanilla location
+
 ![](images/3_BatteryParkMolePeople/Subway.png)
 
 ## Vending Machine at the Docks
