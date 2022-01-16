@@ -489,27 +489,41 @@ A weld point can appear in this vanilla location on the North wall of the electr
 
 # Cathedral of the Knights Templar (Mission 11)
 
+Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.
+
 ## Barracks
+
+The computer can sometimes be found on a table in the barracks area in the back of the Eastern building
 
 ![](images/11_Cathedral/Barracks.png)
 
 ## Chapel
 
+The computer can sometimes be found in the chapel at the front of the Eastern building
+
 ![](images/11_Cathedral/Chapel.png)
 
 ## Gold Vault
+
+The computer can sometimes be found on a box of gold in the basement at the back of the Western building
 
 ![](images/11_Cathedral/GoldVault.png)
 
 ## Kitchen
 
+The computer can sometimes be found on a table in the kitchen in the basement at the front of the Western building
+
 ![](images/11_Cathedral/Kitchen.png)
 
 ## WIB Bedroom
 
+The computer can sometimes be found on the bed in the bedroom of the WiB on the upper floors of the Western building
+
 ![](images/11_Cathedral/WiBBedroom.png)
 
 ## Vanilla Spot in Basement
+
+The computer can sometimes be found in its standard location in the basement at the back of the Western building
 
 ![](images/11_Cathedral/Vanilla.png)
 
