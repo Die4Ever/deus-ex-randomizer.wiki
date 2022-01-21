@@ -521,6 +521,12 @@ The computer can sometimes be found on the bed in the bedroom of the WiB on the 
 
 ![](images/11_Cathedral/WiBBedroom.png)
 
+## Bridge
+
+The computer can sometimes be found on the bridge between the 2 towers
+
+![](images/11_Cathedral/Bridge.png)
+
 ## Vanilla Spot in Basement
 
 The computer can sometimes be found in its standard location in the basement at the back of the Western building
