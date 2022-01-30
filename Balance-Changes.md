@@ -14,6 +14,8 @@ Gibbed enemies now drop all their items.
 
 ChargedPickups (hazmat suit, ballistic armor, thermoptic camo, rebreather, and tech googles) now immediately free up an inventory space when you use them.
 
+Tech Goggles are now greatly buffed and can see through walls. Their strength is in-between the Vision Enhancement augmentation level 1 and level 2.
+
 Medkits and alcohol now give 1 health to any dead legs before healing anything else.
 
 Wine now gives 3 health and 1 energy.
@@ -49,6 +51,8 @@ Level 1 of the speed aug has been buffed, but max level remains the same.
 Spy Drone aug has improved speed and the emp blast now also does explosive damage.
 
 The flashlight aug uses 0 energy and is also brighter.
+
+The Vision Enhancement aug is greatly buffed. Now all levels can see through walls and at greater distances. Level 2 and higher can also see through walls for inventory items (even NanoKeys!), containers/crates, electronic devices, and datacubes.
 
 # Weapons
 
