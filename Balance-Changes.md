@@ -28,6 +28,8 @@ Buffed water fountains and water coolers so you can heal way faster.
 
 Flares are a bit brighter.
 
+Civilians and Thugs now have better accuracy, but still not as good as Military.
+
 # Skills
 
 Hacking computers now uses 5 bioelectric energy per second. Also slightly reduced the hacking speed for Trained and slightly increased the hacking speed for Master.
