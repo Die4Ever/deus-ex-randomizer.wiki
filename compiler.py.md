@@ -23,8 +23,8 @@ class WeaponHideAGun extends WeaponHideAGunBase;
 `class FixScriptedPawn shims ScriptedPawn;`
 then it becomes
 `class FixScriptedPawn extends ScriptedPawn;`
-and the old subclasses of ScriptedPawn will now be changed to say `extends ScriptedPawnShim;`
-This does not yet support chains.
+and the old subclasses of ScriptedPawn will now be changed to say `extends FixScriptedPawn;`
+This also supports chains.
 
 The merges keyword appends your code to the original file, any functions you overwrite will have the original function renamed to have an underscore in the front, for example the game requires `DeusExLevelInfo` to inherit directly from `Info` so we can't use `injects` for it, we instead use `merges`
 
