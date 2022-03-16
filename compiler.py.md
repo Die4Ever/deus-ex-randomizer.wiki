@@ -19,7 +19,14 @@ and
 class WeaponHideAGun extends WeaponHideAGunBase;
 ```
 
-the merges keyword appends your code to the original file, any functions you overwrite will have the original function renamed to have an underscore in the front, for example the game requires `DeusExLevelInfo` to inherit directly from `Info` so we can't use `injects` for it, we instead use `merges`
+`shims` is similar to `injects`, except instead of the new file taking the place of the old file, the old file keeps its name but all of the subclasses get modified for the new parent. So if you do
+`class FixScriptedPawn shims ScriptedPawn;`
+then it becomes
+`class FixScriptedPawn extends ScriptedPawn;`
+and the old subclasses of ScriptedPawn will now be changed to say `extends ScriptedPawnShim;`
+This does not yet support chains.
+
+The merges keyword appends your code to the original file, any functions you overwrite will have the original function renamed to have an underscore in the front, for example the game requires `DeusExLevelInfo` to inherit directly from `Info` so we can't use `injects` for it, we instead use `merges`
 
 from my repo folder `LevelInfo.uc`
 ```
