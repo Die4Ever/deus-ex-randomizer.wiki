@@ -4,4 +4,6 @@ See the list of pages on the right
 
 --------------------------------->
 
-(or below for phones)
+(or at the bottom of the page for phones)
+
+[See a list of hints and tips here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRHints.uc#L23)
