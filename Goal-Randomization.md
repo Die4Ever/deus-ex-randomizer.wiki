@@ -364,39 +364,6 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 
 ***
 
-# Graveyard (Mission 9)
-
-The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.
-
-## Behind Bookshelf (Vanilla)
-
-The jammer can sometimes be found in its standard location behind the bookshelf in the gatekeepers hut.
-
-![](images/9_Graveyard/Vanilla.png)
-
-## Open Grave
-
-Sometimes the jammer will be tucked away in the open grave
-
-![](images/9_Graveyard/OpenGrave.png)
-
-## Grave Tunnel
-
-One of the open graves has ladders leading down into a tunnel system.  The jammer will sometimes be in a corner of that tunnel system
-
-![](images/9_Graveyard/TunnelsDownLadder.png)
-
-## Hidden Tunnel under Gravestone
-
-One of the gravestones in the graveyard can be opened, revealing a tunnel underneath.
-![](images/9_Graveyard/MovableGrave.png)
-
-The jammer can occasionally be found in a ledge in this tunnel.
-
-![](images/9_Graveyard/OnLedgeUnderMovableGrave.png)
-
-***
-
 # Inside the Superfreighter (Mission 9)
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
@@ -484,6 +451,39 @@ A weld point can appear in this vanilla location underneath the balcony in the b
 A weld point can appear in this vanilla location on the North wall of the electrical room
 
 ![](images/9_ShipBelow/VanillaElectrical.png)
+
+***
+
+# Graveyard (Mission 9)
+
+The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.
+
+## Behind Bookshelf (Vanilla)
+
+The jammer can sometimes be found in its standard location behind the bookshelf in the gatekeepers hut.
+
+![](images/9_Graveyard/Vanilla.png)
+
+## Open Grave
+
+Sometimes the jammer will be tucked away in the open grave
+
+![](images/9_Graveyard/OpenGrave.png)
+
+## Grave Tunnel
+
+One of the open graves has ladders leading down into a tunnel system.  The jammer will sometimes be in a corner of that tunnel system
+
+![](images/9_Graveyard/TunnelsDownLadder.png)
+
+## Hidden Tunnel under Gravestone
+
+One of the gravestones in the graveyard can be opened, revealing a tunnel underneath.
+![](images/9_Graveyard/MovableGrave.png)
+
+The jammer can occasionally be found in a ledge in this tunnel.
+
+![](images/9_Graveyard/OnLedgeUnderMovableGrave.png)
 
 ***
 
