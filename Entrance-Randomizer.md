@@ -7,3 +7,5 @@ DXREntranceRando ApplyFixes() is only when entrance rando is enabled https://git
 some stuff in DXRFixup might be worth mentioning too, like the add_datacubes list https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRFixup.uc#L78-L84
 
 Also some exceptions, like Tong's Base is always at the vanilla teleporter
+
+And maybe also list some vanilla things that are not well-known but helpful for entrance rando
