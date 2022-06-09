@@ -30,6 +30,8 @@ Flares are a bit brighter.
 
 Civilians and Thugs now have better accuracy, but still not as good as Military.
 
+Explosive barrels now do more damage. This is big for Stick With the Prod modes, and blowing up the weld points in the ship.
+
 # Skills
 
 Hacking computers now uses 5 bioelectric energy per second. Also slightly reduced the hacking speed for Trained and slightly increased the hacking speed for Master.
