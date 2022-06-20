@@ -86,11 +86,6 @@ First download and install HX-0.9.89.4.zip from https://builds.hx.hanfling.de/te
 Then copy `HXRandomizer.u` and `HXRandomizer.int` into the `System` directory of the game.
 
 HXRandomizer is in early alpha testing and does not support all of the features that the single player vanilla randomizer has.
-
-#### Co-op Teaser
-
-[![Co-op Teaser](https://img.youtube.com/vi/YwgKlt5N70A/0.jpg)](https://www.youtube.com/watch?v=YwgKlt5N70A)
-
 </details>
 
 ## Recommended tweaks for running Deus Ex on modern computers
