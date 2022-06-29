@@ -1,0 +1,265 @@
+* Kill the Terrorist Commander
+    * Kill the terrorist commander (Leo Gold) in the first mission on Liberty Island
+
+* Kill Tiffany Savage
+    * Kill Tiffany Savage (or let her be killed) at the gas station
+
+* Let Paul die
+    * During the raid on the 'Ton, either watch Paul die, or get caught without killing all the UNATCO Troopers in the hotel
+
+* Kill Jordan Shea
+    * Kill Jordan Shea, the bartender, in the Underworld bar in New York during any of the missions there
+
+* Kill Sandra Renton
+    * Kill Sandra Renton (or let her be killed) at any point that you encounter her (New York, or at the gas station)
+
+* Kill Gilbert Renton
+    * Kill Gilbert Renton (or let him be killed) at the hotel
+
+* Kill Anna Navarre
+    * Kill Anna Navarre at any point from the 747 onwards
+
+* Kill Gunther Hermann
+    * Kill Gunther Hermann at some point in Paris
+
+* Kill JoJo
+    * Kill JoJo (or let him be killed) before the raid on the 'Ton
+
+* Kill Toby Atanwe
+    * Kill Toby Atanwe at Morgan Everett's house
+
+* Kill Antoine
+    * Who the hell is Antoine (TODO)
+
+* Kill Chad
+    * Kill Chad in the Paris Catacombs
+
+* Kill both the hostages in the catacombs
+    * Do... exactly what the event says, where it says
+
+* Kill Hela
+    * Kill Hela, the Woman in Black, in the Paris Catacombs
+
+* Kill Renault
+    * Kill Renault somewhere in Paris, I guess (TODO)
+
+* Kill Labrat Bum
+    * Kill the Bum locked up in the VersaLife labs
+
+* Kill The Merchant
+    * Kill "The Merchant" at some point when he spawns
+
+* Kill Le Merchant
+    * Kill "Le Merchant", who spawns in the upper levels of the building you land on when you first arrive in Paris
+
+* Kill Harold the mechanic in the hangar
+    * Kill Harold, who is the mechanic wearing orange, in the hangar underneath the 747
+
+* Kill Aimee
+    * Kill Aimee, the woman in Paris who is sad about her cats that were killed by greasels
+
+* Kill Walton Simons
+    * Kill Walton Simons either in the Ocean Lab or at Area 51
+
+* Kill Joe Greene
+    * Kill Joe Greene either in the Underworld Bar (Mission 2) or at the Free Clinic (Mission 8)
+
+* Free Gunther from jail
+    * Release Gunther from his cell in the first mission of the game before finding the terrorist commander
+
+* Embarrass UNATCO
+    * Walk into the wrong bathroom at HQ in the first mission and talk to the occupant inside (Shannon in the womens bathroom, Chet in the mens)
+
+*  A bomb!
+    * Deal with the shady mechanic at Everett's house and ensure that Jock finds the bomb planted in his helicopter
+
+* Give Josh some food
+    * Give some food (Soy food or a candy bar) to Josh, the kid by the dock at Battery Park in mission 2
+
+* Give Billy some food
+    * Give some food (Soy food or a candy bar) to Billy, the kid inside the kiosk of Castle Clinton in Battery Park in mission 2
+
+* Rescue Ford Schick
+    * Head into the New York sewers during mission 2 and find Ford Schick inside the MJ12 lab.  He must escape alive.  Smuggler will give you the key to the sewers if you talk to him.
+
+* Ignore Paul in the 747 hangar
+    * Kill at least one friendly NSF terrorist in the hangar
+
+* Enter the Bakery
+    * Enter the bakery in Paris
+
+* Fix the water
+    * Fix the water at Brooklyn Bridge Station in mission 3
+
+* Visit Starr in Paris
+    * Enter the apartment of the arms smuggler at number XX in Paris (TODO)
+
+* Give Gilbert a weapon
+    * Give Gilbert Renton a weapon (at the 'Ton) when he asks for it to defend against Jojo in mission 4
+
+* Take the boat out of Battery Park
+    * After destroying the NSF generator in the warehouse, return to Battery Park and use the boat to go back to HQ instead of the helicopter
+
+* Rescue the alley bum
+    * Rescue the bum being mugged on the basketball court in New York during mission 2
+
+* Search the canal
+    * Find the body of the scientist in the collapsed part of Canal Road in Hong Kong
+
+* Help Mercedes and Tessa
+    * Pay for Mercedes and Tessa to get into the Lucky Money  (TODO: Update for LDDP which replaces them with Russ)
+
+* Warn Smuggler
+    * Warn Smuggler of the impending raid during mission 8 (Before going to the Superfreighter) so that he can escape alive
+
+* Help the electrician
+    * Turn off the power in the superfreighter to stop the arcs of electricity
+
+* Get info from Camille
+    * Talk to Camille, the cage dancer in the Paris club, and learn everything she has to tell you
+
+* Talk to Morpheus
+    * Hear everything Morpheus has to say in Morgan Everett's house
+
+* Check flooded zone in the ocean lab
+    * Swim outside and into the broken and flooded section of the ocean lab (TODO: Definitely add some pictures)
+
+* Get Jock Buzzed
+    * Give Jock two beers in the Underworld bar during mission 2
+
+* Party with the Triads
+    * After uniting the triads in Hong Kong (by retrieving the Dragon Tooth Sword ROM encoding from VersaLife), go to the Lucky Money club and talk to both Gordon Quick and Max Chen and receive all of their gifts of wine
+
+* Put Lucius out of his misery
+    * Deactivate the life support for Lucius DeBeers in Morgan Everett's house by using the computer next to him
+
+* Defend Dowd from the ambush
+    * Kill all the MJ12 and UNATCO troopers who ambush you after talking to Stanton Dowd in New York during mission 8
+
+* Let Smuggler Die
+    * The opposite of "Warn Smuggler", do not tell Smuggler about the impending raid during mission 8
+
+* Give Dowd Ambrosia
+    * Find the vial of Ambrosia on the upper decks of the Superfreighter and give it to Stanton Dowd in the graveyard at the end of mission 9
+
+* Let Jock Die
+    * The opposite of "A bomb!", don't deal with the odd mechanic at Everett's house and let Jock explode when you arrive at Area 51
+
+* Save Paul
+    * Kill all the UNATCO Troopers and Men in Black who ambush you at the 'Ton in mission 4.  You will get a message when they are all dead
+
+* Save Miguel
+    * Escort Miguel, the captured NSF terrorist, out of the MJ12 base underneath UNATCO HQ (mission 5).  He must be following you when you talk to Jock to leave.
+
+* Sign up for the Knicks
+    * Throw the basketball into the net during any visit to the New York streets
+
+* Buy the full treatment plan in the clinic
+    * During mission 2, talk to the doctor in the free clinic and buy the full treatment plan
+
+* Extinguish yourself with running water
+    * Get yourself on fire and then use either a toilet, urinal, or shower to extinguish yourself
+
+* Save both hostages in the subway
+    * During mission 2, ensure both hostages in the subway make it onto the train in Battery Park
+
+* Save all 3 hostages in the hotel
+    * During mission 2, eliminate all the terrorists in the hotel without letting Gilbert Renton or the other two hostages on the upper floor die (They can be killed after the terrorists, if necessary)
+
+* Save both hostages in the catacombs
+    * Rescue both hostages from the MJ12 bunker in the catacombs and get them back safely to the Silhouette bunker
+
+* Kill Joseph Manderley
+    * Kill Joseph Manderley during the escape from UNATCO during mission 5
+
+* Escape to Battery Park
+    * After the raid on the 'Ton in mission 4, escape all the way to Battery Park
+
+* Meet Smuggler
+    * Talk to Smuggler at least once during mission 2, 4, or 8 (Any time you visit the New York streets)
+
+* Kill the sick man who wants to die
+    * A junkie in Battery Park during mission 2 and 3 is sick with the Gray Death and wants to die.  Grant him his wish.
+
+* Help the Junkie on Tonnochi Road
+    * A junkie is living on the floor under construction in Kings Tower on Tonnochi Road (Maggie Chow's building).  Give her some money to help her deal with the withdrawal she is going through.
+
+* Get maps of the VersaLife building
+    * Talk to the man in the Old China Hand bar by the Hong Kong canal and get the maps of VersaLife from him
+
+* Use 30 toilets
+    * Find 30 toilets and flush them.  Toilets in places like UNATCO HQ will count again on subsequent visits (Different versions of the map).
+
+* Use 20 urinals
+    * Find 20 urinals and flush them.  Urinals in places like UNATCO HQ will count again on subsequent visits (Different versions of the map).
+
+* Free Tim from the Vandenberg storage room
+    * Talk to Tim, the man locked in the storage room inside the main building at Vandenberg
+
+* Find the man locked in the bathroom
+    * Talk the Dr. Bernard, who is locked inside the bathroom at the missile silo
+
+* Learn Gunther's Killphrase
+    * Learn Gunther's killphrase by asking Jaime Reyes to stay at UNATCO during the escape (mission 5), then meeting up with him at the cafe in Paris
+
+* Learn both parts of Anna's Killphrase
+    * Learn both parts of Anna's killphrase by logging into Manderley's computer for one part, and then any other computer in HQ for the other part
+
+* Jump!  You can make it!
+    * Jump down the fan shaft inside the hangar at Area 51
+
+* Visit the Hong Kong police vault
+    * Enter the vault underneath the police station in the Wan Chai Market in Hong Kong
+
+* Enter the sunken ship at Liberty Island
+    * Swim down and enter the sunken ship just off the North Dock of Liberty Island during the first mission
+
+* Spin 3 ships wheels
+    * Find 3 ships wheels (either on walls or attached to a boat) and give them a spin
+
+* Activate both of the bots at Vandenberg
+    * Turn the power on (via the outside and inside generators) at Vandenberg, then enter the Security Bay and let both Military Bots out
+
+* Take a dip in Tracer Tong's hot tub
+    * Jump into the tub of water in Tong's Lab in Hong Kong
+
+* Use Jock's Toilet
+    * Enter Jock's apartment on Tonnochi Road in Hong Kong (Across from Maggie Chow) and use the toilet
+
+* Kill 5 Greasels
+* Kill 5 Karkians
+* Kill 40 rats
+    * Exactly what it says
+
+* Blow up a gas station
+    * Blow up the gas pumps at the gas station
+
+* Kill 15 UNATCO Troopers
+* Kill 15 NSF Terrorists
+* Kill 25 MJ12 Troopers
+* Kill 10 MJ12 Commandos
+    * Actually kill them, not just knock them out
+
+* Destroy 5 Military Bots
+* Destroy 5 Walking Security Bots
+* Destroy 15 commercial grade Security Bots
+* Destroy 15 Spider Bots
+    * Actually blow them up, not just disable them
+
+* Use the only toilet in Vandenberg
+    * Destroy the four bots outside to gain access to the Comms building, then flush the one toilet inside
+
+* Access the engine room on the boat in the Hong Kong canals
+    * Get onto the fancy looking boat in the canals, then interact with the hanging lanterns next to the stairs to open a secret compartment.  Enter it to complete this goal.
+
+* Stomp 3 humans to death
+    * Jump on a humans head to kill them.  You can't do stomp damage to a friendly human, so whack 'em a bit until they're angry first, if you need to.
+
+* Knock out 15 UNATCO Troopers
+* Knock out 15 NSF Terrorists
+* Knock out 25 MJ12 Troopers
+* Knock out 2 MJ12 Commandos
+    * Knock them out with poison, baton, prod, etc
+
+* Release the gas in the MJ12 Helibase
+    * Go into the vents below and use the keypad to purge the system, releasing gas into the vents and the barracks area below
