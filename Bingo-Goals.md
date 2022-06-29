@@ -252,6 +252,8 @@
 * Use the only toilet in Vandenberg
     * Destroy the four bots outside to gain access to the Comms building, then flush the one toilet inside
 
+* Chug water 30 times
+    * Rapidly drink all of the water out of a water fountain or water cooler.  Repeat 30 times.
 
 
 # General Anti-Social Behaviour
