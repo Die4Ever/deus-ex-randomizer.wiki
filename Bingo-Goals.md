@@ -245,7 +245,7 @@
     * Go into the electrical corner of the airfield where there are arcs of electricity and hack the panel to shut off the power.
 
 * Bring the terrorist commander to the bar
-    * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.
+    * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.  You have to put him down for it to count.
 
 # Potty Humour
 
