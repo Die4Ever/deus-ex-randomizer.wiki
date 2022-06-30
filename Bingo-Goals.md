@@ -238,6 +238,15 @@
 * Release the gas in the MJ12 Helibase
     * Go into the vents below and use the keypad to purge the system, releasing gas into the vents and the barracks area below
 
+* Change clothes at 3 different clothes racks
+    * Use a rack of hanging clothes to get changed.  Repeat at three unique clothes racks.
+
+* Shut off the electricity at the airfield
+    * Go into the electrical corner of the airfield where there are arcs of electricity and hack the panel to shut off the power.
+
+* Bring the terrorist commander to the bar
+    * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.
+
 # Potty Humour
 
 * Use 30 toilets
