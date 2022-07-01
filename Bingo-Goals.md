@@ -178,7 +178,7 @@
 * Give Gilbert a weapon
     * Give Gilbert Renton a weapon (at the 'Ton) when he asks for it to defend against Jojo in mission 4
 
-* Rescue the alley bum
+* Rescue the bum on the basketball court
     * Rescue the bum being mugged on the basketball court in New York during mission 2
 
 * Help the electrician
