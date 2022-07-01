@@ -295,6 +295,13 @@
         * Mission 3 (New York, finding Lebedev)
         * Mission 8 (New York, Finding Dowd)
 
+* Read news about the Lunar Mining Complex
+    * These are in the following missions
+        * Mission 2 (New York, finding the generator)
+        * Mission 3 (New York, finding Lebedev)
+        * Mission 6 (Hong Kong)
+
+
 * Learn Jenny's phone number
     * This is on a datacube in the outside part of the NYC dockyards
 
