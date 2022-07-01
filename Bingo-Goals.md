@@ -290,7 +290,7 @@
 
 * Read 4 newspaper articles by Joe Greene
     * These are in the following missions
-        * Mission 1 (Liberty Island) (2 different articles
+        * Mission 1 (Liberty Island) (2 different articles)
         * Mission 2 (New York, finding the generator)
         * Mission 3 (New York, finding Lebedev)
         * Mission 8 (New York, Finding Dowd)
