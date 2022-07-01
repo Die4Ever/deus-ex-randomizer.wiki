@@ -264,6 +264,39 @@
 * Chug water 30 times
     * Rapidly drink all of the water out of a water fountain or water cooler.  Repeat 30 times.
 
+# Light Reading
+
+* Read all 6 Know Your Enemy bulletins
+    * These bulletins are on the Public Access terminal in the UNATCO HQ breakroom in mission 1 and 3
+* Read 4 parts of Jacob's Shadow
+    * These are in the following missions
+        * Mission 2 (New York, finding the generator)
+        * Mission 3 (New York, finding Lebedev)
+        * Mission 4 (New York, uncovering UNATCO)
+        * Mission 6 (Hong Kong)
+        * Mission 9 (New York, dockyards, superfreighter, graveyard)
+        * Mission 10 (Paris)
+        * Mission 12 (Vandenberg)
+        * Mission 15 (Area 51)
+* Read 4 parts of The Man Who Was Thursday
+    * These are in the following missions
+        * Mission 2 (New York, finding the generator)
+        * Mission 3 (New York, finding Lebedev)
+        * Mission 4 (New York, uncovering UNATCO)
+        * Mission 10 (Paris)
+        * Mission 12 (Vandenberg)
+        * Mission 14 (Ocean Lab)
+        * Mission 15 (Area 51)
+
+* Read 4 newspaper articles by Joe Greene
+    * These are in the following missions
+        * Mission 1 (Liberty Island) (2 different articles
+        * Mission 2 (New York, finding the generator)
+        * Mission 3 (New York, finding Lebedev)
+        * Mission 8 (New York, Finding Dowd)
+
+* Learn Jenny's phone number
+    * This is on a datacube in the outside part of the NYC dockyards
 
 # General Anti-Social Behaviour
 
