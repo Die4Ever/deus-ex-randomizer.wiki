@@ -1,3 +1,5 @@
+When editing config files, lines that start with a semicolon (`;`) are ignored.
+
 ## Installation Instructions
 <details>
 <summary>Click to expand Installation Instructions...</summary>
@@ -32,11 +34,19 @@ Or RSD https://www.moddb.com/mods/gmdx/addons/version-rsd-beta-10-future-officia
 
 Download `GMDXRandomizer.u` from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
 
-Copy `GMDXRandomizer.u` into the game's `System` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System`
+Copy `GMDXRandomizer.u` into the game's `System` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System\`
 
-Edit the `GMDX.ini` file which is probably in `%UserProfile%\Documents\Deus Ex\GMDXv9\System` or `%UserProfile%\Documents\Deus Ex\GMDXvRSD\System`, or `GMDXv10.ini` which is probably in `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System`
+### For GMDX v9 and RSD
+
+Edit the `GMDX.ini` file which is probably in `%UserProfile%\Documents\Deus Ex\GMDXv9\System\` or `%UserProfile%\Documents\Deus Ex\GMDXvRSD\System\`
 
 In the `[Engine.Engine]` section, change `DefaultGame` from `DefaultGame=DeusEx.DeusExGameInfo` to `DefaultGame=GMDXRandomizer.DXRandoGameInfo` and change `Root` from `Root=DeusEx.DeusExRootWindow` to `Root=GMDXRandomizer.DXRandoRootWindow`
+
+### For GMDX v10
+
+Edit the `GMDXv10.ini` file which is probably in `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System\`
+
+In the `[Engine.Engine]` section, change `DefaultGame` from `DefaultGame=RF.RFGameInfo` to `DefaultGame=GMDXRandomizer.DXRandoGameInfo` and change `Root` from `Root=RF.RFRootWindow` to `Root=GMDXRandomizer.DXRandoRootWindow`
 
 GMDX Randomizer is in early alpha testing and does not support all of the features that the vanilla randomizer has.
 </details>
