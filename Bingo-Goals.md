@@ -49,7 +49,13 @@
     * Kill Hela, the Woman in Black, in the Paris Catacombs
 
 * Kill Renault
-    * Kill Renault somewhere in Paris, I guess (TODO)
+    * Kill Renault, the man in the bar of the Paris hostel who asks you to steal Zyme
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Renault](images/BingoGoals/Renault.png)
+
+      </details>
 
 * Kill Labrat Bum
     * Kill the Bum locked up in the VersaLife labs
@@ -62,9 +68,21 @@
 
 * Kill Harold the mechanic in the hangar
     * Kill Harold, who is the mechanic wearing orange, in the hangar underneath the 747
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Harold](images/BingoGoals/Harold.png)
+
+      </details>
 
 * Kill Aimee
     * Kill Aimee, the woman in Paris who is sad about her cats that were killed by greasels
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Aimee](images/BingoGoals/Aimee.png)
+
+      </details>
 
 * Kill Walton Simons
     * Kill Walton Simons either in the Ocean Lab or at Area 51
