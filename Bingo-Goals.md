@@ -98,7 +98,12 @@
 
 * Kill the sick man who wants to die
     * A junkie in Battery Park during mission 2 and 3 is sick with the Gray Death and wants to die.  Grant him his wish.
+    * <details>
+      <summary>Mugshot</summary>
 
+      ![Sick Man](images/BingoGoals/SickMan.png)
+
+      </details>
 
 # People to talk to
 
