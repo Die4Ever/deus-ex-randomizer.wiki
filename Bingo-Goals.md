@@ -35,7 +35,7 @@
     * <details>
           <summary>Mugshot</summary>
 
-          ![Antoine](images/BingoGoals/Antoine.png)
+![Antoine](images/BingoGoals/Antoine.png)
 
       </details>
 
