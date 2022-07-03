@@ -306,7 +306,7 @@
         * Mission 14 (Ocean Lab)
             * In the main part of the Ocean Lab
         * Mission 15 (Area 51)
-            * Not actually present in the game (Rando should maybe add it back in?)
+            * In sector 3, the map where Helios is
 
 * Read 4 newspaper articles by Joe Greene
     * These are in the following missions
