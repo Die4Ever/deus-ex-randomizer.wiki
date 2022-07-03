@@ -32,7 +32,7 @@
 
 * Kill Antoine
     * Kill Antoine, the guy selling bioelectric cells in the Paris club
-<details>
+    * <details>
       <summary>Mugshot</summary>
 
 ![Antoine](images/BingoGoals/Antoine.png)
