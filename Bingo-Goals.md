@@ -35,8 +35,9 @@
 <details>
       <summary>Mugshot</summary>
 
-      ![Antoine](images/BingoGoals/Antoine.png)
+hello
 </details>
+![Antoine](images/BingoGoals/Antoine.png)
 
 * Kill Chad
     * Kill Chad in the Paris Catacombs
