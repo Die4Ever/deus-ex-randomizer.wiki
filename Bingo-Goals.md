@@ -33,11 +33,11 @@
 * Kill Antoine
     * Kill Antoine, the guy selling bioelectric cells in the Paris club
     * <details>
-      <summary>Mugshot</summary>
+          <summary>Mugshot</summary>
 
-![Antoine](images/BingoGoals/Antoine.png)
+          ![Antoine](images/BingoGoals/Antoine.png)
 
-</details>
+      </details>
 
 * Kill Chad
     * Kill Chad in the Paris Catacombs
