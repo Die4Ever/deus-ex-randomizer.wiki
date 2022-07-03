@@ -269,37 +269,67 @@
 * Read all 6 Know Your Enemy bulletins
     * These bulletins are on the Public Access terminal in the UNATCO HQ breakroom in mission 1 and 3
 * Read 4 parts of Jacob's Shadow
-    * These are in the following missions
+    * The parts are in the following missions
         * Mission 2 (New York, finding the generator)
+            * In the sewers
         * Mission 3 (New York, finding Lebedev)
+            * In the helipad
         * Mission 4 (New York, uncovering UNATCO)
+            * In the hotel
         * Mission 6 (Hong Kong)
+            * In the Wan Chai Market
         * Mission 9 (New York, dockyards, superfreighter, graveyard)
+            * In the lower decks of the Superfreighter
         * Mission 10 (Paris)
+            * In the DuClare Chateau
         * Mission 12 (Vandenberg)
+            * In both the main Vandenberg area, and the inner area where Gary Savage is (Same part in each map)
         * Mission 15 (Area 51)
+            * The same part is in
+                * In the outside part of Area 51
+                * In Sector 2 of Area 51 (With the living quarters)
+                * In Sector 3 of Area 51 (The map where Helios is)
+
 * Read 4 parts of The Man Who Was Thursday
     * These are in the following missions
         * Mission 2 (New York, finding the generator)
+            * Inside the hotel
+            * In the sewers
         * Mission 3 (New York, finding Lebedev)
+            * In the helipad
         * Mission 4 (New York, uncovering UNATCO)
+            * In the hotel
         * Mission 10 (Paris)
+            * In the first level in Paris (on the way to the catacombs)
         * Mission 12 (Vandenberg)
+            * In the main outside map of Vandenberg
         * Mission 14 (Ocean Lab)
+            * In the main part of the Ocean Lab
         * Mission 15 (Area 51)
+            * Not actually present in the game (Rando should maybe add it back in?)
 
 * Read 4 newspaper articles by Joe Greene
     * These are in the following missions
         * Mission 1 (Liberty Island) (2 different articles)
+            * Both inside UNATCO HQ
         * Mission 2 (New York, finding the generator)
+            * In the warehouse map with the generator
         * Mission 3 (New York, finding Lebedev)
+            * The same article is in
+                * Inside the 747
+                * In the helibase
+                * In Brooklyn Bridge Station (twice)
         * Mission 8 (New York, Finding Dowd)
+            * In the streets
 
 * Read news about the Lunar Mining Complex
     * These are in the following missions
         * Mission 2 (New York, finding the generator)
+            * In the streets
         * Mission 3 (New York, finding Lebedev)
+            * In the helibase
         * Mission 6 (Hong Kong)
+            * In the Wan Chai Market and the Lucky Money (Same article)
 
 
 * Learn Jenny's phone number
