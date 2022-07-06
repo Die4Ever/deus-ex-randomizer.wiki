@@ -168,7 +168,7 @@
     * Enter the bakery in Paris
 
 * Visit Starr in Paris
-    * Enter the apartment of the arms smuggler at number XX in Paris (TODO)
+    * Enter the apartment of the arms smuggler at number 11 in Paris
 
 * Take the boat out of Battery Park
     * After destroying the NSF generator in the warehouse, return to Battery Park and use the boat to go back to HQ instead of the helicopter
