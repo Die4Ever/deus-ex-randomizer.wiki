@@ -32,6 +32,12 @@
 
 * Kill Antoine
     * Kill Antoine, the guy selling bioelectric cells in the Paris club
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Antoine](images/BingoGoals/Antoine.png)
+
+      </details>
 
 * Kill Chad
     * Kill Chad in the Paris Catacombs
@@ -43,7 +49,13 @@
     * Kill Hela, the Woman in Black, in the Paris Catacombs
 
 * Kill Renault
-    * Kill Renault somewhere in Paris, I guess (TODO)
+    * Kill Renault, the man in the bar of the Paris hostel who asks you to steal Zyme
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Renault](images/BingoGoals/Renault.png)
+
+      </details>
 
 * Kill Labrat Bum
     * Kill the Bum locked up in the VersaLife labs
@@ -56,9 +68,21 @@
 
 * Kill Harold the mechanic in the hangar
     * Kill Harold, who is the mechanic wearing orange, in the hangar underneath the 747
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Harold](images/BingoGoals/Harold.png)
+
+      </details>
 
 * Kill Aimee
     * Kill Aimee, the woman in Paris who is sad about her cats that were killed by greasels
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Aimee](images/BingoGoals/Aimee.png)
+
+      </details>
 
 * Kill Walton Simons
     * Kill Walton Simons either in the Ocean Lab or at Area 51
@@ -74,7 +98,12 @@
 
 * Kill the sick man who wants to die
     * A junkie in Battery Park during mission 2 and 3 is sick with the Gray Death and wants to die.  Grant him his wish.
+    * <details>
+      <summary>Mugshot</summary>
 
+      ![Sick Man](images/BingoGoals/SickMan.png)
+
+      </details>
 
 # People to talk to
 
@@ -139,7 +168,7 @@
     * Enter the bakery in Paris
 
 * Visit Starr in Paris
-    * Enter the apartment of the arms smuggler at number XX in Paris (TODO)
+    * Enter the apartment of the arms smuggler at number 11 in Paris
 
 * Take the boat out of Battery Park
     * After destroying the NSF generator in the warehouse, return to Battery Park and use the boat to go back to HQ instead of the helicopter
@@ -168,6 +197,8 @@
 * Access the engine room on the boat in the Hong Kong canals
     * Get onto the fancy looking boat in the canals, then interact with the hanging lanterns next to the stairs to open a secret compartment.  Enter it to complete this goal.
 
+* Pass through the spinning room
+    * Walk through the spinning hallway in the ventilation ducts of the shipyard on the way to or from the Superfreighter
 
 
 # Things to do
@@ -246,6 +277,15 @@
 
 * Bring the terrorist commander to the bar
     * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.  You have to put him down for it to count.
+
+* Open the blast doors at Area 51
+    * Open the blast doors at Area 51 using the computer at the top of the flight tower
+
+* Make the NSF surrender in the Mole People tunnels
+    * Talk to the NSF leader in the Mole People hideout and get him to surrender
+
+* Open the cages in the UNATCO MJ12 Lab
+    * While escaping the lab, open the cages with either the button in the back room, or by using the security computer
 
 # Potty Humour
 
@@ -331,14 +371,20 @@
         * Mission 6 (Hong Kong)
             * In the Wan Chai Market and the Lucky Money (Same article)
 
+* Read about the four clones in Area 51
+    * These are on four datacubes in Sector 4 of Area 51 (Where Bob Page and the cloning tubes are)
 
 * Learn Jenny's phone number
     * This is on a datacube in the outside part of the NYC dockyards
+
+* Learn Maggie Chow's birthday
+    * This is on a datacube somewhere on Tonnochi Road in Hong Kong (The map where Maggie Chow lives)
 
 # General Anti-Social Behaviour
 
 * Kill 5 Greasels
 * Kill 5 Karkians
+* Kill 5 Grays
 * Kill 40 rats
     * Exactly what it says
 
@@ -363,3 +409,6 @@
 
 * Stomp 3 humans to death
     * Jump on a humans head to kill them.  You can't do stomp damage to a friendly human, so whack 'em a bit until they're angry first, if you need to.
+
+* Slaughter the Mole People
+    * Kill a lot of the mole people in New York.  This will trigger when there are only 4 mole people (or less) left.
