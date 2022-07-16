@@ -83,6 +83,43 @@ Continuing past the room with the table will lead you to a small walkway next to
 
 ***
 
+# NSF Warehouse (Mission 2)
+
+After destroying the generator, the location of Jock's helicopter is randomized.
+ 
+## Roof of Warehouse (Vanilla)
+
+Jock can be found on the roof of the warehouse, exactly where Alex says he should be
+
+![](images/2_NYCWarehouse/Vanilla.png)
+
+## Rooftop across the street
+
+Jock can be found just across the street from the Warehouse rooftop.  Guess he got the wrong building.
+
+![](images/2_NYCWarehouse/AcrossStreet.png)
+
+## Behind the warehouse
+
+Sometimes Jock will land at the raised area behind the warehouse
+
+![](images/2_NYCWarehouse/BehindBuilding.png)
+
+## In the Back Alley
+
+Sometimes Jock will land in the alley behind the warehouse
+
+![](images/2_NYCWarehouse/BackAlley.png)
+
+## In the sewers?
+
+Uhhh.... Jock, how did you get down into the sewers?
+
+![](images/2_NYCWarehouse/Sewercopter.png)
+
+
+***
+
 # Battery Park (Mission 3)
 
 When revisiting Battery Park, Harley Filben and a pair of bums (Curly and a woman) are randomized.  Harley Filben will sell you the password that you can give to Curly so that he can tell you the code to the phone booth that takes you to the mole people.  The code can also be found in a book (Curly's Journal), which will be randomized in the level also.  Depending on your settings and your inventory, you may also be able to hack the keypad in the phone booth making this whole adventure optional.
