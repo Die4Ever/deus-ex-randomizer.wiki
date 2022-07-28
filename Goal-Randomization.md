@@ -373,7 +373,7 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Versalife Labs (Mission 6)
 
-The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.  Uploading the ROM encoding is mandatory before you can progress.
+The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.  Uploading the ROM encoding is mandatory before you can progress. The computer for the radiation chamber controls is also randomized into the same pool of locations.
 
 ## ROM Encoding Room (Vanilla)
 
@@ -392,6 +392,12 @@ The computer can sometimes be found on a table in the barracks just down the hal
 Sometimes the computer will be in a corner of the main lab
 
 ![](images/6_HKMJ12Lab/MainLabs.png)
+
+## Radioactive Lab
+
+The computer can be in the Radioactive Lab, where the radioactive chamber controls computer normally is.
+
+![](images/6_HKMJ12Lab/RadioactiveLab.png)
 
 ## Radioactive Chamber
 
@@ -611,6 +617,12 @@ A keypad can appear in the standard location on the inside power generator.
 A keypad can appear in the standard location in a small compartment on the outside power generators.
 
 ![](images/12_VandenbergCmd/VanillaOutside.png)
+
+## Roof
+
+A keypad can appear on the roof near the vanilla starting location and Carla Brown.
+
+![](images/12_VandenbergCmd/Roof.png)
 
 ***
 
