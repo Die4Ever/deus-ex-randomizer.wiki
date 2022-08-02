@@ -6,8 +6,8 @@ When "Randomize Goal Locations" is enabled, the Deus Ex Randomizer will move cer
 ***
 
 # Liberty Island (Mission 1)
+<details>
 In the first mission, the location of the NSF Commander has been randomized into one of five locations.  Without sequence breaking, it is necessary to find the commander before you can progress.  Once you have talked to (or killed) the commander, all NSF troops on the island will die.
-
 
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
@@ -33,10 +33,12 @@ The commander can spawn on the upper level of the outside area of the statue bas
 The commander can also stay in his vanilla location at the top of the statue
 
 ![Commander at top of statue](images/1_LibertyIsland/Vanilla.png)
+</details>
 
-***
+# Battery Park and Hell's Kitchen (Mission 2)
+<details>
+# Battery Park
 
-# Battery Park (Mission 2)
 In the second mission, the barrel of ambrosia has been randomized.  This is an optional objective and *can* be skipped.  The barrel can be randomized into one of seven locations.
 
 ## Control Room
@@ -81,8 +83,6 @@ Continuing past the room with the table will lead you to a small walkway next to
 
 ![](images/2_BatteryParkAmbrosia/Walkway.png)
 
-***
-
 # NSF Warehouse (Mission 2)
 
 After destroying the generator, the location of Jock's helicopter is randomized.
@@ -116,10 +116,10 @@ Sometimes Jock will land in the alley behind the warehouse
 Uhhh.... Jock, how did you get down into the sewers?
 
 ![](images/2_NYCWarehouse/Sewercopter.png)
+</details>
 
-
-***
-
+# Battery Park and Airfield (Mission 3)
+<details>
 # Battery Park (Mission 3)
 
 When revisiting Battery Park, Harley Filben and a pair of bums (Curly and a woman) are randomized.  Harley Filben will sell you the password that you can give to Curly so that he can tell you the code to the phone booth that takes you to the mole people.  The code can also be found in a book (Curly's Journal), which will be randomized in the level also.  Depending on your settings and your inventory, you may also be able to hack the keypad in the phone booth making this whole adventure optional.
@@ -259,11 +259,10 @@ The soldier can appear in front of the security tower to the South-West
 The soldier can appear on the docks to the West.  This is where he would normally be in an unrandomized game.
 
 ![](images/3_AirfieldKeyGuy/Vanilla.png)
-
-***
+</details>
 
 # NSF HQ (Mission 4)
-
+<details>
 In this level, the computer that opens the door in the rooftop building has been moved.  Keep in mind that on top of finding the computer, you need to either hack it or use the password (that you will likely need to find) to log in.
 
 ## First Floor Break Room
@@ -307,9 +306,10 @@ The computer can appear in the corner of the furthest back room of the basement,
 The computer can also stay in its standard spot next to the sealed door on the rooftop.
 
 ![](images/4_NSFHQ/Vanilla.png)
+</details>
 
-***
-
+# Jailbreak (Mission 5)
+<details>
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
 In order to leave the lab, you are supposed to receive a keycode from Daedalus after finding Paul.  The keypad to leave the facility can potentially be hacked, which makes this potentially an optional objective.  Depending on whether or not you saved Paul, you will either be looking for (living) Paul or his (dead) body.
@@ -367,10 +367,10 @@ Sometimes Alex needs a bit of privacy and likes to use Manderley's private bathr
 Alex will occasionally hang out in the office on the west side of the upper floor
 
 ![](images/5_UnatcoHQ/WestOffice.png)
+</details>
 
-
-***
-
+# Hong Kong (Mission 6)
+<details>
 # Versalife Labs (Mission 6)
 
 The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.  Uploading the ROM encoding is mandatory before you can progress. The computer for the radiation chamber controls is also randomized into the same pool of locations.
@@ -404,9 +404,10 @@ The computer can be in the Radioactive Lab, where the radioactive chamber contro
 Occasionally the computer will be on the floor inside the radioactive test chamber
 
 ![](images/6_HKMJ12Lab/RadioactiveRoom.png)
+</details>
 
-***
-
+# Supergreighter (Mission 9)
+<details>
 # Inside the Superfreighter (Mission 9)
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
@@ -527,9 +528,10 @@ One of the gravestones in the graveyard can be opened, revealing a tunnel undern
 The jammer can occasionally be found in a ledge in this tunnel.
 
 ![](images/9_Graveyard/OnLedgeUnderMovableGrave.png)
+</details>
 
-***
-
+# Paris (Missions 10 and 11)
+<details>
 # Cathedral of the Knights Templar (Mission 11)
 
 Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.  Establishing the system uplink is mandatory before you can progress.
@@ -575,9 +577,10 @@ The computer can sometimes be found on the bridge between the 2 towers
 The computer can sometimes be found in its standard location in the basement at the back of the Western building
 
 ![](images/11_Cathedral/Vanilla.png)
+</details>
 
-***
-
+# Vandenberg (Missions 12 and 14)
+<details>
 # Vandenberg Command Center (Mission 12)
 
 Two keypads must be activated in order to restore power to the bot garage.  This will allow you to release two Military Bots which can assist in destroying the enemy Military Bots (Once all enemy bots are destroyed, you will be able to access the Comm Station).  The Comm Station allows you to access the tunnels, where you can find the key that lets you open the doors to the actual computer area of the base where Gary Savage is hiding (along with Daedalus).  Releasing the bots is optional (since you can destroy the enemy bots with rockets, LAMs, etc).  Going through the tunnels to get the key may even be optional as well, as (depending on your settings) you may be able to use lockpicks or destroy the doors it unlocks.
@@ -659,4 +662,4 @@ Howard Strong can appear on the sixth floor of the silo (Hey, this is a real pic
 Howard Strong can also appear in his standard location on a cherry picker on the second floor of the silo.  He'll probably just kill himself with LAMs here.
 
 ![](images/14_Silo/Vanilla.png)
-
+</details>
