@@ -60,6 +60,7 @@ The boat can be near the storage hut in front of the statue.
 
 # Battery Park and Hell's Kitchen (Mission 2)
 <details>
+
 # Battery Park
 
 In the second mission, the barrel of ambrosia has been randomized.  This is an optional objective and *can* be skipped.  The barrel can be randomized into one of seven locations.
@@ -207,6 +208,7 @@ Uhhh.... Jock, how did you get down into the sewers?
 
 # Battery Park and Airfield (Mission 3)
 <details>
+
 # Battery Park (Mission 3)
 
 When revisiting Battery Park, Harley Filben and a pair of bums (Curly and a woman) are randomized.  Harley Filben will sell you the password that you can give to Curly so that he can tell you the code to the phone booth that takes you to the mole people.  The code can also be found in a book (Curly's Journal), which will be randomized in the level also.  Depending on your settings and your inventory, you may also be able to hack the keypad in the phone booth making this whole adventure optional.
@@ -397,6 +399,7 @@ The computer can also stay in its standard spot next to the sealed door on the r
 
 # Jailbreak (Mission 5)
 <details>
+
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
 In order to leave the lab, you are supposed to receive a keycode from Daedalus after finding Paul.  The keypad to leave the facility can potentially be hacked, which makes this potentially an optional objective.  Depending on whether or not you saved Paul, you will either be looking for (living) Paul or his (dead) body.
@@ -458,6 +461,7 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Hong Kong (Mission 6)
 <details>
+
 # Versalife (Mission 6)
 
 You can get the code to the labs from Mr. Hundly (the supervisor), or John Smith (the disgruntled employee). Both their locations are randomized along with the locations of some of the other employees.
@@ -519,6 +523,7 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 
 # Superfreighter (Mission 9)
 <details>
+
 # Inside the Superfreighter (Mission 9)
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
@@ -643,6 +648,7 @@ The jammer can occasionally be found in a ledge in this tunnel.
 
 # Paris (Missions 10 and 11)
 <details>
+
 # Cathedral of the Knights Templar (Mission 11)
 
 Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.  Establishing the system uplink is mandatory before you can progress.
@@ -692,6 +698,7 @@ The computer can sometimes be found in its standard location in the basement at 
 
 # Vandenberg (Missions 12 and 14)
 <details>
+
 # Vandenberg Command Center (Mission 12)
 
 Two keypads must be activated in order to restore power to the bot garage.  This will allow you to release two Military Bots which can assist in destroying the enemy Military Bots (Once all enemy bots are destroyed, you will be able to access the Comm Station).  The Comm Station allows you to access the tunnels, where you can find the key that lets you open the doors to the actual computer area of the base where Gary Savage is hiding (along with Daedalus).  Releasing the bots is optional (since you can destroy the enemy bots with rockets, LAMs, etc).  Going through the tunnels to get the key may even be optional as well, as (depending on your settings) you may be able to use lockpicks or destroy the doors it unlocks.
