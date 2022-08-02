@@ -406,7 +406,7 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 ![](images/6_HKMJ12Lab/RadioactiveRoom.png)
 </details>
 
-# Supergreighter (Mission 9)
+# Superfreighter (Mission 9)
 <details>
 # Inside the Superfreighter (Mission 9)
 
