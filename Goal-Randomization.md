@@ -549,7 +549,7 @@ The five tri-hull weld points in the superfreighter have been moved making for a
 
 ## Big Fan
 
-A weld point can appear inside the large fan chamber, near the bottom.  You can see the weld point through the window if it is there.  This location can be tricky to deal with, as LAMs will float up and away due to the fan
+A weld point can appear inside the large fan chamber, near the bottom.  You can see the weld point through the window if it is there.  This location can be tricky to deal with, as LAMs will float up and away due to the fan. You can use the computer to disable the fan.
 
 ![](images/9_ShipBelow/BigFan.png)
 
