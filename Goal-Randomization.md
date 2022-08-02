@@ -108,8 +108,54 @@ Continuing past the room with the table will lead you to a small walkway next to
 
 # NSF Warehouse (Mission 2)
 
+## Generator Computer
+
+This computer can be used to blow up the generator by disabling the cooling. There's also a computer in the basement that can be randomized into any of these same locations.
+
+## Generator Computer Room (Vanilla)
+
+This is the normal spot for the generator computer.
+
+![Vanilla](images/2_NYCWarehouse/GeneratorVanilla.png)
+
+## Basement Computer Room
+
+This is the normal spot for the email computer, but now the generator control computer can be down here instead.
+
+![Basement](images/2_NYCWarehouse/ComputerBasement.png)
+
+## Abandoned Apartment Building
+
+The abandoned apartment building across from the warehouse.
+
+![Apartments](images/2_NYCWarehouse/ComputerApartment.png)
+
+## Billboard
+
+The computer can be on the ledge for the Holy Smokes billboard.
+
+![Billboard](images/2_NYCWarehouse/ComputerHolySmokes.png)
+
+## The Generator
+
+You need to destroy this generator.
+
+## Warehouse Ground Floor (Vanilla)
+
+This is where the generator normally is.
+
+![Vanilla](images/2_NYCWarehouse/GeneratorVanilla.png)
+
+## Abandoned Apartment Building
+
+The generator can be in the abandoned apartment building, under the broken floor.
+
+![Apartments](images/2_NYCWarehouse/GeneratorApartment.png)
+
+## Jock
+
 After destroying the generator, the location of Jock's helicopter is randomized.
- 
+
 ## Roof of Warehouse (Vanilla)
 
 Jock can be found on the roof of the warehouse, exactly where Alex says he should be
