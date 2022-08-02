@@ -458,6 +458,30 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 
 # Hong Kong (Mission 6)
 <details>
+# Versalife (Mission 6)
+
+You can get the code to the labs from Mr. Hundly (the supervisor), or John Smith (the disgruntled employee). Both their locations are randomized along with the locations of some of the other employees.
+
+## Water Coolers (1st, 2nd, and 3rd floor)
+
+Any of these employees can be at one of the water coolers.
+
+![Water Cooler](images/6_Versalife/SupervisorWater.png)
+
+## Break Room 2nd and 3rd Floor
+
+Any of them can be in either of the break rooms.
+
+![Break Room 2nd Floor](images/6_Versalife/SupervisorBreakRoom.png)
+
+![Break Room 3rd Floor](images/6_Versalife/SupervisorBreakRoom3rdFloor.png)
+
+## Cubicles (1st, 2nd, and 3rd floor)
+
+Any of these employees, except for Mr. Hundly the supervisor, can be sitting at a cubicle on the 1st, 2nd, or 3rd floor.
+
+![Cubicle](images/6_Versalife/EmployeeCubicle.png)
+
 # Versalife Labs (Mission 6)
 
 The computer that you need to use to upload the Dragon Tooth Sword ROM Encoding is shuffled in the Versalife labs.  Uploading the ROM encoding is mandatory before you can progress. The computer for the radiation chamber controls is also randomized into the same pool of locations.
