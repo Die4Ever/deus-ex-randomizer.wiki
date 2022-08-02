@@ -521,6 +521,25 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 ![](images/6_HKMJ12Lab/RadioactiveRoom.png)
 </details>
 
+# Hell's Kitchen (Mission 8)
+<details>
+
+The locations of Harley Filben, Vinny, and Joe Greene are randomized across different maps.
+
+## Bar
+
+## Bar Table
+
+## Clinic
+
+## Sewers
+
+## Hotel
+
+## Basketball Court
+
+</details>
+
 # Superfreighter (Mission 9)
 <details>
 
@@ -649,6 +668,29 @@ The jammer can occasionally be found in a ledge in this tunnel.
 # Paris (Missions 10 and 11)
 <details>
 
+# Paris Metro and Club
+
+You need to find Nicolette DuClare. She can be in the club, or somewhere outside.
+
+## Club Upstairs (Vanilla)
+
+## Club Back Room
+
+## Apartment
+
+## Hostel
+
+## Bakery
+
+## Metro Stairs
+
+## Pillars
+
+## Media Store
+
+## Alcove Behind Pillar
+
+*** 
 # Cathedral of the Knights Templar (Mission 11)
 
 Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.  Establishing the system uplink is mandatory before you can progress.
@@ -747,6 +789,24 @@ A keypad can appear on the roof near the vanilla starting location and Carla Bro
 
 ***
 
+# Oceanlab UC
+
+The computer with the UC schematics can be in a few different spots on the map. There is another computer that can also be in the same locations, but it's not useful.
+
+## UC Station (Vanilla)
+
+## Upstairs Turret
+
+## South Wing
+
+The non-radioactive room on the south side.
+
+## North Wing
+
+The ledge right in front of the radioactive room.
+
+***
+
 # Silo (Mission 14)
 
 In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.
@@ -780,4 +840,17 @@ Howard Strong can appear on the sixth floor of the silo (Hey, this is a real pic
 Howard Strong can also appear in his standard location on a cherry picker on the second floor of the silo.  He'll probably just kill himself with LAMs here.
 
 ![](images/14_Silo/Vanilla.png)
+
+## Jock
+
+After killing Howard Strong, Jock will appear in a random location.
+
+## Missile Launch (Vanilla)
+
+## Sniper Tower
+
+## Water at the bottom of the missile silo
+
+## Launch Control Computer Room
+
 </details>
