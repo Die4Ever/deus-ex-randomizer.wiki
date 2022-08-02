@@ -152,6 +152,24 @@ The generator can be in the abandoned apartment building, under the broken floor
 
 ![Apartments](images/2_NYCWarehouse/GeneratorApartment.png)
 
+## Alley
+
+The generator can be in the alley near the turret and electrical box.
+
+![Alley](images/2_NYCWarehouse/GeneratorAlley.png)
+
+## Basement
+
+The generator can be in a nook of the basement under the warehouse.
+
+![Basement](images/2_NYCWarehouse/GeneratorBasement.png)
+
+## Sewers
+
+The generator can be in a sewers near the warehouse.
+
+![Sewers](images/2_NYCWarehouse/GeneratorSewers.png)
+
 ## Jock
 
 After destroying the generator, the location of Jock's helicopter is randomized.
