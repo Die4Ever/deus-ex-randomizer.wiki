@@ -420,7 +420,7 @@ Paul can sometimes be found in his standard location in the lab to the North.
 
 # UNATCO HQ (Mission 5)
 
-In order to leave UNATCO HQ, you need to get a nanokey from Alex Jacobson and as such, his location has been randomized.
+In order to leave UNATCO HQ, you need to get a nanokey from Alex Jacobson and as such, his location has been randomized. Jaime's location has also been randomized into the same pool, you need to talk to him if you want to get his gifts later in the game.
 
 ## Jail Cells
 
