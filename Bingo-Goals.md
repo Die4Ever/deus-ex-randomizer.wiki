@@ -200,6 +200,8 @@
 * Pass through the spinning room
     * Walk through the spinning hallway in the ventilation ducts of the shipyard on the way to or from the Superfreighter
 
+* Return to the tube that spawned you
+    * Enter the empty cloning tank in Area 51 Sector 4
 
 # Things to do
 
