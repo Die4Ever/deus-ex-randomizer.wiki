@@ -937,11 +937,15 @@ Howard Strong can also appear in his standard location on a cherry picker on the
 After killing Howard Strong, Jock will appear in a random location.
 
 ## Missile Launch (Vanilla)
+![](images/14_SiloJock/Vanilla.png)
 
 ## Sniper Tower
+![](images/14_SiloJock/SniperTower.png)
 
 ## Water at the bottom of the missile silo
+![](images/14_SiloJock/BottomOfSilo.png)
 
 ## Launch Control Computer Room
+![](images/14_SiloJock/LaunchControl.png)
 
 </details>
