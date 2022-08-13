@@ -396,6 +396,25 @@ The barrel of Ambrosia in the Airfield is also randomized and can be found in on
 ## In the shipping containers
 ![](images/3_AirfieldAmbrosia/Containers.png)
 
+***
+
+# Lebedev's 747 (Mission 3)
+
+The barrel of ambrosia on the 747 has been randomized
+
+## Bedroom
+![](images/3_747Ambrosia/Bedroom.png)
+
+## Cargo Area (Vanilla)
+![](images/3_747Ambrosia/Cargo.png)
+
+## Flight Deck
+![](images/3_747Ambrosia/FlightDeck.png)
+
+## Office
+![](images/3_747Ambrosia/Office.png)
+
+
 </details>
 
 # NSF HQ (Mission 4)
