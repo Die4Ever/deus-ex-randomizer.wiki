@@ -400,7 +400,7 @@ The barrel of Ambrosia in the Airfield is also randomized and can be found in on
 
 # Lebedev's 747 (Mission 3)
 
-The barrel of ambrosia on the 747 has been randomized
+The barrel of ambrosia on the 747 has been randomized and can be either on the plane, or in the hangar around it
 
 ## Bedroom
 ![](images/3_747Ambrosia/Bedroom.png)
@@ -413,6 +413,13 @@ The barrel of ambrosia on the 747 has been randomized
 
 ## Office
 ![](images/3_747Ambrosia/Office.png)
+
+## Near the trailers
+![](images/3_747Ambrosia/NearTrailers.png)
+
+## Near the engine
+![](images/3_747Ambrosia/NearEngines.png)
+
 
 
 </details>
