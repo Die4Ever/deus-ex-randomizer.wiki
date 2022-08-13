@@ -377,7 +377,7 @@ The soldier can appear on the docks to the West.  This is where he would normall
 
 ![](images/3_AirfieldKeyGuy/Vanilla.png)
 
-
+***
 
 The barrel of Ambrosia in the Airfield is also randomized and can be found in one of several locations.
 
