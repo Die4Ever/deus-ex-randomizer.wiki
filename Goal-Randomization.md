@@ -883,16 +883,18 @@ A keypad can appear on the roof near the vanilla starting location and Carla Bro
 The computer with the UC schematics can be in a few different spots on the map. There is another computer that can also be in the same locations, but it's not useful.
 
 ## UC Station (Vanilla)
+![](images/14_OceanlabComputer/UCRoom.png)
 
 ## Upstairs Turret
+![](images/14_OceanlabComputer/BaitStation.png)
 
 ## South Wing
-
 The non-radioactive room on the south side.
+![](images/14_OceanlabComputer/SouthWing.png)
 
 ## North Wing
-
 The ledge right in front of the radioactive room.
+![](images/14_OceanlabComputer/NorthWing.png)
 
 ***
 
