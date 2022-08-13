@@ -117,7 +117,7 @@ This computer can be used to blow up the generator by disabling the cooling. The
 
 This is the normal spot for the generator computer.
 
-![Vanilla](images/2_NYCWarehouse/GeneratorVanilla.png)
+![Vanilla](images/2_NYCWarehouse/ComputerVanilla.png)
 
 ## Basement Computer Room
 
