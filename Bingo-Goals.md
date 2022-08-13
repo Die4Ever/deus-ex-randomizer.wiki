@@ -289,6 +289,9 @@
 * Open the cages in the UNATCO MJ12 Lab
     * While escaping the lab, open the cages with either the button in the back room, or by using the security computer
 
+* Find 3 stolen barrels of Ambrosia
+    * Find 3 of the stolen barrels of Ambrosia.  These are in Battery Park (mission 2), the Helibase (mission 3), the Airfield (mission 3), and the 747 (mission 3).  These barrel locations are all randomized, so look at the Goal Randomization page for more details. 
+
 # Potty Humour
 
 * Use 30 toilets
