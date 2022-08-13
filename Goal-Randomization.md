@@ -753,22 +753,31 @@ The jammer can occasionally be found in a ledge in this tunnel.
 You need to find Nicolette DuClare. She can be in the club, or somewhere outside.
 
 ## Club Upstairs (Vanilla)
+![](images/10_ParisNicolette/ClubUpstairs.png)
 
 ## Club Back Room
+![](images/10_ParisNicolette/ClubBack.png)
 
 ## Apartment
+![](images/10_ParisNicolette/Apartment.png)
 
 ## Hostel
+![](images/10_ParisNicolette/Hostel.png)
 
 ## Bakery
+![](images/10_ParisNicolette/Bakery.png)
 
 ## Metro Stairs
+![](images/10_ParisNicolette/MetroStairs.png)
 
 ## Pillars
+![](images/10_ParisNicolette/Pillars.png)
 
 ## Media Store
+![](images/10_ParisNicolette/MediaStore.png)
 
 ## Alcove Behind Pillar
+![](images/10_ParisNicolette/Alcove.png)
 
 *** 
 # Cathedral of the Knights Templar (Mission 11)
