@@ -303,6 +303,34 @@ Any of the shuffled characters can appear on the North-West side of the upper le
 
 ***
 
+# Helibase (Mission 3)
+
+The barrel of Ambrosia is shuffled in this level.  It can be found in one of several locations.
+
+## Main Entrance (Vanilla)
+![](images/3_HelibaseAmbrosia/MainEntrance.png)
+
+## Women's Bathroom
+![](images/3_HelibaseAmbrosia/Bathroom.png)
+
+## Office
+![](images/3_HelibaseAmbrosia/Office.png)
+
+## Secret Room
+![](images/3_HelibaseAmbrosia/SecretRoom.png)
+
+## Helipad
+![](images/3_HelibaseAmbrosia/Helipad.png)
+
+## Catwalk
+![](images/3_HelibaseAmbrosia/Catwalk.png)
+
+## Break Room
+![](images/3_HelibaseAmbrosia/BreakRoom.png)
+
+
+***
+
 # Airfield (Mission 3)
 
 One NSF soldier is shuffled in this level, as he is the one holding the key to get through the East gate you go through to get into the hangar.  This is technically optional since you can jump through the holes in the gate, or often you can coax an enemy into opening the gate for you.  In the pictures here, the soldier is the one identified as Terrorist13.
