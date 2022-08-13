@@ -376,6 +376,26 @@ The soldier can appear in front of the security tower to the South-West
 The soldier can appear on the docks to the West.  This is where he would normally be in an unrandomized game.
 
 ![](images/3_AirfieldKeyGuy/Vanilla.png)
+
+
+
+The barrel of Ambrosia in the Airfield is also randomized and can be found in one of several locations.
+
+## Docks (Vanilla)
+![](images/3_AirfieldAmbrosia/Docks.png)
+
+## Hangar Door
+![](images/3_AirfieldAmbrosia/HangarDoor.png)
+
+## Near the Electrical Corner
+![](images/3_AirfieldAmbrosia/Electrical.png)
+
+## Near the Satellite
+![](images/3_AirfieldAmbrosia/Satellite.png)
+
+## In the shipping containers
+![](images/3_AirfieldAmbrosia/Containers.png)
+
 </details>
 
 # NSF HQ (Mission 4)
