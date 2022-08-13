@@ -601,16 +601,22 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 The locations of Harley Filben, Vinny, and Joe Greene are randomized across different maps.
 
 ## Bar
+![](images/8_NYC/Bar.png)
 
 ## Bar Table
+![](images/8_NYC/BarTable.png)
 
 ## Clinic
+![](images/8_NYC/Clinic.png)
 
 ## Sewers
+![](images/8_NYC/Sewers.png)
 
 ## Hotel
+![](images/8_NYC/Hotel.png)
 
 ## Basketball Court
+![](images/8_NYC/BasketballCourt.png)
 
 </details>
 
