@@ -125,11 +125,17 @@
 * Get info from Camille
     * Talk to Camille, the cage dancer in the Paris club, and learn everything she has to tell you
 
+* Get info from Achille
+    * Talk to Achille, the man in the Paris Club who wants to spend time with you, and learn everything he has to tell you
+
 * Talk to Morpheus
     * Hear everything Morpheus has to say in Morgan Everett's house
 
 * Help Mercedes and Tessa
-    * Pay for Mercedes and Tessa to get into the Lucky Money  (TODO: Update for LDDP which replaces them with Russ)
+    * Pay for Mercedes and Tessa to get into the Lucky Money
+
+* Let Russ Help
+    * Let Russ pay to get you into the Lucky Money
 
 * Warn Smuggler
     * Warn Smuggler of the impending raid during mission 8 (Before going to the Superfreighter) so that he can escape alive
