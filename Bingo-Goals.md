@@ -105,6 +105,15 @@
 
       </details>
 
+* Let Anna kill Lebedev
+    * Leave the personal quarters of the 747 and let Anna do your job for you
+
+* Kill Lebedev yourself
+    * Kill (don't knock out) Lebedev, yourself.
+
+* Knock out Lebedev
+    * Knock out (don't kill) Lebedev, yourself.
+
 # People to talk to
 
 * Free Gunther from jail
@@ -284,7 +293,7 @@
     * Go into the electrical corner of the airfield where there are arcs of electricity and hack the panel to shut off the power.
 
 * Bring the terrorist commander to the bar
-    * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.  You have to put him down for it to count.
+    * Knock out or kill the terrorist commander on Liberty Island, then carry his body to a bar.  The Underworld Bar in New York will work, as will the Lucky Money in Hong Kong, or the club in Paris.  Even the bottom of the OceanLab (the area with the UC) will work, since it sustains many BARs of pressure.  You have to put him down for it to count.
 
 * Open the blast doors at Area 51
     * Open the blast doors at Area 51 using the computer at the top of the flight tower
