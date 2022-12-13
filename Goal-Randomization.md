@@ -898,6 +898,39 @@ The ledge right in front of the radioactive room.
 
 ***
 
+# Walton Simons at the OceanLab
+
+Walton Simons' location during the exit from the OceanLab has been randomized so you can't just kill him with a well placed LAM anymore!
+
+## Digger (Vanilla)
+![](images/14_Walton/VanillaDigger.png)
+
+## Construction Side Path
+![](images/14_Walton/ConstructionSidePath.png)
+
+## Crew Module
+![](images/14_Walton/CrewModule.png)
+
+## Greasel Lab
+![](images/14_Walton/GreaselLab.png)
+
+## Outside Karkian Lab
+![](images/14_Walton/KarkianLab.png)
+
+## Rooftop
+![](images/14_Walton/SubBaseRoof.png)
+
+## Sub Bay
+![](images/14_Walton/SubBay.png)
+
+## UC Entry (1)
+![](images/14_Walton/UCEntry1.png)
+
+## UC Entry (2)
+![](images/14_Walton/UCEntry2.png)
+
+***
+
 # Silo (Mission 14)
 
 In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.
