@@ -1013,4 +1013,20 @@ Walton Simons' location at Area 51 is now randomized (as long as he is still ali
 ## Reactor Lab
 ![](images/15_Walton/ReactorLab.png)
 
+# Area 51 Blast Door Computer
+The security computer that can open the main blast doors of Area 51 has been randomized so that 
+
+## Tower (Vanilla)
+![](images/15_BlastDoor/Tower.png)
+
+## Command 24
+![](images/15_BlastDoor/Command24.png)
+
+## Hangar
+![](images/15_BlastDoor/Hangar.png)
+
+## Supply Shed
+![](images/15_BlastDoor/SupplyShed.png)
+
+
 </details>
