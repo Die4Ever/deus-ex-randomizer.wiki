@@ -982,3 +982,35 @@ After killing Howard Strong, Jock will appear in a random location.
 ![](images/14_SiloJock/LaunchControl.png)
 
 </details>
+
+# Area 51 (Mission 15)
+<details>
+
+# Walton Simons at Area 51
+Walton Simons' location at Area 51 is now randomized (as long as he is still alive) so that you won't know when to expect him!
+
+## Command 24 (Vanilla)
+![](images/15_Walton/Command24.png)
+
+## Behind Supply Shed
+![](images/15_Walton/BehindSupplyShed.png)
+
+## Behind Tower
+![](images/15_Walton/BehindTower.png)
+
+## Hangar
+![](images/15_Walton/Hangar.png)
+
+## Bunker Entrance
+![](images/15_Walton/BunkerEntrance.png)
+
+## Sector 3 Access
+![](images/15_Walton/Sector3Access.png)
+
+## Helios
+![](images/15_Walton/Helios.png)
+
+## Reactor Lab
+![](images/15_Walton/ReactorLab.png)
+
+</details>
