@@ -536,6 +536,38 @@ Alex will occasionally hang out in the office on the west side of the upper floo
 # Hong Kong (Mission 6)
 <details>
 
+# Dragon Tooth Sword (Mission 6)
+
+You need to find the Dragon Tooth Sword in order to convince the triads to stop fighting.  The location of the sword has been randomized and it must be found to progress.
+
+## Sword Case (Vanilla)
+![](images/6_DTS/SwordCase.png)
+
+## Maggie's Shower
+![](images/6_DTS/MaggieShower.png)
+
+## Jock's Couch
+![](images/6_DTS/JocksCouch.png)
+
+## Sniper Nest
+![](images/6_DTS/SniperNest.png)
+
+## Hold of the Boat
+![](images/6_DTS/BoatHold.png)
+
+## Boat Person's Home
+![](images/6_DTS/BoatPerson.png)
+
+## Old China Hand Kitchen
+![](images/6_DTS/OldChinaHand.png)
+
+## Lucky Money Freezer
+![](images/6_DTS/LuckyMoneyFreezer.png)
+
+## Police Vault
+![](images/6_DTS/PoliceVault.png)
+
+
 # Versalife (Mission 6)
 
 You can get the code to the labs from Mr. Hundly (the supervisor), or John Smith (the disgruntled employee). Both their locations are randomized along with the locations of some of the other employees.
