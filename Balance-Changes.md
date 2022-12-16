@@ -54,10 +54,12 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 # Levels
 
 * NYC Warehouse made slightly easier by adding thermoptic camo, ballistic armor, and fire extinguishers
+* NYC Airfield mission has a few extra rebreathers
 * NSF HQ made slightly easier by removing large metal crates, and reducing multitools needs for the electric panels
 * Paul is now mortal during the raid in mission 4, so you need to help him fight!
 * Fix for MJ12 jail cabinet not working with Agent Sherman's key
 * The freezer door in the Lucky Money Club can now be opened from the security computer.
+* Jenny's phone number is now in a datacube since it's randomized (but it always ends in a 9 so it rhymes with the song)
 * Added the ability to disable the big fan when leaving the ship, and the big fan in below decks
 * Adjustments to Area 51 Bunker difficulty
 * Area 51 Page made slightly easier by reducing respawning enemies from the UCs
