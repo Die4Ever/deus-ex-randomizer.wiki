@@ -61,5 +61,6 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * The freezer door in the Lucky Money Club can now be opened from the security computer.
 * Jenny's phone number is now in a datacube since it's randomized (but it always ends in a 9 so it rhymes with the song)
 * Added the ability to disable the big fan when leaving the ship, and the big fan in below decks
+* Paris now has Le Merchant before the radioactive zone just in case you need a HazMat suit
 * Adjustments to Area 51 Bunker difficulty
 * Area 51 Page made slightly easier by reducing respawning enemies from the UCs
