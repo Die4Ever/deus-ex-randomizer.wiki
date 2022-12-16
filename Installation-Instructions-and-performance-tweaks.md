@@ -4,7 +4,7 @@ When editing config files, lines that start with a semicolon (`;`) are ignored.
 <details>
 <summary>Click to expand Installation Instructions...</summary>
 
-Download the `DeusEx.u` file from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
+Download [the `DeusEx.u` file](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/DeusEx.u)
 
 Then copy the `DeusEx.u` file into your `Deus Ex\System\` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System` (make a backup of the original `DeusEx.u`).
 </details>
@@ -17,7 +17,7 @@ Then copy the `DeusEx.u` file into your `Deus Ex\System\` folder, which is proba
 
 Install Lay D Denton by copying all the files into your Deus Ex folder.
 
-Download Deus Ex Randomizers's `DeusEx.u` file from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
+Download [Deus Ex Randomizers's `DeusEx.u` file](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/DeusEx.u)
 
 Then copy Deus Ex Randomizers's `DeusEx.u` file into your `Deus Ex\System\` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System`. This will overwrite the `DeusEx.u` file from Lay D Denton.
 </details>
@@ -32,7 +32,7 @@ Or v10 https://www.moddb.com/mods/gmdx-v10-community-update/downloads/gmdxv10-09
 
 Or RSD https://www.moddb.com/mods/gmdx/addons/version-rsd-beta-10-future-official-update
 
-Download `GMDXRandomizer.u` from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
+Download [the `GMDXRandomizer.u` file](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/GMDXRandomizer.u)
 
 Copy `GMDXRandomizer.u` into the game's `System` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System\`
 
@@ -48,7 +48,7 @@ Edit the `GMDXv10.ini` file which is probably in `C:\Program Files (x86)\Steam\s
 
 In the `[Engine.Engine]` section, change `DefaultGame` from `DefaultGame=RF.RFGameInfo` to `DefaultGame=GMDXRandomizer.DXRandoGameInfo` and change `Root` from `Root=RF.RFRootWindow` to `Root=GMDXRandomizer.DXRandoRootWindow`
 
-GMDX Randomizer is in early alpha testing and does not support all of the features that the vanilla randomizer has.
+GMDX Randomizer is in alpha testing and does not support all of the features that the vanilla randomizer has.
 </details>
 
 ## Installation Instructions for Revision
@@ -57,7 +57,7 @@ GMDX Randomizer is in early alpha testing and does not support all of the featur
 
 Install Revision [from Steam](https://store.steampowered.com/app/397550/Deus_Ex_Revision/) or [their ModDB page](https://www.moddb.com/mods/deus-ex-revision/downloads/deus-ex-revision)
 
-Download `RevRandomizer.u` from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
+Download [the `RevRandomizer.u` file](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/RevRandomizer.u)
 
 Copy `RevRandomizer.u` into the game's `Revision\System` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\Revision\System`
 
@@ -65,7 +65,7 @@ Edit the `Revision.ini` file which is probably in `C:\Program Files (x86)\Steam\
 
 In the `[Engine.Engine]` section, change `DefaultGame` from `DefaultGame=Revision.RevGameInfo` to `DefaultGame=RevRandomizer.DXRandoGameInfo` and change `Root` from `Root=Revision.RevRootWindow` to `Root=RevRandomizer.DXRandoRootWindow`
 
-Revision Randomizer is in early alpha testing and does not support all of the features that the vanilla randomizer has.
+Revision Randomizer is in alpha testing and does not support all of the features that the vanilla randomizer has.
 </details>
 
 ## Installation Instructions for Vanilla? Madder.
@@ -74,7 +74,7 @@ Revision Randomizer is in early alpha testing and does not support all of the fe
 
 Install VMD Phase 1.5 (v1.57) from https://www.moddb.com/mods/vanilla-madder-actual-phase-1/downloads/vmd-phase-15-installer-157
 
-Download `VMDRandomizer.u` from the releases page here https://github.com/Die4Ever/deus-ex-randomizer/releases
+Download [the `VMDRandomizer.u` file](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/VMDRandomizer.u)
 
 Copy `VMDRandomizer.u` into the game's `System` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System`
 
@@ -82,7 +82,7 @@ Edit the `VMDSim.ini` file which is probably in `C:\Program Files (x86)\Steam\st
 
 In the `[Engine.Engine]` section, change `DefaultGame` from `DefaultGame=DeusEx.DeusExGameInfo` to `DefaultGame=VMDRandomizer.DXRandoGameInfo` and change `Root` from `Root=DeusEx.DeusExRootWindow` to `Root=VMDRandomizer.DXRandoRootWindow`
 
-VMD Randomizer is in early alpha testing and does not support all of the features that the vanilla randomizer has.
+VMD Randomizer is in beta testing and does not support all of the features that the vanilla randomizer has.
 </details>
 
 ## Installation Instructions for HX (Co-op)
@@ -93,9 +93,9 @@ Make sure to use the DeusEx.u file from the original game for co-op.
 
 First download and install HX-0.9.89.4.zip from https://builds.hx.hanfling.de/testing/
 
-Then copy `HXRandomizer.u` and `HXRandomizer.int` into the `System` directory of the game.
+Then copy [`HXRandomizer.u`](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/HXRandomizer.u) and [`HXRandomizer.int`](https://github.com/Die4Ever/deus-ex-randomizer/releases/latest/download/HXRandomizer.int) into the `System` directory of the game.
 
-HXRandomizer is in early alpha testing and does not support all of the features that the single player vanilla randomizer has.
+HXRandomizer is in alpha testing and does not support all of the features that the single player vanilla randomizer has.
 </details>
 
 ## Recommended tweaks for running Deus Ex on modern computers
