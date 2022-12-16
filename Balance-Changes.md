@@ -18,10 +18,13 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Forty now gives 2 health and 1 energy.
 * Liquor now gives 2 health and 2 energy.
 * Flares are a bit brighter.
+* Flares no longer get extinguished when falling into water
 
 # Enemies
 
 * Civilians and Thugs now have better accuracy, but still not as good as Military.
+* Greasel health reduced from 100hp down to 80hp
+* Small spider bots health reduced from 80hp down to 70hp, and speed reduced from 300 down to 280
 
 # Skills
 
@@ -50,4 +53,11 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 
 # Levels
 
+* NYC Warehouse made slightly easier by adding thermoptic camo, ballistic armor, and fire extinguishers
+* NSF HQ made slightly easier by removing large metal crates, and reducing multitools needs for the electric panels
 * Paul is now mortal during the raid in mission 4, so you need to help him fight!
+* Fix for MJ12 jail cabinet not working with Agent Sherman's key
+* The freezer door in the Lucky Money Club can now be opened from the security computer.
+* Added the ability to disable the big fan when leaving the ship, and the big fan in below decks
+* Adjustments to Area 51 Bunker difficulty
+* Area 51 Page made slightly easier by reducing respawning enemies from the UCs
