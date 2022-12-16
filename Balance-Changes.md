@@ -2,8 +2,6 @@
 
 Paul is now mortal during the raid in mission 4, so you need to help him fight!
 
-Items like ballistic armor and rebreathers now free up the inventory space immediately when you equip them.
-
 Damage to the player's torso has been reduced from 2x down to 1.3x
 
 Damage to the player's head has been reduced from 2x down to 1.6x
@@ -11,6 +9,12 @@ Damage to the player's head has been reduced from 2x down to 1.6x
 The large metal crates are now destructible, they have 2000 hp.
 
 Gibbed enemies now drop all their items.
+
+Buffed water fountains and water coolers so you can heal way faster.
+
+Explosive barrels now do more damage. This is big for Stick With the Prod modes, and blowing up the weld points in the ship.
+
+# Items
 
 ChargedPickups (hazmat suit, ballistic armor, thermoptic camo, rebreather, and tech googles) now immediately free up an inventory space when you use them.
 
@@ -24,13 +28,11 @@ Forty now gives 2 health and 1 energy.
 
 Liquor now gives 2 health and 2 energy.
 
-Buffed water fountains and water coolers so you can heal way faster.
-
 Flares are a bit brighter.
 
-Civilians and Thugs now have better accuracy, but still not as good as Military.
+# Enemies
 
-Explosive barrels now do more damage. This is big for Stick With the Prod modes, and blowing up the weld points in the ship.
+Civilians and Thugs now have better accuracy, but still not as good as Military.
 
 # Skills
 
