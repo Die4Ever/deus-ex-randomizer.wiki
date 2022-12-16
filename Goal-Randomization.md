@@ -107,6 +107,12 @@ Continuing past the room with the table will lead you to a small walkway next to
 
 ![](images/2_BatteryParkAmbrosia/Walkway.png)
 
+## Ventilation System
+
+Inside the ventilation system, next to the subway entrance.
+
+![](images/2_BatteryParkAmbrosia/Vents.png)
+
 # NSF Warehouse (Mission 2)
 
 ## Generator Computer
