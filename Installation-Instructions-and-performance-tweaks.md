@@ -1,6 +1,6 @@
 When editing config files, lines that start with a semicolon (`;`) are ignored.
 
-Links for our Deus Ex Randomizer files are for the current latest release, for an older release go to [the Release page](https://github.com/Die4Ever/deus-ex-randomizer/releases) and look in the "Assets" section at the bottom of each release.
+Links for our Deus Ex Randomizer files are for the current latest release. For an older release go to [the Release page](https://github.com/Die4Ever/deus-ex-randomizer/releases) and look in the "Assets" section at the bottom of each release.
 
 ## Installation Instructions
 <details>
