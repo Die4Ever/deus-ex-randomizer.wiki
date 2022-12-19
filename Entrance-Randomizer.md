@@ -1,5 +1,7 @@
 Entrance Randomizer will not have any effect until you get to Hell's Kitchen. Lots of locks doors and elevators have buttons added on their backside to allow backwards travel, these will not be listed here. Also some helicopters will not fly away in order to allow you to backtrack more.
 
+If you need help, you can click the spoiler button ![image](https://user-images.githubusercontent.com/30947252/208541250-d580a334-d114-451a-9acc-fbda0e57e8aa.png)
+
 # Airfield (Mission 3)
 
 ## 03_NYC_BATTERYPARK
