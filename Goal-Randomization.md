@@ -3,6 +3,8 @@ When "Randomize Goal Locations" is enabled, the Deus Ex Randomizer will move cer
 
 ![Goal Randomization](images/GoalRandomization.png)
 
+If you need help you can click the spoiler button ![image](https://user-images.githubusercontent.com/30947252/208541194-dbb459f0-b1f3-4735-bb8a-9f0896f3ef76.png)
+
 ***
 
 # Liberty Island (Mission 1)
