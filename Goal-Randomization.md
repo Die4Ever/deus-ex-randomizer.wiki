@@ -949,7 +949,7 @@ Walton Simons' location during the exit from the OceanLab has been randomized so
 ![](images/14_Walton/ConstructionSidePath.png)
 
 ## Crew Module
-![](images/14_Walton/CrewModule.png)
+![](images/14_Walton/CrewModule2.png)
 
 ## Greasel Lab
 ![](images/14_Walton/GreaselLab.png)
@@ -1007,7 +1007,7 @@ Howard Strong can also appear in his standard location on a cherry picker on the
 
 ## Jock
 
-After killing Howard Strong, Jock will appear in a random location.
+After killing Howard Strong, Jock will appear in a random location. Note that this is the helicopter labeled "Jock Escape", not the helicopter labeled "Backtrack", that helicopter will take you back to the previous map.
 
 ## Missile Launch (Vanilla)
 ![](images/14_SiloJock/Vanilla.png)
@@ -1015,8 +1015,8 @@ After killing Howard Strong, Jock will appear in a random location.
 ## Sniper Tower
 ![](images/14_SiloJock/SniperTower.png)
 
-## Water at the bottom of the missile silo
-![](images/14_SiloJock/BottomOfSilo.png)
+## Cherry Picker on the 2nd floor of the missile silo
+![](images/14_SiloJock/CherryPicker.png)
 
 ## Launch Control Computer Room
 ![](images/14_SiloJock/LaunchControl.png)
