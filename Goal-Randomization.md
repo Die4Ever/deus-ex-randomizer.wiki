@@ -498,6 +498,18 @@ Paul can sometimes be found in his standard location in the lab to the North.
 
 ![](images/5_UnatcoMJ12Lab/Vanilla.png)
 
+## Greasel Pit
+
+Paul can sometimes be found in the watery pit through the vents below the Nanotech lab.
+
+![](images/5_UnatcoMJ12Lab/GreaselPit.png)
+
+## Robot Maintenance Office
+
+Paul can sometimes be found in the offices above the Robot Maintenance facility.
+
+![](images/5_UnatcoMJ12Lab/RoboticsBay.png)
+
 ***
 
 # UNATCO HQ (Mission 5)
