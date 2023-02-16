@@ -25,6 +25,9 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Civilians and Thugs now have better accuracy, but still not as good as Military.
 * Greasel health reduced from 100hp down to 80hp
 * Small spider bots health reduced from 80hp down to 70hp, and speed reduced from 300 down to 280
+* Grays now take a tenth damage from fire and plasma, instead of being completely immune
+* Robots no longer have damage resistance to plasma
+* MJ12 Commandos now take bonus damage from Sabot rounds (although you might wanna save it for spiderbots instead!)
 
 # Skills
 
@@ -50,6 +53,8 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * The PS20 has been upgraded to the PS40 and does significantly more damage.
 * Flare darts now set enemies on fire for 3 seconds.
 * Pistol now has a base damage of 12 instead of 14.
+* Plasma rifle now does 14 damage instead of 8, removed robot's damage resistance, reduced blast radius, increased ammo
+* EMP grenades now disable enemy shields (MJ12 Commandos, Gunther, etc), this allows you to EMP them and then things like plasma, fire, the prod, and tranquilizier darts will be more effective against them. Maybe now you'll have a chance in Stick With the Prod Plus mode?
 
 # Levels
 
