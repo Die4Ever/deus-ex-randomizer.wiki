@@ -28,6 +28,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Grays now take a tenth damage from fire and plasma, instead of being completely immune
 * Robots no longer have damage resistance to plasma
 * MJ12 Commandos now take bonus damage from Sabot rounds (although you might wanna save it for spiderbots instead!)
+* Howard Stronger: now he has ballistic armor (in VMD he will actually use the armor, otherwise I gave him extra health to pretend he's using the armor), and more randomized weapons. I've also removed his fears.
 
 # Skills
 
