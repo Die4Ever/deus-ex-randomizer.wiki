@@ -802,9 +802,13 @@ The jammer can occasionally be found in a ledge in this tunnel.
 
 # Paris Metro and Club
 
-You need to find Nicolette DuClare. She can be in the club, or somewhere outside.
+You need to find Nicolette DuClare. She can be in the club, or somewhere outside. Also if you asked Jaime to stay with UNATCO, his location will be randomized into this same pool of locations.
 
-## Club Upstairs (Vanilla)
+## Cafe (Jaime Vanilla)
+
+(Screenshot coming soon...)
+
+## Club Upstairs (Nicolette Vanilla)
 ![](images/10_ParisNicolette/ClubUpstairs.png)
 
 ## Club Back Room
