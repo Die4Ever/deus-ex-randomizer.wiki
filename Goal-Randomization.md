@@ -484,7 +484,7 @@ The computer can also stay in its standard spot next to the sealed door on the r
 
 # MJ12 Lab under UNATCO HQ (Mission 5)
 
-In order to leave the lab, you are supposed to receive a keycode from Daedalus after finding Paul.  The keypad to leave the facility can potentially be hacked, which makes this potentially an optional objective.  Depending on whether or not you saved Paul, you will either be looking for (living) Paul or his (dead) body.
+In order to leave the lab, you are supposed to receive a keycode from Daedalus after finding Paul.  The keypad to leave the facility can potentially be hacked, which makes this potentially an optional objective.  Depending on whether or not you saved Paul, you will either be looking for (living) Paul or his (dead) body. You may also want to find your old equipment, which will be either in the Armory or the Lab (this isn't random, it just always spawns away from Paul).
 
 ## Armoury Second Floor
 
