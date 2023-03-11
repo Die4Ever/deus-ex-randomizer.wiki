@@ -587,6 +587,33 @@ You need to find the Dragon Tooth Sword in order to convince the triads to stop 
 ## Police Vault
 ![](images/6_DTS/PoliceVault.png)
 
+# Max Chen (Mission 6)
+
+Max Chen doesn't just hang out in his office anymore, he really enjoys the whole club!
+
+## Office (Vanilla)
+
+Max and his bodyguards can spend their time in his nice private office in the back of the club
+
+![Office](images/6_MaxChen/Office.png)
+
+## Bar
+
+Max and his bodyguards can be getting some drinks at the bar on the second floor
+
+![Bar](images/6_MaxChen/Bar.png)
+
+## Bathroom
+
+Max and his bodyguards can be relieving themselves at the urinals in the mens bathroom, accessible from the second floor of the club.
+
+![Bathroom](images/6_MaxChen/Bathroom.png)
+
+## Sailors
+
+Max and his bodyguards can be spending some time with his patrons up on the third floor.
+
+![Sailors](images/6_MaxChen/Sailors.png)
 
 # Versalife (Mission 6)
 
