@@ -488,25 +488,25 @@ In order to leave the lab, you are supposed to receive a keycode from Daedalus a
 
 ## Armoury Second Floor
 
-Paul can sometimes be found on the upper floor of the Armoury to the South.
+Paul can sometimes be found on the upper floor of the Armoury to the South. If he is here then your equipment will be in the Lab.
 
 ![](images/5_UnatcoMJ12Lab/ArmouryUpstairs.png)
 
 ## Lab (Vanilla)
 
-Paul can sometimes be found in his standard location in the lab to the North.
+Paul can sometimes be found in his standard location in the lab to the North. If he is here then your equipment will be in the Armory.
 
 ![](images/5_UnatcoMJ12Lab/Vanilla.png)
 
 ## Greasel Pit
 
-Paul can sometimes be found in the watery pit through the vents below the Nanotech lab.
+Paul can sometimes be found in the watery pit through the vents below the Nanotech lab. If he is here then your equipment will be in the Armory.
 
 ![](images/5_UnatcoMJ12Lab/GreaselPit.png)
 
 ## Robot Maintenance Office
 
-Paul can sometimes be found in the offices above the Robot Maintenance facility.
+Paul can sometimes be found in the offices above the Robot Maintenance facility. If he is here then your equipment will be in the Lab.
 
 ![](images/5_UnatcoMJ12Lab/RoboticsBay.png)
 
