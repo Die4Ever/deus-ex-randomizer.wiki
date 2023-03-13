@@ -255,11 +255,15 @@ Harley or the bums can be moved near the vending machine at the docks that used 
 
 # Brooklyn Bridge Station (Mission 3)
 
-The goal of this mission is to get into the secret tunnel inside the Women's Bathroom.  The secret door can usually be blown up, but there is also a keypad under the sink that you can find the code for or hack.  The code can be gotten from a bum who asks you to fix the water in the station
+The goal of this mission is to get into the secret tunnel inside the Women's Bathroom.  The secret door can usually be blown up, but there is also a keypad under the sink that you can find the code for or hack.  The code can be gotten from a bum who asks you to fix the water in the station:
 ![](images/3_BrooklynBridgeStation/CodeGuy.png)
 
-You can also get LAMs by either providing Zyme to the junkie who threatens to blow you up (You can buy Zyme from the Drug Dealer), or you can buy a LAM from the leader of the Rooks (You can also get the LAM for free by killing the Drug Dealer)
+Or you can also get the code from a datacube in this map.
+
+You can also get LAMs by either providing Zyme to the junkie who threatens to blow you up (You can buy Zyme from the Drug Dealer), or you can buy a LAM from the leader of the Rooks:
 ![](images/3_BrooklynBridgeStation/RookLeader.png)
+
+The Rooks leader will give you the LAM for free if you kill the Drug Dealer.
 
 There are 5 character who are randomized in this level, but talking to them is not mandatory.  They are:
 * The Drug Dealer (Rock)
