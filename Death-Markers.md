@@ -3,3 +3,5 @@ Death Markers show you where other players have died, using a skull icon. It als
 
 When you right click them, they give you more info.
 ![image](https://user-images.githubusercontent.com/30947252/156425913-dfa221cb-6362-4692-8923-cdbfc6abd6da.png)
+
+You can also find them on [our Mastodon bot (which is an open source and community-run version of Twitter)](https://mastodon.gamedev.place/@DXRandoActivity@botsin.space)
