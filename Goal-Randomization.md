@@ -11,6 +11,7 @@ If you need help you can click the spoiler button ![image](https://user-images.g
 <details>
 In the first mission, the location of the NSF Commander has been randomized into one of five locations.  Without sequence breaking, it is necessary to find the commander before you can progress.  Once you have talked to (or killed) the commander, all NSF troops on the island will die.
 
+<!-- omit in toc -->
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
 
