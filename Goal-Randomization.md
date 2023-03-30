@@ -912,6 +912,9 @@ Behind the club, up on the balcony, visible from outside.
 ![](images/10_ParisNicolette/ApartmentBalcony.png)
 
 ## Hostel
+
+In the locked room.
+
 ![](images/10_ParisNicolette/Hostel.png)
 
 ## Bakery
@@ -924,6 +927,9 @@ Behind the club, up on the balcony, visible from outside.
 ![](images/10_ParisNicolette/Pillars.png)
 
 ## Media Store
+
+Visible from the window.
+
 ![](images/10_ParisNicolette/MediaStore.png)
 
 ## Alcove Behind Pillar
