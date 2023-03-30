@@ -12,7 +12,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 # Items
 
 * ChargedPickups (hazmat suit, ballistic armor, thermoptic camo, rebreather, and tech googles) now immediately free up an inventory space when you use them.
-* Tech Goggles are now greatly buffed and can see through walls. Their strength is in-between the Vision Enhancement augmentation level 1 and level 2.
+* Tech Goggles are now greatly buffed and can see through walls. Their strength is the same as Vision Enhancement augmentation level 2, which is 15 feet. They also last longer now.
 * Medkits and alcohol now give 1 health to any dead legs before healing anything else.
 * Wine now gives 3 health and 1 energy.
 * Forty now gives 2 health and 1 energy.
@@ -29,6 +29,9 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Robots no longer have damage resistance to plasma
 * MJ12 Commandos now take bonus damage from Sabot rounds (although you might wanna save it for spiderbots instead!)
 * Howard Stronger: now he has ballistic armor (in VMD he will actually use the armor, otherwise I gave him extra health to pretend he's using the armor), and more randomized weapons. I've also removed his fears.
+* Private Lloyd gets promotions and becomes stronger like Howard Stronger
+* Anna Navarre and Walton Simons will now activate cloak more quickly
+* Anna will no longer trigger your grenades in the 747 while she's allied with you
 
 # Skills
 
@@ -42,7 +45,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 # Augmentations
 
 * The healing aug now only heals up to a certain maximum health for each body part, but it heals 5 health per tick. Read the aug description to see how much health it will cap out at.
-* Level 1 of the speed aug has been buffed, but max level remains the same. Activating the speed aug immediately uses 1 energy, so don't spam it on and off.
+* Level 1 of the speed aug has been buffed, but max level is slightly nerfed. Activating the speed aug immediately uses 1 energy, so don't spam it on and off.
 * Spy Drone aug has improved speed and the emp blast now also does explosive damage.
 * The flashlight aug uses 0 energy and is also brighter.
 * The Vision Enhancement aug is greatly buffed. Now all levels can see through walls and at greater distances. Level 2 and higher can also see through walls for inventory items (even NanoKeys!), containers/crates, electronic devices, and datacubes.
@@ -54,7 +57,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * The PS20 has been upgraded to the PS40 and does significantly more damage.
 * Flare darts now set enemies on fire for 3 seconds.
 * Pistol now has a base damage of 12 instead of 14.
-* Plasma rifle now does 14 damage instead of 8, removed robot's damage resistance, reduced blast radius, increased ammo
+* Plasma rifle now does 18 damage instead of 8, removed robot's damage resistance, reduced blast radius, increased ammo
 * EMP grenades now disable enemy shields (MJ12 Commandos, Gunther, etc), this allows you to EMP them and then things like plasma, fire, the prod, and tranquilizier darts will be more effective against them. Maybe now you'll have a chance in Stick With the Prod Plus mode?
 
 # Levels
@@ -64,6 +67,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * NSF HQ made slightly easier by removing large metal crates, and reducing multitools needs for the electric panels
 * Paul is now mortal during the raid in mission 4, so you need to help him fight!
 * Fix for MJ12 jail cabinet not working with Agent Sherman's key
+* Buffed the gas leak in Hong Kong Helibase, but now it only stuns the enemies instead of killing them.
 * The freezer door in the Lucky Money Club can now be opened from the security computer.
 * Jenny's phone number is now in a datacube since it's randomized (but it always ends in a 9 so it rhymes with the song)
 * Added the ability to disable the big fan when leaving the ship, and the big fan in below decks
