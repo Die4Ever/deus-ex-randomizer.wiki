@@ -228,6 +228,10 @@
 
 # Things to do
 
+* Clear your browser history before quitting
+
+    * When escaping UNATCO in Mission 5, make sure to clear your browser history on the way out! You did get your password back in Mission 1, right?
+
 * Fix the water
     * Fix the water at Brooklyn Bridge Station in mission 3
 
