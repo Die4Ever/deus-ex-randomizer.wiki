@@ -6,7 +6,8 @@
 
 * Kill Anna Navarre in Mission 5 escape from UNATCO
 
-* Kill Anna Navarre with her Killphrase
+* Use Anna's Killphrase
+    * Kill Anna Navarre with her killphrase in Mission 5 escape from UNATCO. You must use the DEMIURGE user login to get the parts of her killphrase.
 
 * Kill the Terrorist Commander
     * Kill the terrorist commander (Leo Gold) in the first mission on Liberty Island
