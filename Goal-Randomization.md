@@ -11,7 +11,6 @@ If you need help you can click the spoiler button ![image](https://user-images.g
 <details>
 In the first mission, the location of the NSF Commander has been randomized into one of five locations.  Without sequence breaking, it is necessary to find the commander before you can progress.  Once you have talked to (or killed) the commander, all NSF troops on the island will die.
 
-<!-- omit in toc -->
 ## Bunker
 The commander can be placed behind the arcing electricity in the small open bunker
 
@@ -437,8 +436,11 @@ The barrel of ambrosia on the 747 has been randomized and can be either on the p
 
 </details>
 
-# NSF HQ (Mission 4)
+# NSF HQ and NYC (Mission 4)
 <details>
+
+# NSF HQ (Mission 4)
+
 In this level, the computer that opens the door in the rooftop building has been moved.  Keep in mind that on top of finding the computer, you need to either hack it or use the password (that you will likely need to find) to log in.
 
 ## First Floor Break Room
@@ -482,6 +484,31 @@ The computer can appear in the corner of the furthest back room of the basement,
 The computer can also stay in its standard spot next to the sealed door on the rooftop.
 
 ![](images/4_NSFHQ/Vanilla.png)
+
+# Anna Navarre in NYC (Mission 4)
+
+After you send the signal in the NSF HQ, if you haven't already killed Anna then she will appear in a random location in this mission.
+
+## Battery Park Subway
+
+This is her vanilla location.
+
+## Street Barricade
+
+This is right outside of the NSF HQ.
+
+## Hell's Kitchen Subway
+
+The subway in the Hell's Kitchen map.
+
+## Outside Free Clinic
+
+Standing in front of the Free Clinic.
+
+## Hotel
+
+Inside of the hotel near the front entrance.
+
 </details>
 
 # Jailbreak (Mission 5)
@@ -517,7 +544,7 @@ Paul can sometimes be found in the offices above the Robot Maintenance facility.
 
 ***
 
-# UNATCO HQ (Mission 5)
+# UNATCO HQ Alex and Jaime (Mission 5)
 
 In order to leave UNATCO HQ, you need to get a nanokey from Alex Jacobson and as such, his location has been randomized. Jaime's location has also been randomized into the same pool, you need to talk to him if you want to get his gifts later in the game.
 
@@ -556,14 +583,39 @@ Sometimes Alex needs a bit of privacy and likes to use Manderley's private bathr
 Alex will occasionally hang out in the office on the west side of the upper floor
 
 ![](images/5_UnatcoHQ/WestOffice.png)
+
+# UNATCO HQ Anna's Killphrase (Mission 5)
+
+Anna's killphrase is 2 different parts, in 2 separate computers. Note that you will need to use the DEMIURGE username to access this. There is a datacube in the MJ12 Lab with the password, or Paul will give you the password if Paul and Anna are both still alive. On Manderley's desk there is a datacube saying which computers the killphrase parts are stored in.
+
+## Manderley's Computer
+
+## Gunther's Computer
+
+## Sam's Computer
+
+## Alex's Computer
+
+## Jaime's Computer
+
+## Janice's Computer
+
+## JC's Computer
+
+Your door is locked, hopefully you got the "Office Door Key" back in Mission 1 UNATCO HQ!
+
+## Jail Computer
+
+## Conference Room Computer
+
 </details>
 
 # Hong Kong (Mission 6)
 <details>
 
-# Dragon Tooth Sword (Mission 6)
+# Dragon's Tooth Sword (Mission 6)
 
-You need to find the Dragon Tooth Sword in order to convince the triads to stop fighting.  The location of the sword has been randomized and it must be found to progress.
+You need to find the Dragon's Tooth Sword in order to convince the triads to stop fighting.  The location of the sword has been randomized and it must be found to progress. If it is not in the vanilla location inside the Sword Case, then there will instead be a datacube telling you where it is.
 
 ## Sword Case (Vanilla)
 ![](images/6_DTS/SwordCase.png)
@@ -682,7 +734,7 @@ Occasionally the computer will be on the floor inside the radioactive test chamb
 # Hell's Kitchen (Mission 8)
 <details>
 
-The locations of Harley Filben, Vinny, and Joe Greene are randomized across different maps.
+The locations of Harley Filben, Vinny, and Joe Greene are randomized across different maps. The player can either start on the hotel roof, or in the basketball court.
 
 ## Bar
 ![](images/8_NYC/Bar.png)
@@ -700,7 +752,14 @@ The locations of Harley Filben, Vinny, and Joe Greene are randomized across diff
 ![](images/8_NYC/Hotel.png)
 
 ## Basketball Court
+
+One of the NPCs can be here, or you can start here.
+
 ![](images/8_NYC/BasketballCourt.png)
+
+## Hotel Roof
+
+This is the vanilla start location. You can start here, or an NPC might be here.
 
 </details>
 
@@ -846,8 +905,11 @@ You need to find Nicolette DuClare. She can be in the club, or somewhere outside
 ## Club Back Room
 ![](images/10_ParisNicolette/ClubBack.png)
 
-## Apartment
-![](images/10_ParisNicolette/Apartment.png)
+## Apartment 12 Balcony
+
+Behind the club, up on the balcony, visible from outside.
+
+![](images/10_ParisNicolette/ApartmentBalcony.png)
 
 ## Hostel
 ![](images/10_ParisNicolette/Hostel.png)
