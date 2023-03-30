@@ -1,5 +1,13 @@
 # Kill someone specific
 
+* Kill Anna Navarre in Mission 3 on the 747
+
+* Kill Anna Navarre in Mission 4 NYC
+
+* Kill Anna Navarre in Mission 5 escape from UNATCO
+
+* Kill Anna Navarre with her Killphrase
+
 * Kill the Terrorist Commander
     * Kill the terrorist commander (Leo Gold) in the first mission on Liberty Island
 
