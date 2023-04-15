@@ -623,10 +623,12 @@ You need to find the Dragon's Tooth Sword in order to convince the triads to sto
 ## Maggie's Shower
 ![](images/6_DTS/MaggieShower.png)
 
-## Jock's Couch
+## Jock's Bed
+Recently moved from couch to bed for better visibility from Maggie's window. Updated screenshot coming soon.
 ![](images/6_DTS/JocksCouch.png)
 
 ## Sniper Nest
+Recently moved so it's slightly sticking out over the ledge for better visibility. Updated screenshot coming soon.
 ![](images/6_DTS/SniperNest.png)
 
 ## Hold of the Boat
