@@ -11,6 +11,8 @@ Links here for our Deus Ex Randomizer files are for the current latest release. 
 
 </details>
 
+***
+
 # Installation Instructions for Lay D Denton
 <details>
 <summary>Click to expand Lay D Denton Installation Instructions...</summary>
@@ -21,6 +23,9 @@ Links here for our Deus Ex Randomizer files are for the current latest release. 
 4. Then copy Deus Ex Randomizers's `DeusEx.u` file into your `Deus Ex\System\` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System`. This will overwrite the `DeusEx.u` file from Lay D Denton.
 
 </details>
+
+
+***
 
 # Installation Instructions for GMDX
 <details>
@@ -42,6 +47,8 @@ GMDX Randomizer is in alpha testing and does not support all of the features tha
 
 </details>
 
+***
+
 # Installation Instructions for Revision
 <details>
 <summary>Click to expand Revision Installation Instructions...</summary>
@@ -55,6 +62,8 @@ GMDX Randomizer is in alpha testing and does not support all of the features tha
 Revision Randomizer is in alpha testing and does not support all of the features that the vanilla randomizer has.
 
 </details>
+
+***
 
 # Installation Instructions for Vanilla? Madder.
 <details>
@@ -70,6 +79,8 @@ VMD Randomizer is in beta testing and does not support all of the features that 
 
 </details>
 
+***
+
 # Installation Instructions for HX (Co-op)
 <details>
 <summary>Click to expand HX Installation Instructions...</summary>
@@ -81,6 +92,8 @@ VMD Randomizer is in beta testing and does not support all of the features that 
 HXRandomizer is in alpha testing and does not support all of the features that the single player vanilla randomizer has.
 
 </details>
+
+***
 
 # Recommended tweaks for running Deus Ex on modern computers
 <details>
