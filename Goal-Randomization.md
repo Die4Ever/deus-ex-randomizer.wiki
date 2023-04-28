@@ -3,7 +3,9 @@ When "Randomize Goal Locations" is enabled, the Deus Ex Randomizer will move cer
 
 ![Goal Randomization](images/GoalRandomization.png)
 
-If you need help you can click the spoiler button ![image](https://user-images.githubusercontent.com/30947252/208541194-dbb459f0-b1f3-4735-bb8a-9f0896f3ef76.png)
+If you need help you can click the spoiler button ![Goal Spoilers button](https://user-images.githubusercontent.com/30947252/208541194-dbb459f0-b1f3-4735-bb8a-9f0896f3ef76.png)
+
+But this will impact your score. You can view a simple list of possible locations by reading this wiki or clicking the "Goal Locations" button instead ![Goal Locations button](https://user-images.githubusercontent.com/30947252/219457876-ea5a2437-6071-4821-b35f-228b53ce55ab.png)
 
 ***
 
