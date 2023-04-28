@@ -44,7 +44,7 @@
     * <details>
       <summary>Mugshot</summary>
 
-      ![Antoine](images/BingoGoals/Antoine.png)
+      ![Antoine](/images/BingoGoals/Antoine.png)
 
       </details>
 
@@ -62,7 +62,7 @@
     * <details>
       <summary>Mugshot</summary>
 
-      ![Renault](images/BingoGoals/Renault.png)
+      ![Renault](/images/BingoGoals/Renault.png)
 
       </details>
 
@@ -80,7 +80,7 @@
     * <details>
       <summary>Mugshot</summary>
 
-      ![Harold](images/BingoGoals/Harold.png)
+      ![Harold](/images/BingoGoals/Harold.png)
 
       </details>
 
@@ -89,7 +89,7 @@
     * <details>
       <summary>Mugshot</summary>
 
-      ![Aimee](images/BingoGoals/Aimee.png)
+      ![Aimee](/images/BingoGoals/Aimee.png)
 
       </details>
 
@@ -110,7 +110,7 @@
     * <details>
       <summary>Mugshot</summary>
 
-      ![Sick Man](images/BingoGoals/SickMan.png)
+      ![Sick Man](/images/BingoGoals/SickMan.png)
 
       </details>
 
