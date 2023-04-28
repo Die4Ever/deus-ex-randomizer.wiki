@@ -1,10 +1,17 @@
 ## Welcome to the Deus Ex Randomizer wiki!
 
-See the list of pages on the right
-
---------------------------------->
-
-(or at the bottom of the page for phones)
+- ### [[Goal Randomization]]
+- ### [[Installation Instructions and performance tweaks]]
+- [Releases Page](https://github.com/Die4Ever/deus-ex-randomizer/releases)
+- [Readme](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/README.md#deus-ex-randomizer)
+- [[Bingo Goals]]
+- [[Balance Changes]]
+- [[Death Markers]]
+- [[Difficulty Choices and Settings Pages]]
+- [[Entrance Randomizer]]
+- [[Bingo Goals]]
+- [[Leaderboard]]
+- [[Key Randomization]]
 
 [See a list of hints and tips here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRHints.uc#L22)
 
