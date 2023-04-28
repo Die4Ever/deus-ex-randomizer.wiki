@@ -4,85 +4,85 @@
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
 
-## Big Fan
+### Big Fan
 
 A weld point can appear inside the large fan chamber, near the bottom.  You can see the weld point through the window if it is there.  This location can be tricky to deal with, as LAMs will float up and away due to the fan. You can use the computer to disable the fan.
 
 ![](images/9_ShipBelow/BigFan.png)
 
-## Arcing Electricity Room
+### Arcing Electricity Room
 
 A weld point can appear in the back corner of the electrical room
 
 ![](images/9_ShipBelow/ElectricalRoom.png)
 
-## Engine Control Room
+### Engine Control Room
 
 A weld point can appear on the ceiling of the control room in the main engine room.  This is the large tower right near the entrance to the level.  You should be able to see this from the ground if you look up through the window.
 
 ![](images/9_ShipBelow/EngineControlRoom.png)
 
-## Main Engine Room
+### Main Engine Room
 
 A weld point can appear on the North wall of the main engine room
 
 ![](images/9_ShipBelow/FirstEngineRoom.png)
 
-## Hallway Above Bilge Pumps
+### Hallway Above Bilge Pumps
 
 A weld point can appear on the wall of the hallway above the bilge pump room.  Note that this is the hallway next to the large fan room.
 
 ![](images/9_ShipBelow/HallwayAboveBilgePump.png)
 
-## Helipad
+### Helipad
 
 A weld point can appear on the East wall of the helipad area
 
 ![](images/9_ShipBelow/Helipad.png)
 
-## Helipad Air Control
+### Helipad Air Control
 
 A weld point can appear in the Air Control room of the Helipad.  This should be visible looking through the window from the helipad.
 
 ![](images/9_ShipBelow/HelipadAirControl.png)
 
-## Helipad Storage Room
+### Helipad Storage Room
 
 A weld point can appear in the storage room next to the helipad.  As with many of the weld points, this one should be visible through the window from the helipad.
 
 ![](images/9_ShipBelow/HelipadStorageRoom.png)
 
-## Bilge Pump Balcony
+### Bilge Pump Balcony
 
 A weld point can appear on the small balcony in the bilge pump room.
 
 ![](images/9_ShipBelow/UpperBilgePump.png)
 
-## First Engine Room in Corner (Vanilla)
+### First Engine Room in Corner (Vanilla)
 
 A weld point can appear in this vanilla location in the North-West corner of the main engine room.
 
 ![](images/9_ShipBelow/VanillaFirstRoomCorner.png)
 
-## First Engine Room Behind Wall (Vanilla)
+### First Engine Room Behind Wall (Vanilla)
 
 A weld point can appear in this vanilla location behind a wall in the corner of the main engine room
 
 ![](images/9_ShipBelow/VanillaFirstRoomBehindWall.png)
 
-## Helipad (Vanilla)
+### Helipad (Vanilla)
 
 A weld point can appear in this vanilla location on the East wall of the helipad
 
 ![](images/9_ShipBelow/VanillaHelipad.png)
 
-## Bilge Pumps (Vanilla)
+### Bilge Pumps (Vanilla)
 
 A weld point can appear in this vanilla location underneath the balcony in the bilge pump room
 
 ![](images/9_ShipBelow/VanillaBilgePumps.png)
 
-## Electrical Room (Vanilla)
+### Electrical Room (Vanilla)
 
 A weld point can appear in this vanilla location on the North wall of the electrical room
 
@@ -94,25 +94,25 @@ A weld point can appear in this vanilla location on the North wall of the electr
 
 The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.
 
-## Behind Bookshelf (Vanilla)
+### Behind Bookshelf (Vanilla)
 
 The jammer can sometimes be found in its standard location behind the bookshelf in the gatekeepers hut.
 
 ![](images/9_Graveyard/Vanilla.png)
 
-## Open Grave
+### Open Grave
 
 Sometimes the jammer will be tucked away in the open grave
 
 ![](images/9_Graveyard/OpenGrave.png)
 
-## Grave Tunnel
+### Grave Tunnel
 
 One of the open graves has ladders leading down into a tunnel system.  The jammer will sometimes be in a corner of that tunnel system
 
 ![](images/9_Graveyard/TunnelsDownLadder.png)
 
-## Hidden Tunnel under Gravestone
+### Hidden Tunnel under Gravestone
 
 One of the gravestones in the graveyard can be opened, revealing a tunnel underneath.
 ![](images/9_Graveyard/MovableGrave.png)

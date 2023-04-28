@@ -4,44 +4,44 @@
 
 You need to find Nicolette DuClare. She can be in the club, or somewhere outside. Also if you asked Jaime to stay with UNATCO, his location will be randomized into this same pool of locations.
 
-## Cafe (Jaime Vanilla)
+### Cafe (Jaime Vanilla)
 
 (Screenshot coming soon...)
 
-## Club Upstairs (Nicolette Vanilla)
+### Club Upstairs (Nicolette Vanilla)
 ![](images/10_ParisNicolette/ClubUpstairs.png)
 
-## Club Back Room
+### Club Back Room
 ![](images/10_ParisNicolette/ClubBack.png)
 
-## Apartment 12 Balcony
+### Apartment 12 Balcony
 
 Behind the club, up on the balcony, visible from outside.
 
 ![](images/10_ParisNicolette/ApartmentBalcony.png)
 
-## Hostel
+### Hostel
 
 In the locked room.
 
 ![](images/10_ParisNicolette/Hostel.png)
 
-## Bakery
+### Bakery
 ![](images/10_ParisNicolette/Bakery.png)
 
-## Metro Stairs
+### Metro Stairs
 ![](images/10_ParisNicolette/MetroStairs.png)
 
-## Pillars
+### Pillars
 ![](images/10_ParisNicolette/Pillars.png)
 
-## Media Store
+### Media Store
 
 Visible from the window.
 
 ![](images/10_ParisNicolette/MediaStore.png)
 
-## Alcove Behind Pillar
+### Alcove Behind Pillar
 ![](images/10_ParisNicolette/Alcove.png)
 
 *** 
@@ -49,43 +49,43 @@ Visible from the window.
 
 Gunther and the computer used to establish system uplink have been moved.  Note that in these pictures, only the computer was moved (to ease the process of getting the pictures).  Gunther will be alongside the computer in all of these cases normally.  Establishing the system uplink is mandatory before you can progress.
 
-## Barracks
+### Barracks
 
 The computer can sometimes be found on a table in the barracks area in the back of the Eastern building
 
 ![](images/11_Cathedral/Barracks.png)
 
-## Chapel
+### Chapel
 
 The computer can sometimes be found in the chapel at the front of the Eastern building
 
 ![](images/11_Cathedral/Chapel.png)
 
-## Gold Vault
+### Gold Vault
 
 The computer can sometimes be found on a box of gold in the basement at the back of the Western building
 
 ![](images/11_Cathedral/GoldVault.png)
 
-## Kitchen
+### Kitchen
 
 The computer can sometimes be found on a table in the kitchen in the basement at the front of the Western building
 
 ![](images/11_Cathedral/Kitchen.png)
 
-## WIB Bedroom
+### WIB Bedroom
 
 The computer can sometimes be found on the bed in the bedroom of the WiB on the upper floors of the Western building
 
 ![](images/11_Cathedral/WiBBedroom.png)
 
-## Bridge
+### Bridge
 
 The computer can sometimes be found on the bridge between the 2 towers
 
 ![](images/11_Cathedral/Bridge.png)
 
-## Vanilla Spot in Basement
+### Vanilla Spot in Basement
 
 The computer can sometimes be found in its standard location in the basement at the back of the Western building
 
