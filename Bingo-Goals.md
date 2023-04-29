@@ -123,6 +123,12 @@
 * Knock out Lebedev
     * Knock out (don't kill) Lebedev, yourself.
 
+* Kill Maggie Chows Maid
+    * The maid, May Sung, is the one who meets you at the elevator.
+
+* Kill the Drug Dealer in Brooklyn Bridge Station
+    * Kill Rock, the drug dealer who is normally near the tracks.
+
 # People to talk to
 
 * Free Gunther from jail
@@ -320,6 +326,12 @@
 * Find 3 stolen barrels of Ambrosia
     * Find 3 of the stolen barrels of Ambrosia.  These are in Battery Park (mission 2), the Helibase (mission 3), the Airfield (mission 3), and the 747 (mission 3).  These barrel locations are all randomized, so look at the Goal Randomization page for more details. 
 
+* Let Walton lose his patience
+    * Watch Walton Simons interrogate the NSF prisoners when returning to UNATCO HQ after destroying the generator.  He is a patient man, but the prisoners will make him lose his patience.
+
+* The Smuggler is whacked-out paranoid
+    * Trigger the laser traps in Smugglers lair
+
 # Potty Humour
 
 * Use 30 toilets
@@ -431,6 +443,9 @@
 * Destroy 5 Walking Security Bots
 * Destroy 15 commercial grade Security Bots
 * Destroy 15 Spider Bots
+* Destroy 5 Cleaner Bots
+* Destroy 3 Medical Bots
+* Destroy 3 Repair Bots
     * Actually blow them up, not just disable them
 
 
@@ -445,3 +460,15 @@
 
 * Slaughter the Mole People
     * Kill a lot of the mole people in New York.  This will trigger when there are only 4 mole people (or less) left.
+
+* Kill 15 Allies
+    * Kill 15 people who start the level allied to you
+
+* Set 15 people on fire
+    * Light 15 people on fire using things like flamethrowers or flare darts
+
+* Blow up 15 people
+    * Use explosions to blow up 15 people.  If they were alive and then become piles of meat, it counts.  Blowing up corpses doesn't count.
+
+* Eliminate the UNATCO troops defending NSF HQ
+    * Kill or knock out the majority of the UNATCO troops around NSF HQ.  This will trigger when there are 2 troopers left.
