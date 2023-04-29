@@ -125,9 +125,21 @@
 
 * Kill Maggie Chows Maid
     * The maid, May Sung, is the one who meets you at the elevator.
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![May Sung](images/BingoGoals/MaySung.png)
+
+      </details>
 
 * Kill the Drug Dealer in Brooklyn Bridge Station
     * Kill Rock, the drug dealer who is normally near the tracks.
+    * <details>
+      <summary>Mugshot</summary>
+
+      ![Rock](images/BingoGoals/Rock.png)
+
+      </details>
 
 # People to talk to
 
