@@ -196,6 +196,15 @@
 
 * Find the man locked in the bathroom
     * Talk the Dr. Bernard, who is locked inside the bathroom at the missile silo
+    
+* Take a phone call from Icarus in Paris
+    * Use the office phone in the building near the entrance to the Catacombs
+    * <details>
+      <summary>The Office</summary>
+
+      ![The Office](images/BingoGoals/IcarusPhonecall.png)
+
+      </details>    
 
 
 # Places to go
@@ -244,6 +253,9 @@
 
 * Return to the tube that spawned you
     * Enter the empty cloning tank in Area 51 Sector 4
+    
+* Enter the underground warehouse in Paris
+    * Enter the warehouse in the basement of the building near the entrance of the Catacombs
 
 # Things to do
 
