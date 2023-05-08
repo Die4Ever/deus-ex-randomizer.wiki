@@ -442,6 +442,39 @@
 * Use the dockside crane controls
     * Go up the elevator and use the crane controls at the docks on the exterior of the Superfreighter
 
+* Use the shooting range in Tong's base
+    * Shoot at the targets in Tong's shooting range!
+
+* Shoot some hoops in Hong Kong
+    * Throw a basketball at the net on the rooftop of the Hong Kong MJ12 Helibase
+
+* Access Smuggler's secret stash
+    * Get into the stash that Smuggler keeps behind the mirror by his bed
+
+* Alter the bot AI in the MJ12 base under UNATCO
+    * Use the security computer in the upper levels of the bot maintenance facility to alter the bot AI.  A mechanic in the facility can sell you the password to that computer.
+
+* Place a flag in Manderley's bathroom 3 times
+    * Just toss one in there on three separate visits.  My uncle who works at Ion Storm told me this is how you get the secret ending.
+
+* Engage the Aquinas primary router
+    * Go to the Aquinas Router and engage it, as Helios wants.  You do not need to then go and merge with Helios if you don't want to.
+
+* Flush the reactor coolant
+    * Use the button at the back of the Coolant B13 station to drain the coolant away from the Area 51 reactors, as Tong wants.  You do not need to then go and activate the reactors if you don't want to.
+
+* Deactivate the four blue fusion reactors
+    * Deactivate the four blue fusion reactors scattered around Page's sector of Area 51, as Everett wants.  You do not need to then go and hit the button to kill Page if you don't want to.
+
+* Close the doors to 3 UCs in Area 51
+    * Use the switches next to each UC in the final area of Area 51 to block them off (preventing more enemies from spawning).
+
+* Cook the cook
+    * Kill or knock out the chef in the kitchen of the Paris Cathedral and throw his body into the fireplace
+
+* Let Bob Page taunt you in the Ocean Lab
+    * After getting the UC Schematics from the bottom of the Ocean Lab, actually listen to what Bob Page has to say instead of just walking away and ignoring him.
+
 # Potty Humour
 
 * Use 30 toilets
