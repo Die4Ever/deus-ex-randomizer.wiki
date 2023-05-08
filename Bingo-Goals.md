@@ -257,6 +257,40 @@
 * Enter the underground warehouse in Paris
     * Enter the warehouse in the basement of the building near the entrance of the Catacombs
 
+* Go into Alex's closet
+    * Enter the closet in Alex Jacobson's office.  The code can be found in his email in the first mission.
+
+* Climb to the balcony on the back of the statue
+    * Jump out onto the ledge of the balcony below where the Terrorist Commander normally is and work your way around to the other side of the statue
+    * Picture
+
+* Check the SATCOM wiring 3 times
+    * Enter the hatch outside of UNATCO HQ on three separate visits.
+
+* Visit the head of the Statue of Liberty
+    * Walk up to the head in the first mission and say hello
+
+* Visit the end of both cranes onboard the superfreighter
+    * There are two cranes on the deck of the superfreighter.  Climb up them and walk out to the end of the arms.
+
+* Jump on the superfreighter captains bed
+    * Go to the captains quarters on the superfreighter and jump onto the bed
+
+* Get blown to the top of the superfreighter ventilation shaft
+    * Get into the main ventilation shaft below the decks of the superfreighter and get blown up to the top of the room
+
+* Sneak behind the Porte De L'Enfer door man
+    * Use the ventilation shafts to sneak behind the door man in the Paris club
+
+* Go for a swim in Everett's aquarium
+    * Open the hatch in Everett's lab (The key should be somewhere in his house) and hop in the water
+
+* Jump on the train tracks in Paris
+    * In the metro station, jump onto the tracks near where you meet Toby Atanwe
+
+* Visit all 4 crew chambers in the Ocean Lab
+    * Enter each of the sleeping quarters in the crew module of the Ocean Lab
+
 # Things to do
 
 * Clear your browser history before quitting
@@ -355,6 +389,9 @@
 
 * The Smuggler is whacked-out paranoid
     * Trigger the laser traps in Smugglers lair
+
+* Use the dockside crane controls
+    * Go up the elevator and use the crane controls at the docks on the exterior of the Superfreighter
 
 # Potty Humour
 
