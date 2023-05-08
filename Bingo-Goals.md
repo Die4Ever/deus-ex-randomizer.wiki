@@ -291,6 +291,55 @@
 * Visit all 4 crew chambers in the Ocean Lab
     * Enter each of the sleeping quarters in the crew module of the Ocean Lab
 
+* Jump down the cotnrol arms in Helios' chamber
+    * Jump down onto those weird arms sticking out from the wall under the integration unit where you talk to Helios
+
+* Visit 4 stores in the Wan Chai market
+    * Walk up to 4 of the stores.  Possibilities include: The butcher, the news stand, the tea house, the pottery shop, and the flower shop
+
+* Walk in on a drug deal in progress
+    * Walk up to the drug deal happening next to the canal in Hong Kong
+
+* Enter the Hong Kong Gray enclosure
+    * In the MJ12 Lab in Hong Kong, walk into the enclosure where the grays live
+
+* Enter the Quick Stop in Hong Kong
+    * Go inside the Quick Stop convenience store outside of the Lucky Money
+
+* Enter the Lucky Money freezer
+    * Go into the freezer in the back of the Lucky Money.  The door can be unlocked from the computer in the conference room as well.
+
+* Get onto the billboard over Tonnochi road
+    * Jump down onto the big billboard that hangs over the entrance to Tonnochi Road
+
+* Visit 3 of the Airfield guard towers
+    * Enter the upper floor of 3 of the guard towers that are in the corners of the Airfield in mission 3
+
+* Bathe in the Mole People water supply
+    * Walk into the water reservoir off the side of the main hallway of the Mole People hideout
+    * Picture
+
+* Take the Silo Slide
+    * When entering the actual silo to find Howard Strong, drop down the vent and ride the slide into the water below the missile
+
+* Climb the water tower at the silo
+    * Climb up to the top of the water tower at the silo
+
+* Go to the third floor of the 'Ton
+    * Climb up the elevator shaft in the 'Ton up to the third floor
+
+* Enter the reactor room in the Vandenberg tunnels
+    * Swim into the flooded reactor room in the tunnels
+
+* Enter the server room in the Vandenberg control center
+    * This is the locked glass room at the top of the stairs.  The key is usually on the cart just inside the doors that open when you go to give Daedalus MilNet access.
+
+* Climb the water tower in Vandenberg
+    * Climb up the water tower at the back of the command building that usually has snipers on it
+
+* Swim to the green beacon
+    * In the Ocean Lab, swim outside to the green beacon on the top of the crew module
+
 # Things to do
 
 * Clear your browser history before quitting
