@@ -261,8 +261,13 @@
     * Enter the closet in Alex Jacobson's office.  The code can be found in his email in the first mission.
 
 * Climb to the balcony on the back of the statue
-    * Jump out onto the ledge of the balcony below where the Terrorist Commander normally is and work your way around to the other side of the statue
-    * Picture
+    * Jump out onto the ledge of the balcony below where the Terrorist Commander normally is and work your way around to the side facing UNATCO HQ
+    * <details>
+      <summary>Picture</summary>
+
+      ![Statue Balcony](images/BingoGoals/StatueBalcony.png)
+
+      </details>
 
 * Check the SATCOM wiring 3 times
     * Enter the hatch outside of UNATCO HQ on three separate visits.
@@ -317,7 +322,12 @@
 
 * Bathe in the Mole People water supply
     * Walk into the water reservoir off the side of the main hallway of the Mole People hideout
-    * Picture
+    * <details>
+      <summary>Picture</summary>
+
+      ![Mole People Water Supply](images/BingoGoals/MolePeopleWater.png)
+
+      </details>
 
 * Take the Silo Slide
     * When entering the actual silo to find Howard Strong, drop down the vent and ride the slide into the water below the missile
