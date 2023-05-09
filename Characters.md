@@ -102,6 +102,6 @@ Appears in random places and sells you random items for random prices. If he die
 
 ### Le Merchant
 
-Always in Paris next to Aimee in order to sell you a hazmat suit. You can fight him for it if you don't have enough money.
+Always in Paris next to Aimee in order to sell you a hazmat suit. You can fight him for it if you don't have enough money.  He's a different guy.
 
 You can [check out their code to see exact stats here.](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/Pawns/DeusEx/Classes)
