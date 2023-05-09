@@ -4,31 +4,31 @@
 
 Vanilla stats.
 
-![](images/pawns/Terrorist.png)
+<img src="images/pawns/Terrorist.png" width=400/>
 
 ### NSFClone1
 
 Does not flee when low on health, reduced GroundSpeed.
 
-![](images/pawns/NSFClone1.png)
+<img src="images/pawns/NSFClone1.png" width=400/>
 
 ### NSFClone2
 
 Better accuracy and aggressiveness, lower health.
 
-![](images/pawns/NSFClone2.png)
+<img src="images/pawns/NSFClone2.png" width=400/>
 
 ### NSFClone3
 
 Does not flee when low on health, lower health.
 
-![](images/pawns/NSFClone3.png)
+<img src="images/pawns/NSFClone3.png" width=400/>
 
 ### NSFClone 4
 
 Faster speed, reduced accuracy and aggressiveness.
 
-![](images/pawns/NSFClone4.png)
+<img src="images/pawns/NSFClone4.png" width=400/>
 
 # UNATCO
 
@@ -36,31 +36,31 @@ Faster speed, reduced accuracy and aggressiveness.
 
 Vanilla stats.
 
-![](images/pawns/UNATCOTroop.png)
+<img src="images/pawns/UNATCOTroop.png" width=400/>
 
 ### UNATCOClone1
 
 Faster speed, reduced health.
 
-![](images/pawns/UNATCOClone1.png)
+<img src="images/pawns/UNATCOClone1.png" width=400/>
 
 ### UNATCOClone2
 
 Faster speed, reduced accuracy and aggressiveness.
 
-![](images/pawns/UNATCOClone2.png)
+<img src="images/pawns/UNATCOClone2.png" width=400/>
 
 ### UNATCOClone3
 
 Increased accuracy and aggressiveness, flees more easily when low on health.
 
-![](images/pawns/UNATCOClone3.png)
+<img src="images/pawns/UNATCOClone3.png" width=400/>
 
 ### UNATCOClone4
 
 Increased health, reduced accuracy and aggressiveness.
 
-![](images/pawns/UNATCOClone4.png)
+<img src="images/pawns/UNATCOClone4.png" width=400/>
 
 # MJ12
 
@@ -68,31 +68,31 @@ Increased health, reduced accuracy and aggressiveness.
 
 Vanilla stats.
 
-![](images/pawns/MJ12Troop.png)
+<img src="images/pawns/MJ12Troop.png" width=400/>
 
 ### MJ12 Executioner (MJ12Clone1)
 
 Increased health, accuracy, and aggressiveness. Does not flee when low on health.
 
-![](images/pawns/MJ12Clone1.png)
+<img src="images/pawns/MJ12Clone1.png" width=400/>
 
 ### MJ12Clone2
 
 Increased accuracy and aggressiveness, reduced health.
 
-![](images/pawns/MJ12Clone2.png)
+<img src="images/pawns/MJ12Clone2.png" width=400/>
 
 ### MJ12Clone3
 
 Does not flee when low on health, reduced health.
 
-![](images/pawns/MJ12Clone3.png)
+<img src="images/pawns/MJ12Clone3.png" width=400/>
 
 ### MJ12Clone4
 
 Increased health, reduced accuracy and aggressiveness.
 
-![](images/pawns/MJ12Clone4.png)
+<img src="images/pawns/MJ12Clone4.png" width=400/>
 
 # Others
 
