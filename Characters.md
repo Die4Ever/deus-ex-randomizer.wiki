@@ -21,3 +21,5 @@
 ![](images/pawns/MJ12Clone2.png)
 ![](images/pawns/MJ12Clone3.png)
 ![](images/pawns/MJ12Clone4.png)
+
+You can [check out their code to see exact stats here.](https://github.com/Die4Ever/deus-ex-randomizer/tree/master/Pawns/DeusEx/Classes)

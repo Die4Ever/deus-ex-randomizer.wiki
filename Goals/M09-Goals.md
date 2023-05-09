@@ -90,6 +90,18 @@ A weld point can appear in this vanilla location on the North wall of the electr
 
 ***
 
+# Leaving the Dockyard
+
+After scuttling the superfreighter, go back to the dockyard and find Jock to fly away.
+
+### Roof (Vanilla)
+
+### In Front of Ammo Storage
+
+### Inside Warehouse
+
+### Sewer
+
 # Graveyard (Mission 9)
 
 The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.

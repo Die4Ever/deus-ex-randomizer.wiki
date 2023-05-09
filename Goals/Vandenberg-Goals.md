@@ -2,6 +2,8 @@
 
 # Vandenberg Command Center (Mission 12)
 
+## Keypads
+
 Two keypads must be activated in order to restore power to the bot garage.  This will allow you to release two Military Bots which can assist in destroying the enemy Military Bots (Once all enemy bots are destroyed, you will be able to access the Comm Station).  The Comm Station allows you to access the tunnels, where you can find the key that lets you open the doors to the actual computer area of the base where Gary Savage is hiding (along with Daedalus).  Releasing the bots is optional (since you can destroy the enemy bots with rockets, LAMs, etc).  Going through the tunnels to get the key may even be optional as well, as (depending on your settings) you may be able to use lockpicks or destroy the doors it unlocks.
 
 ### Globe Room
@@ -45,6 +47,20 @@ A keypad can appear in the standard location in a small compartment on the outsi
 A keypad can appear on the roof near the vanilla starting location and Carla Brown.
 
 ![](images/12_VandenbergCmd/Roof.png)
+
+## Jock and Tong
+
+After finishing in the computer room with Savage, you need to talk to Tong and Jock to progress to the next area.
+
+### Street Entrance (Vanilla)
+
+### Courtyard
+
+### Comm 01 Roof
+
+### Command Roof
+
+### Sniper Tower
 
 ***
 
@@ -103,6 +119,8 @@ Walton Simons' location during the exit from the OceanLab has been randomized so
 
 # Silo (Mission 14)
 
+## Howard Strong
+
 In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.
 
 ### Third Floor
@@ -135,7 +153,7 @@ Howard Strong can also appear in his standard location on a cherry picker on the
 
 ![](images/14_Silo/Vanilla.png)
 
-### Jock
+## Jock
 
 After killing Howard Strong, Jock will appear in a random location. Note that this is the helicopter labeled "Jock Escape", not the helicopter labeled "Backtrack", that helicopter will take you back to the previous map.
 
