@@ -141,6 +141,9 @@
 
       </details>
 
+* Kill Jerry the Vent Greasel
+    * Jerry is a greasel who lives in the vents over the main hall of the Hong Kong MJ12 Lab.  He is most easily accessed from the vent in the back of the bathroom.
+
 # People to talk to
 
 * Free Gunther from jail
