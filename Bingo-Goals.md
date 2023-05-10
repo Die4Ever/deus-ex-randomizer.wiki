@@ -483,6 +483,7 @@
     * Use the switches next to each UC in the final area of Area 51 to block them off (preventing more enemies from spawning).
 
 * Cook the cook
+    * Kill or knock out a chef in the streets of Paris and throw him onto the stoves in the kitchen of Enfant Terrible (The cafe across from the club, where Jaime would meet you in vanilla)
     * Kill or knock out the chef in the kitchen of the Paris Cathedral and throw his body into the fireplace
 
 * Let Bob Page taunt you in the Ocean Lab
