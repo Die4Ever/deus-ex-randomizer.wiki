@@ -4,6 +4,8 @@
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
 
+![](images/9_ShipBelow/ShipMap.png)
+
 ### Big Fan
 
 A weld point can appear inside the large fan chamber, near the bottom.  You can see the weld point through the window if it is there.  This location can be tricky to deal with, as LAMs will float up and away due to the fan. You can use the computer to disable the fan.
