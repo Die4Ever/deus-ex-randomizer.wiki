@@ -54,13 +54,23 @@ After finishing in the computer room with Savage, you need to talk to Tong and J
 
 ### Street Entrance (Vanilla)
 
+![](images/12_VandenbergCmd/JockVanilla.png)
+
 ### Courtyard
+
+![](images/12_VandenbergCmd/JockCourtyard.png)
 
 ### Comm 01 Roof
 
+![](images/12_VandenbergCmd/JockCommRoof.png)
+
 ### Command Roof
 
+![](images/12_VandenbergCmd/JockRoof.png)
+
 ### Sniper Tower
+
+![](images/12_VandenbergCmd/JockSniperTower.png)
 
 ***
 

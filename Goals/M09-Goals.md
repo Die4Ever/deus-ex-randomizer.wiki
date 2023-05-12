@@ -98,11 +98,19 @@ After scuttling the superfreighter, go back to the dockyard and find Jock to fly
 
 ### Roof (Vanilla)
 
+![](images/9_Dockyard/JockVanillaRoof.png)
+
 ### In Front of Ammo Storage
+
+![](images/9_Dockyard/JockAmmoStorage.png)
 
 ### Inside Warehouse
 
+![](images/9_Dockyard/JockWarehouse.png)
+
 ### Sewer
+
+![](images/9_Dockyard/JockSewer.png)
 
 # Graveyard (Mission 9)
 
