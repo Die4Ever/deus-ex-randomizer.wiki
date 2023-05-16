@@ -3,6 +3,7 @@
 - [Releases Page](https://github.com/Die4Ever/deus-ex-randomizer/releases)
 - [Readme](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/README.md#deus-ex-randomizer)
 - [[Balance Changes]]
+- [[Characters]]
 - [[Death Markers]]
 - [[Difficulty Choices and Settings Pages]]
 - [[Entrance Randomizer]]
