@@ -489,6 +489,15 @@
 * Let Bob Page taunt you in the Ocean Lab
     * After getting the UC Schematics from the bottom of the Ocean Lab, actually listen to what Bob Page has to say instead of just walking away and ignoring him.
 
+* Destroy your biggest fan
+    * Blow up the big fan in the ventilation shafts at the New York Dockyards (Mission 9)
+    * <details>
+      <summary>Picture</summary>
+
+      ![Antoine](images/BingoGoals/BiggestFan.png)
+
+      </details>
+
 # Potty Humour
 
 * Use 30 toilets
