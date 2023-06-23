@@ -177,10 +177,10 @@
     * Let Russ pay to get you into the Lucky Money
 
 * Warn Smuggler
-    * Warn Smuggler of the impending raid during mission 8 (Before going to the Superfreighter) so that he can escape alive
+    * Warn Smuggler of the impending raid during mission 8 (Before going to the Superfreighter) so that he can escape alive. This will be marked as complete once you enter the ship level due to the infolink informing the player this happened.
 
 * Let Smuggler Die
-    * The opposite of "Warn Smuggler", do not tell Smuggler about the impending raid during mission 8
+    * The opposite of "Warn Smuggler", do not tell Smuggler about the impending raid during mission 8. This will be marked as complete once you enter the ship level due to the infolink informing the player this happened.
 
 * Party with the Triads
     * After uniting the triads in Hong Kong (by retrieving the Dragon Tooth Sword ROM encoding from VersaLife), go to the Lucky Money club and talk to both Gordon Quick and Max Chen and receive all of their gifts of wine
