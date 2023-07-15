@@ -11,3 +11,4 @@
 - [[Leaderboard]]
 - [[Key Randomization]]
 - [[Game Modes]]
+- [[Loadouts]]
