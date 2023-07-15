@@ -671,19 +671,20 @@
 
 # Observational Goals
 All of these goals require a pair of binoculars.  There is a pair in every mission:
-* On mission 1 Liberty Island, in a medical supply crate
-* In mission 2, somewhere inside the 'Ton Hotel
-* In mission 3, there are multiple pairs scattered around the Airfield
-* In mission 4, somewhere inside the 'Ton Hotel
-* In mission 5, somewhere in the MJ12 Lab
-* In mission 6, there are a few pairs on Tonnochi Road, and one of the Military guys in the canals is carrying a pair
-* In mission 8, somewhere inside the 'Ton Hotel
-* In mission 9, somewhere outside in the dockyards
-* In mission 10, somewhere in the catacombs and out on the streets of Paris
-* In mission 11, somewhere around the cathedral and in Everett's house
-* In mission 12, somewhere at the gas station
-* In mission 14, somewhere in the main part of the OceanLab and at the silo
-* In mission 15, somewhere outside the bunker, in the first area of the bunker interior, and the area near Bob Page
+    * On mission 1 Liberty Island, in a medical supply crate
+    * In mission 2, somewhere inside the 'Ton Hotel
+    * In mission 3, there are multiple pairs scattered around the Airfield
+    * In mission 4, somewhere inside the 'Ton Hotel
+    * In mission 5, somewhere in the MJ12 Lab
+    * In mission 6, there are a few pairs on Tonnochi Road, and one of the Military guys in the canals is carrying a pair
+    * In mission 8, somewhere inside the 'Ton Hotel
+    * In mission 9, somewhere outside in the dockyards
+    * In mission 10, somewhere in the catacombs and out on the streets of Paris
+    * In mission 11, somewhere around the cathedral and in Everett's house
+    * In mission 12, somewhere at the gas station
+    * In mission 14, somewhere in the main part of the OceanLab and at the silo
+    * In mission 15, somewhere outside the bunker, in the first area of the bunker interior, and the area near Bob Page
+
 
 * Take a peek through binoculars
     * Simply use a pair of binoculars
