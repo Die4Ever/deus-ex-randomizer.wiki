@@ -32,7 +32,7 @@ Faster speed, reduced accuracy and aggressiveness.
 
 ## NSF Augs (Coming in v2.5.1)
 
-Augmented NSF for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+Augmented NSF for a little extra challenge. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
 
 ### NSF Tough Aug
 
@@ -86,7 +86,7 @@ Increased health, reduced accuracy and aggressiveness.
 
 ## UNATCO Augs (Coming in v2.5.1)
 
-Augmented UNATCO Troopers for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+Augmented UNATCO Troopers for a little extra challenge, and they self destruct on death! Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
 
 ### UNATCO Tough Aug
 
@@ -140,7 +140,7 @@ Increased health, reduced accuracy and aggressiveness.
 
 ## MJ12 Augs (Coming in v2.5.1)
 
-Augmented MJ12 Troopers for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+Augmented MJ12 Troopers for a little extra challenge, and they self destruct on death! Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
 
 ### MJ12 Tough Aug
 
