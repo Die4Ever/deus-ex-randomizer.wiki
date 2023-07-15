@@ -12,6 +12,8 @@
 - [[Bingo Goals]]
 - [[Leaderboard]]
 - [[Key Randomization]]
+- [[Game Modes]]
+- [[Loadouts]]
 
 [See a list of hints and tips here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRHints.uc#L22)
 
