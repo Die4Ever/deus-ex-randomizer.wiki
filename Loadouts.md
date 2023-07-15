@@ -1,10 +1,10 @@
 # All Items Allowed
 The normal loadout.  All items are allowed.  No special starting items or augs.
 
-# Stick With The Prod Plus
+# Stick With The Prod Plus (Actually Fun)
 You start with a riot prod, Microfibral Muscle, and Walk Silent.  The only weapons allowed are the prod, EMP Grenades, gas grenades, mini crossbows (Tranq darts only), scrambler grenades, and pepper spray.  Prods and crossbows have a random chance of spawning on the ground.
 
-# Stick With The Prod Pure
+# Stick With The Prod Pure (Very Tedious)
 You start with a riot prod, Microfibral Muscle, and Walk Silent.  All weapons are banned except for the prod.  Prods have a random chance of spawning on the ground.  Stick with the prod.  Prod with the prod.
 
 # Ninja JC
