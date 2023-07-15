@@ -30,6 +30,28 @@ Faster speed, reduced accuracy and aggressiveness.
 
 <img src="images/pawns/NSFClone4.png" width=400/>
 
+## NSF Augs (Coming in v2.5.1)
+
+Augmented NSF for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+
+### NSF Tough Aug
+
+Slightly resistant to bullets, metal head also gives resistant like a helmet does.
+
+<img src="images/pawns/NSFTough.png" width=400/>
+
+### NSF Shield Aug
+
+The energy shield gives these guys resistance to fire, gas, radiation, and more. There will be a visible shield graphic to show when they are resisting damage. In vanilla you can EMP them to get rid of their shield.
+
+<img src="images/pawns/NSFShield.png" width=400/>
+
+### NSF Stealth Aug
+
+These guys will cloak when they're alerted.
+
+<img src="images/pawns/NSFStealth.png" width=400/>
+
 # UNATCO
 
 ### Normal UNATCO Troop
@@ -62,6 +84,28 @@ Increased health, reduced accuracy and aggressiveness.
 
 <img src="images/pawns/UNATCOClone4.png" width=400/>
 
+## UNATCO Augs (Coming in v2.5.1)
+
+Augmented UNATCO Troopers for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+
+### UNATCO Tough Aug
+
+Slightly resistant to bullets, metal head also gives resistant like a helmet does.
+
+<img src="images/pawns/UNATCOTough.png" width=400/>
+
+### UNATCO Shield Aug
+
+The energy shield gives these guys resistance to fire, gas, radiation, and more. There will be a visible shield graphic to show when they are resisting damage. In vanilla you can EMP them to get rid of their shield.
+
+<img src="images/pawns/UNATCOShield.png" width=400/>
+
+### UNATCO Stealth Aug
+
+These guys will cloak when they're alerted.
+
+<img src="images/pawns/UNATCOStealth.png" width=400/>
+
 # MJ12
 
 ### Normal MJ12 Troop
@@ -93,6 +137,28 @@ Does not flee when low on health, reduced health.
 Increased health, reduced accuracy and aggressiveness.
 
 <img src="images/pawns/MJ12Clone4.png" width=400/>
+
+## MJ12 Augs (Coming in v2.5.1)
+
+Augmented MJ12 Troopers for a little extra challenge, they self destruct on death. Our new aug enemies can't receive visors in order to identify them from a distance. The tough ones can't receive helmets since their metal head serves the same function.
+
+### MJ12 Tough Aug
+
+Slightly resistant to bullets, metal head also gives resistant like a helmet does.
+
+<img src="images/pawns/MJ12Tough.png" width=400/>
+
+### MJ12 Shield Aug
+
+The energy shield gives these guys resistance to fire, gas, radiation, and more. There will be a visible shield graphic to show when they are resisting damage. In vanilla you can EMP them to get rid of their shield.
+
+<img src="images/pawns/MJ12Shield.png" width=400/>
+
+### MJ12 Stealth Aug
+
+These guys will cloak when they're alerted.
+
+<img src="images/pawns/MJ12Stealth.png" width=400/>
 
 # Others
 
