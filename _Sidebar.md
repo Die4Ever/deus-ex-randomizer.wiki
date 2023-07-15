@@ -10,3 +10,4 @@
 - [[Bingo Goals]]
 - [[Leaderboard]]
 - [[Key Randomization]]
+- [[Game Modes]]
