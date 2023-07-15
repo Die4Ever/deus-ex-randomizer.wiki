@@ -670,7 +670,8 @@
 
 
 # Observational Goals
-All of these goals require a pair of binoculars.  There is a pair in every mission:
+All of these goals require a pair of binoculars.  
+* There is a pair in every mission:
     * On mission 1 Liberty Island, in a medical supply crate
     * In mission 2, somewhere inside the 'Ton Hotel
     * In mission 3, there are multiple pairs scattered around the Airfield
