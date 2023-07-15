@@ -144,6 +144,10 @@
 * Kill Jerry the Vent Greasel
     * Jerry is a greasel who lives in the vents over the main hall of the Hong Kong MJ12 Lab.  He is most easily accessed from the vent in the back of the bathroom.
 
+* Kill Ford Schick
+    * Note that it is possible to rescue Ford and *then* kill him.
+
+
 # People to talk to
 
 * Free Gunther from jail
@@ -209,6 +213,8 @@
 
       </details>    
 
+* Meet Jaime in Hong Kong
+    * Tell Jaime to meet you in Hong Kong during your escape in mission 5, then talk to him in Hong Kong before you leave
 
 # Places to go
 
@@ -352,6 +358,15 @@
 
 * Swim to the green beacon
     * In the Ocean Lab, swim outside to the green beacon on the top of the crew module
+
+* Find Beth's secret routing station
+    * Go to the basement of the DuClare Chateau and find Beth's secret computer room
+
+* Visit both bedrooms in the DuClare Chateau
+    * Enter both Nicolette's room and Beth's room on the second floor
+
+* Enter the toxic ship
+    * Go inside the small ship in the Hong Kong canals.  This ship is in front of the very large boat.
 
 # Things to do
 
@@ -498,6 +513,47 @@
 
       </details>
 
+* Sink all the pool balls 3 times
+    * Knock all the pool balls into the pockets 3 unique times.  There are tables in:
+        * Mission 2, Underworld Bar
+        * Mission 3, Helibase
+        * Mission 4, Underworld Bar
+        * Mission 6, Lucky Money
+        * Mission 8, Underworld Bar
+        * Mission 15, Area 51 break room
+
+* Play 5 different songs on the piano
+    * Maggie Chow's piano has been upgraded with more songs!  Play 5 different songs correctly (Versions where JC messes up don't count)
+
+* Play the theme song on the piano
+    * Play the theme song for Deus Ex correctly on the piano
+
+* Stauf Says...
+    * Play the 7th Guest piano song correctly on the piano
+
+* Play 10 different pinball machines
+    * Interact with 10 unique pinball machines.  They can be found in the following locations:
+        * UNATCO HQ in the break room and in Alex's office (Unique in Mission 1, 3, 5)
+        * In the Underworld Bar in New York (Unique in mission 2, 4, 8)
+        * Two different machines in the New York Helibase (mission 3)
+        * One machine in the New York Airfield barracks, just outside the hangar (mission 3)
+        * In the Hong Kong Helibase barracks (Mission 6)
+        * In the Hong Kong MJ12 Lab barracks (Mission 6)
+        * In the Old China Hand bar in the Hong Kong Canals (Mission 6)
+        * In the Lucky Money (Mission 6)
+        * In the Vandenberg Comms Building (Mission 12)
+        * In the Area 51 Command Building outside (Mission 15)
+        * In the Area 51 Bunker break room (Mission 15)
+
+* Bring some flowers to brighten up the lab
+    * Carry some flowers into either of the Hong Kong MJ12 Labs and set them down
+
+* Burn 25 bags of trash
+    * Destroy 25 bags of trash by burning them.  Note that you can ignite a bag of trash by throwing it into a burning barrel.
+
+* Hack 10 computers
+    * Use your computer skill to hack 10 computers
+
 # Potty Humour
 
 * Use 30 toilets
@@ -591,12 +647,65 @@
 * Learn Maggie Chow's birthday
     * This is on a datacube somewhere on Tonnochi Road in Hong Kong (The map where Maggie Chow lives)
 
+
+# Using Items
+
+* Drink 75 cans of soda
+* Use 3 Ballistic Armors
+* Light 15 Flares
+* Take a sip of Ambrosia
+    * Drink the one vial of Ambrosia (found on the upper decks of the superfreighter)
+* Use 3 HazMat Suits
+* Use 3 Thermoptic Camos
+* Drink 75 bottles of alcohol
+* Use 3 tech goggles
+* Use 3 rebreathers
+* Use 10 fire extinguishers
+
+
+# Observational Goals
+All of these goals require a pair of binoculars.  There is a pair in every mission:
+* On mission 1 Liberty Island, in a medical supply crate
+* In mission 2, somewhere inside the 'Ton Hotel
+* In mission 3, there are multiple pairs scattered around the Airfield
+* In mission 4, somewhere inside the 'Ton Hotel
+* In mission 5, somewhere in the MJ12 Lab
+* In mission 6, there are a few pairs on Tonnochi Road, and one of the Military guys in the canals is carrying a pair
+* In mission 8, somewhere inside the 'Ton Hotel
+* In mission 9, somewhere outside in the dockyards
+* In mission 10, somewhere in the catacombs and out on the streets of Paris
+* In mission 11, somewhere around the cathedral and in Everett's house
+* In mission 12, somewhere at the gas station
+* In mission 14, somewhere in the main part of the OceanLab and at the silo
+* In mission 15, somewhere outside the bunker, in the first area of the bunker interior, and the area near Bob Page
+
+* Take a peek through binoculars
+    * Simply use a pair of binoculars
+
+* Watch Terrorists for 30 seconds
+* Watch UNATCO Troopers for 30 seconds
+* Watch MJ12 Troopers for 30 seconds
+* Watch MJ12 Commandos for 15 seconds
+* Watch birds for 30 seconds
+    * Use a pair of binoculars and keep the appropriate type of thing targeted through them for the specified amount of time
+    * This will only progress in full one second increments, so stay focused!
+
+* You can dance if you want to
+    * Zoom in with binoculars and watch someone dance
+
+* Look at a bronze eagle statue
+    * Observe the large eagle statue in Battery Park through binoculars
+
+
+
 # General Anti-Social Behaviour
 
 * Kill 5 Greasels
 * Kill 5 Karkians
 * Kill 5 Grays
 * Kill 40 rats
+* Hunt 10 birds
+* Kill 10 fish
     * Exactly what it says
 
 * Kill 15 UNATCO Troopers
