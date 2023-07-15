@@ -367,6 +367,12 @@
 
 * Enter the toxic ship
     * Go inside the small ship in the Hong Kong canals.  This ship is in front of the very large boat.
+    * <details>
+      <summary>Picture</summary>
+
+      ![Toxic Ship](images/BingoGoals/ToxicShip.png)
+
+      </details>
 
 # Things to do
 
