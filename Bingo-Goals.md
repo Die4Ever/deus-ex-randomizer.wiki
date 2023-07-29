@@ -537,6 +537,9 @@
 * Stauf Says...
     * Play the 7th Guest piano song correctly on the piano
 
+* Play a broken piano
+    * Damage a piano enough that it stops working, then try to play it
+
 * Play 10 different pinball machines
     * Interact with 10 unique pinball machines.  They can be found in the following locations:
         * UNATCO HQ in the break room and in Alex's office (Unique in Mission 1, 3, 5)
