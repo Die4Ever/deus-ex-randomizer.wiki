@@ -2,7 +2,7 @@ When editing config files, lines that start with a semicolon (`;`) are ignored.
 
 For downloads or to read patch notes go to [the Releases page](https://github.com/Die4Ever/deus-ex-randomizer/releases) and look in the "Assets" section at the bottom of each release for downloads.
 
-For nvidia users, setting ultra low latency mode for DXRando.exe can help performance.
+For Nvidia users, setting ultra low latency mode for DXRando.exe can help performance.
 
 Below are instructions for doing installation manually, however the DXRando Installer program already does everything below automatically, and more! For new releases the package files (`.u` files) are inside the zip file in the System folder.
 
