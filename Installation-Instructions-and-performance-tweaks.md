@@ -10,8 +10,8 @@ Below are instructions for doing installation manually, however the DXRando Inst
 <details>
 <summary>Click to expand Installation Instructions...</summary>
 
-1. Get our `DeusEx.u` file.
-1. Then copy our `DeusEx.u` file into your `Deus Ex\System\` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System` (make a backup of the original `DeusEx.u`).
+1. Get our `DeusEx.u` file, and if you don't already have LDDP installed then the `FemJC.u` file too.
+1. Then copy them into your `Deus Ex\System\` folder, which is probably `C:\Program Files (x86)\Steam\steamapps\common\Deus Ex\System` (make a backup of the original `DeusEx.u`).
 
 If you also want mirrored maps, [download `dx.mirrored.maps.zip` from here](https://github.com/Die4Ever/unreal-map-flipper/releases) and put the `.dx` files into the game's Maps folder.
 
