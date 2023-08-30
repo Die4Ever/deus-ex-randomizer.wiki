@@ -50,11 +50,11 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 
 # Augmentations
 
-* The healing aug now only heals up to a certain maximum health for each body part, but it heals 5 health per tick. Read the aug description to see how much health it will cap out at.
+* The healing aug now only heals up to a certain maximum health for each body part, but it heals 6 health per tick, 1 for each body part. Read the aug description to see how much health it will cap out at.
 * Level 1 of the speed aug has been buffed, but max level is slightly nerfed. Activating the speed aug immediately uses 1 energy, so don't spam it on and off.
-* Spy Drone aug has improved speed and the emp blast now also does explosive damage. But it can also alert enemies.
+* Spy Drone aug has improved speed and the emp blast.
 * The flashlight aug uses 0 energy and is also brighter.
-* The Vision Enhancement aug is greatly buffed. Now all levels can see through walls and at greater distances. Level 2 and higher can also see through walls for inventory items (even NanoKeys!), containers/crates, electronic devices, and datacubes.
+* The Vision Enhancement aug is greatly buffed. Now all levels can see through walls and at greater distances. It can also now see through walls for inventory items (even NanoKeys!), containers/crates, electronic devices, and datacubes.
 
 # Weapons
 
