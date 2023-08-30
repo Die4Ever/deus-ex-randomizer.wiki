@@ -6,7 +6,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Damage to the player's head has been reduced from 2x down to 1.6x
 * Tweaked damage calculations for the player. This fixes issues with rounding for small damage values, especially when using armor or a hazmat suit.
 * Combat difficulty now has an affect on all damage types, even environmental damage. This is what allows Serious Sam mode to be possible.
-* The large metal crates are now destructible, they have 2000 hp.
+* The large metal crates are now destructible, they have 500 hp.
 * Gibbed enemies now drop all their items.
 * Buffed water fountains and water coolers so you can heal way faster.
 * Explosive barrels now do more damage. This is big for Stick With the Prod modes, and blowing up the weld points in the ship.
