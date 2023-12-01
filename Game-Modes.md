@@ -21,6 +21,9 @@ The Randomizer experience, except enemy quantities have been cranked up, damage 
 # Speedrun Mode
 Randomizer, optimized for a slightly more consistent speedrun experience
 
-# Walton Ware
+# WaltonWare
 The randomizer optimized for extremely short bingo games.  You will start on a random map, you'll instantly win after completing one bingo line, all bingo goals should be completable within 1 mission, all bingo goals are scaled down so they only need to be done once, and there are 5 free spaces (so all lines only require 4 goals)
+
+# WaltonWare Entrance Rando
+Both game modes combined for extra craziness!
 
