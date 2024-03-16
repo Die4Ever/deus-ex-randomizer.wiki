@@ -54,18 +54,28 @@ After you send the signal in the NSF HQ, if you haven't already killed Anna then
 
 This is her vanilla location.
 
+![](images/4_Anna/BatteryParkSubway.png)
+
 ### Street Barricade
 
 This is right outside of the NSF HQ.
+
+![](images/4_Anna/StreetBarricade.png)
 
 ### Hell's Kitchen Subway
 
 The subway in the Hell's Kitchen map.
 
+![](images/4_Anna/HellsKitchenSubway.png)
+
 ### Outside Free Clinic
 
 Standing in front of the Free Clinic.
 
+![](images/4_Anna/FreeClinic.png)
+
 ### Hotel
 
 Inside of the hotel near the front entrance.
+
+![](images/4_Anna/Hotel.png)
