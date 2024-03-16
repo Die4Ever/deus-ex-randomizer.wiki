@@ -17,9 +17,13 @@ The commander can be found in the jail cell where Gunther is.
 
 ![Commander in Jail Cell](images/1_LibertyIsland/JailCell.png)
 
-#### The Dock
+#### The South Dock
 The commander can be found at the dock where Paul and Corporal Collins are. Very suspicious they didn't notice.
 ![Commander on the Dock](images/1_LibertyIsland/Dock.png)
+
+#### The North Dock
+The commander can be found at the dock where Harley Filben is.
+![Commander on the Dock](images/1_LibertyIsland/NorthDock.png)
 
 #### Upper Level of the Statue Base
 The commander can spawn on the upper level of the outside area of the statue base, near where there are two NSF troopers having a conversation (just inside).  Note that the commander is easily spooked, so if you kill an enemy near him, or set off an explosion, he can start running and can end up stopping somewhere else in the outside area (Often on one of the ramps, which can be tricky to see)
