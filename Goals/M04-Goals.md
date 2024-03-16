@@ -2,7 +2,7 @@
 
 # NSF HQ (Mission 4)
 
-In this level, the computer that opens the door in the rooftop building has been moved.  Keep in mind that on top of finding the computer, you need to either hack it or use the password (that you will likely need to find) to log in.
+In this level, both the computer that aligns the satellite and the computer that sends the signal have been randomized.  You need to align the satellites in order to successfully send the signal.
 
 ### First Floor Break Room
 
