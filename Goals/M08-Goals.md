@@ -48,3 +48,20 @@ After speaking with Stanton Dowd, MJ12 troops close in on your position.  This g
 
 ### Front of the Hotel
 ![](images/8_NYC/MJ12Hotel.png)
+
+
+# Jock
+
+After speaking with Stanton Dowd, the location of Jock has been randomized.
+
+### Alley
+![](images/8_NYC/JockAlley.png)
+
+### In front of the Bar
+![](images/8_NYC/JockBarFront.png)
+
+### Smuggler's Back Door
+![](images/8_NYC/JockSmugglerBack.png)
+
+### Hotel Roof (Vanilla)
+![](images/8_NYC/JockHotel.png)
