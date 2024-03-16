@@ -25,8 +25,7 @@ Agent Hela is the WIB in charge of the MJ12 force in the catacombs.  She carries
 You need to find Nicolette DuClare. She can be in the club, or somewhere outside. Also if you asked Jaime to stay with UNATCO, his location will be randomized into this same pool of locations.
 
 ### Cafe (Jaime Vanilla)
-
-(Screenshot coming soon...)
+![](images/10_ParisNicolette/Cafe.png)
 
 ### Club Upstairs (Nicolette Vanilla)
 ![](images/10_ParisNicolette/ClubUpstairs.png)
