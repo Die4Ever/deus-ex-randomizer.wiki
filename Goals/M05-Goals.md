@@ -76,20 +76,38 @@ Anna's killphrase is 2 different parts, in 2 separate computers. Note that you w
 
 ### Manderley's Computer
 
+![](images/5_UnatcoHQ/ComputerManderley.png)
+
 ### Gunther's Computer
+
+![](images/5_UnatcoHQ/ComputerGunther.png)
 
 ### Sam's Computer
 
+![](images/5_UnatcoHQ/ComputerSam.png)
+
 ### Alex's Computer
+
+![](images/5_UnatcoHQ/ComputerAlex.png)
 
 ### Jaime's Computer
 
+![](images/5_UnatcoHQ/ComputerJaime.png)
+
 ### Janice's Computer
+
+![](images/5_UnatcoHQ/ComputerJanice.png)
 
 ### JC's Computer
 
 Your door is locked, hopefully you got the "Office Door Key" back in Mission 1 UNATCO HQ!
 
+![](images/5_UnatcoHQ/ComputerJC.png)
+
 ### Jail Computer
 
+![](images/5_UnatcoHQ/ComputerJail.png)
+
 ### Conference Room Computer
+
+![](images/5_UnatcoHQ/ComputerConference.png)
