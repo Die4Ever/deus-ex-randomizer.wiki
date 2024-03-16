@@ -1,5 +1,25 @@
 # Paris (Missions 10 and 11)
 
+# Paris Catacombs, Agent Hela
+
+Agent Hela is the WIB in charge of the MJ12 force in the catacombs.  She carries a copy of the sewer key on her and also keeps a copy of the key nearby.
+
+### Back of Bunker (Vanilla)
+![](images/10_Catacombs/HelaBack.png)
+
+### Back of Bunker, Upper Level, Ladder Side
+![](images/10_Catacombs/HelaBackUpperLadder.png)
+
+### Back of Bunker, Upper Level, Stairs Side
+![](images/10_Catacombs/HelaBackUpperStairs.png)
+
+### Front of Bunker, Side
+![](images/10_Catacombs/HelaFrontSide.png)
+
+### Front of Bunker, Upper Level
+![](images/10_Catacombs/HelaFrontUpper.png)
+
+
 # Paris Metro and Club
 
 You need to find Nicolette DuClare. She can be in the club, or somewhere outside. Also if you asked Jaime to stay with UNATCO, his location will be randomized into this same pool of locations.
