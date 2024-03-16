@@ -1,6 +1,6 @@
 # Superfreighter (Mission 9)
 
-# Inside the Superfreighter (Mission 9)
+# Weld Points
 
 The five tri-hull weld points in the superfreighter have been moved making for a much more complicated time!  Destroying the five weld points and activating the bilge pump is mandatory before you can progress.
 
@@ -90,6 +90,36 @@ A weld point can appear in this vanilla location on the North wall of the electr
 
 ![](images/9_ShipBelow/VanillaElectrical.png)
 
+
+# Bilge Pump Computer
+
+The computer that reverses the bilge pumps has been randomized on the lower decks of the ship.
+
+### Bilge Pump Room (Vanilla)
+
+The computer can sometimes be found in its standard location in the bilge pump room.
+
+![](images/9_ShipBelow/BilgeComputerPumpRoom.png)
+
+### Helibay Barracks
+
+Sometimes the computer will be located on a bed in the small barracks in the helibay.
+
+![](images/9_ShipBelow/BilgeComputerHelibay.png)
+
+### Helibay Air Control
+
+Sometimes the computer will be located in the Air Control room on the side of the helibay.
+
+![](images/9_ShipBelow/BilgeComputerHelibay.png)
+
+### Engine Control Room
+
+Sometimes the computer will be located in the engine room control tower.
+
+![](images/9_ShipBelow/BilgeComputerTower.png)
+
+
 ***
 
 # Leaving the Dockyard
@@ -112,7 +142,7 @@ After scuttling the superfreighter, go back to the dockyard and find Jock to fly
 
 ![](images/9_Dockyard/JockSewer.png)
 
-# Graveyard (Mission 9)
+# Graveyard
 
 The signal jammer in this level must be destroyed before Jock can land his helicopter.  It has been moved to one of a variety of locations around the graveyard.
 
