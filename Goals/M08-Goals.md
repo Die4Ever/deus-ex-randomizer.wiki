@@ -1,5 +1,7 @@
 # Hell's Kitchen (Mission 8)
 
+# Harley, Vinny, and Joe
+
 The locations of Harley Filben, Vinny, and Joe Greene are randomized across different maps. The player can either start on the hotel roof, or in the basketball court.
 
 ### Bar
