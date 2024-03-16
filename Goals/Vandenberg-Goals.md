@@ -131,7 +131,7 @@ Walton Simons' location during the exit from the OceanLab has been randomized so
 
 ## Howard Strong
 
-In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.
+In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.  He will not appear unless you have Merged the AIs in Vandenberg, gotten the UC schematics from the Ocean Lab, and redirected the missile in the Silo (This is more of an issue in Entrance Randomizer than in normal Randomizer).
 
 ### Third Floor
 
