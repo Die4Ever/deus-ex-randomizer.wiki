@@ -29,6 +29,7 @@ One of the NPCs can be here, or you can start here.
 
 This is the vanilla start location. You can start here, or an NPC might be here.
 
+![](images/8_NYC/HotelRoof.png)
 
 # MJ12 Assault Squads
 
