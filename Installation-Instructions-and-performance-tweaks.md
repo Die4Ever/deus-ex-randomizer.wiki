@@ -4,7 +4,7 @@ For downloads or to read patch notes go to [the Releases page](https://github.co
 
 For Nvidia users, setting ultra low latency mode for DXRando.exe can help performance.
 
-Below are instructions for doing installation manually, however the DXRando Installer program already does everything below automatically, and more! For new releases the package files (`.u` files) are inside the root of the repo.
+Below are instructions for doing installation manually, however the DXRando Installer program already does everything below automatically, and more! We highly recommend the installer program as it also does compatibility fixes like Kentie's Launcher, Engine.dll fix, D3D10, and DXVK. For new releases the package files (`.u` files) are inside the root of the repo.
 
 # Manual Installation Instructions for Vanilla
 <details>

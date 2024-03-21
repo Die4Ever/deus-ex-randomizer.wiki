@@ -109,7 +109,7 @@ Sometimes the computer will be located on a bed in the small barracks in the hel
 
 ### Helibay Air Control
 
-Sometimes the computer will be located in the Air Control room on the side of the helibay.
+Sometimes the computer will be located in the Air Control room on the side of the helibay. (Picture is slightly outdated, the computer will be on a mahogany desk at the window so you can see it from other rooms.)
 
 ![](images/9_ShipBelow/BilgeComputerOps.png)
 

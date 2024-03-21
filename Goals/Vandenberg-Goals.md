@@ -133,27 +133,9 @@ Walton Simons' location during the exit from the OceanLab has been randomized so
 
 In order to stop him from manually disabling the missile, you must kill Howard Strong before you can leave the level.  He will not appear unless you have Merged the AIs in Vandenberg, gotten the UC schematics from the Ocean Lab, and redirected the missile in the Silo (This is more of an issue in Entrance Randomizer than in normal Randomizer).
 
-### Third Floor
-
-Howard Strong can appear on the third floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
-
-![](images/14_Silo/HowardStrong6thFloor.png)
-
 ### Fourth Floor
 
 Howard Strong can appear on the fourth floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
-
-![](images/14_Silo/HowardStrong6thFloor.png)
-
-### Fifth Floor
-
-Howard Strong can appear on the fifth floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
-
-![](images/14_Silo/HowardStrong6thFloor.png)
-
-### Sixth Floor
-
-Howard Strong can appear on the sixth floor of the silo (Hey, this is a real picture of him on the sixth floor!)
 
 ![](images/14_Silo/HowardStrong6thFloor.png)
 
@@ -162,6 +144,52 @@ Howard Strong can appear on the sixth floor of the silo (Hey, this is a real pic
 Howard Strong can also appear in his standard location on a cherry picker on the second floor of the silo.  He'll probably just kill himself with LAMs here.
 
 ![](images/14_Silo/Vanilla.png)
+
+### Control Room
+
+This is where the button and the computer normally are. Howard Strong can appear here if the computer is not here.
+
+(Picture coming soon)
+
+### Surface Meeting Room
+
+A meeting room with a map on the wall.
+
+(Picture coming soon)
+
+### Radio
+
+Near the radio on the 2nd floor, above the guys sitting at the table.
+
+(Picture coming soon)
+
+### Machine Shop
+
+The shop where the repair bot is in vanilla.
+
+(Picture coming soon)
+
+## Launch Control Computer
+
+This is the computer to redirect the missile. If it is not in the Control Room then you will not need to use the Abort Button first.
+
+### Control Room
+
+This is the vanilla location for the computer, near the Abort Button.
+
+(Picture coming soon)
+
+### Radio
+
+Near the radio on the 2nd floor, above the guys sitting at the table.
+
+(Picture coming soon)
+
+### Surface Meeting Room
+
+A meeting room with a map on the wall.
+
+(Picture coming soon)
 
 ## Jock
 

@@ -118,3 +118,9 @@ The computer can be in the Radioactive Lab, where the radioactive chamber contro
 Occasionally the computer will be on the floor inside the radioactive test chamber
 
 ![](images/6_HKMJ12Lab/RadioactiveRoom.png)
+
+### Overlooking Office
+
+The computer can be in the office overlooking the hand statue. You can see it from the ground floor if you look up at the big windows.
+
+(Picture coming soon)

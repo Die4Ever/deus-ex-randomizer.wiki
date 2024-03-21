@@ -1,5 +1,7 @@
 Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes.
 
+(v2.6 updates coming soon, see [the release notes](https://github.com/Die4Ever/deus-ex-randomizer/releases))
+
 # General
 
 * Damage to the player's torso has been reduced from 2x down to 1.3x
