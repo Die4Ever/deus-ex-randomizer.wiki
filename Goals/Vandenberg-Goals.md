@@ -135,9 +135,9 @@ In order to stop him from manually disabling the missile, you must kill Howard S
 
 ### Fourth Floor
 
-Howard Strong can appear on the fourth floor of the silo (This area is very small, so a picture from the sixth floor is used here out of laziness)
+Howard Strong can appear on the fourth floor of the silo
 
-![](images/14_Silo/HowardStrong6thFloor.png)
+![](images/14_Silo/HowardStrong4thFloor.png)
 
 ### Cherry Picker (Vanilla)
 
@@ -149,25 +149,25 @@ Howard Strong can also appear in his standard location on a cherry picker on the
 
 This is where the button and the computer normally are. Howard Strong can appear here if the computer is not here.
 
-(Picture coming soon)
+![](images/14_Silo/HowardStrongControlRoom.png)
 
 ### Surface Meeting Room
 
 A meeting room with a map on the wall.
 
-(Picture coming soon)
+![](images/14_Silo/HowardStrongMeetingRoom.png)
 
 ### Radio
 
 Near the radio on the 2nd floor, above the guys sitting at the table.
 
-(Picture coming soon)
+![](images/14_Silo/HowardStrongRadio.png)
 
 ### Machine Shop
 
 The shop where the repair bot is in vanilla.
 
-(Picture coming soon)
+![](images/14_Silo/HowardStrongMachineShop.png)
 
 ## Launch Control Computer
 
@@ -177,19 +177,19 @@ This is the computer to redirect the missile. If it is not in the Control Room t
 
 This is the vanilla location for the computer, near the Abort Button.
 
-(Picture coming soon)
+![](images/14_Silo/ComputerControlRoom.png)
 
 ### Radio
 
 Near the radio on the 2nd floor, above the guys sitting at the table.
 
-(Picture coming soon)
+![](images/14_Silo/ComputerRadio.png)
 
 ### Surface Meeting Room
 
 A meeting room with a map on the wall.
 
-(Picture coming soon)
+![](images/14_Silo/ComputerMeetingRoom.png)
 
 ## Jock
 
