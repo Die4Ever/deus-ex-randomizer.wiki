@@ -1,4 +1,4 @@
-Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes. If we say a change does not apply to "Reduced Rando modes" that means Zero Rando, Rando Lite, and Rando Medium.
+Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes. If we say a change does not apply to "Reduced Rando modes" that means Zero Rando, Rando Lite, and Rando Medium. If you don't want any of these changes then check out our Zero Changes mode.
 
 # General
 
@@ -99,7 +99,6 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * The freezer door in the Lucky Money Club can now be opened from the security computer.
 * Ensure Jock's key is always in his apartment so you can get out.
 * Hong Kong now has more strict flag checks, so you must actually attend the dragon head meeting in the temple and destroy the UC in order for Jock to appear.
-* Move M08 NYC Street ambush spawns to match pre-GOTY.
 * Jenny's phone number is now in a datacube since it's randomized (but it always ends in a 9 so it rhymes with the song) (Does not apply to Reduced Rando modes)
 * Added the ability to disable the big fan when leaving the ship, and the big fan in below decks
 * Paris now has Le Merchant before the radioactive zone just in case you need a HazMat suit (only if item shuffling is enabled).
