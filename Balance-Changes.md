@@ -83,6 +83,8 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Scrambler grenade will now randomly toggle your augs on or off. Scrambler grenades also work on turrets and cameras now.
 * Gas grenades now deal 2 damage to the player instead of 1. They will not kill you, but they will bring your torso down to 1 health.
 * The sniper had a much longer cooldown than animation, especially on a bad seed, so we made it reload after every shot to reduce confusion.
+* Both shotguns are slightly buffed.
+* Assault rifle does 4 damage instead of 3, which gives it a better range for being randomized (50% up to 150% by default).
 
 # Levels
 
