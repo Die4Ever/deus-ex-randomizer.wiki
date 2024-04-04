@@ -17,6 +17,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
   * Red lasers act as an alarm when triggered
   * Blue lasers will only trigger something else
     * Some blue lasers that open doors have been fixed to not retrigger and close the doors.
+* Chairs have had their colission lowered so you could stand on them or use them for stacking.
 
 # Items
 
@@ -47,6 +48,7 @@ Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply fo
 * Anna will no longer trigger your grenades in the 747 while she's allied with you.
 * NPCs will now factor in their damage resistances when determining if a projectile is dangerous (no more fire extinguisher cheese against Gunther)
 * Increased running speed for Maggie Chow and Tiffany Savage.
+* Enemies with shields can now get their shields disabled from EMPs, so you can hurt them with damage types they were previously resistant to.
 
 # Skills
 
