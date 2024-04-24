@@ -1,4 +1,4 @@
-Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes. If we say a change does not apply to "Reduced Rando modes" that means Zero Rando, Rando Lite, and Rando Medium. If you don't want any of these changes then check out our Zero Changes mode.
+Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes. If we say a change does not apply to "Reduced Rando modes" that means Zero Rando, Rando Lite, and Rando Medium. If you don't want any of these changes then check out our DXRVanillaFixer aka "Zero Changes mode".
 
 # General
 
