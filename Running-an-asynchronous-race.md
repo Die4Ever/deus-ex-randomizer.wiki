@@ -28,6 +28,6 @@ Steps:
     * Send commentary audio file(s) to video editor
 5. Video editor put commentary audio on video, with proper alignment
 6. Video editor upload to YouTube
-    * I recommend a scheduled Premier, so people can watch together and chat
+    * I recommend a scheduled Premier, so people can watch together and chat, but Premiers only support up to 1080p :(
 
 Example: https://www.youtube.com/watch?v=dC07bJ_O020
