@@ -30,3 +30,6 @@ You start with LAMs, Gas Grenades, Scrambler Grenades, and EMP Grenades.  All we
 
 # Freeman Mode
 You start with a crowbar.  All weapons are banned except for the crowbar.
+
+# Explosives Only
+You start with a GEP Gun. The only weapons allowed are the GEP Gun, grenades, LAWs and the assault rifle with with 20mm HE ammo. There is a random chance of grenades, LAWs and explosive ammo spawning on the ground.
