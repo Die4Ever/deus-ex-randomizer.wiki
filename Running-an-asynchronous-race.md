@@ -21,7 +21,7 @@ Steps:
     * Sync up their starting times
     * May also add info below the game screens, such as the current skill choices and skill strengths (we may eventually have a tool to make this easier)
     * Share output video file with commentators
-    * I recommend using [Kdenlive](https://kdenlive.org), it's free and cross-platform
+    * I recommend using [Kdenlive](https://kdenlive.org), it's free and cross-platform. This might also be good https://www.olivevideoeditor.org/
 4. Commentators do a PRIVATE Discord call to record audio
     * Commentators can record their own mic audio locally, or record the whole Discord call
     * Playback the preview video received from the video editor together at the same time
