@@ -41,3 +41,31 @@ The security computer that can open the main blast doors of Area 51 has been ran
 
 ### Supply Shed
 ![](images/15_BlastDoor/SupplyShed.png)
+
+
+# Final Goals
+The prerequisites for the three possible endings have been shuffled amongst their respective locations in the final area of Area 51.  Those being:
+
+* Aquinas Substation Computer (To open the door to the Aquinas Router to do the Helios ending)
+* Coolant Deactivation Button (To make the reactors unstable for the Tong ending)
+* Blue Fusion Reactor Keypads (To deactivate Bob Page's shielding for the Illuminati ending)
+
+All of these are shuffled amongst their vanilla locations.
+
+### Aquinas Substation Computer
+![](images/15_FinalGoals/HeliosComputer.png)
+
+### Coolant Deactivation Button
+![](images/15_FinalGoals/CoolantSwitch.png)
+
+### Blue Fusion Keypad 1
+![](images/15_FinalGoals/BlueFusion1.png)
+
+### Blue Fusion Keypad 2
+![](images/15_FinalGoals/BlueFusion2.png)
+
+### Blue Fusion Keypad 3
+![](images/15_FinalGoals/BlueFusion3.png)
+
+### Blue Fusion Keypad 4
+![](images/15_FinalGoals/BlueFusion4.png)
