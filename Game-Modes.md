@@ -1,29 +1,67 @@
 The Randomizer includes multiple game modes which can be selected from the New Game screen.
 
 # Normal Randomizer
-The totally normal Randomizer experience
+The totally normal Randomizer experience.
 
 # Entrance Randomization
 The normal Randomizer, except every level transition is now shuffled to take you to a different level transition compared to normal.  For more information, [look here](https://github.com/Die4Ever/deus-ex-randomizer/wiki/Entrance-Randomizer).
 
-# Horde Mode
-Try to survive against waves of enemies in the Cathedral, with items spawning between waves.
-
-# Randomizer Lite
-The randomizer, except not quite as much stuff has been randomized.
-
-# Zero Rando
-As close to vanilla as possible, with Randomizer quality of life improvements and extra functionality (like Bingo or Crowd Control)
-
-# Serious Sam Mode
-The Randomizer experience, except enemy quantities have been cranked up, damage multipliers are decreased, and maximum health has been increased
-
-# Speedrun Mode
-Randomizer, optimized for a slightly more consistent speedrun experience
-
 # WaltonWare
-The randomizer optimized for extremely short bingo games.  You will start on a random map, you'll instantly win after completing one bingo line, all bingo goals should be completable within 1 mission, all bingo goals are scaled down so they only need to be done once, and there are 5 free spaces (so all lines only require 4 goals)
+
+[WaltonWare Trailer](https://www.youtube.com/watch?v=XjTGcj8wmoM&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1)
+
+<a href="https://www.youtube.com/watch?v=XjTGcj8wmoM&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1" target="_blank">
+<img src="https://github.com/Die4Ever/deus-ex-randomizer/assets/30947252/25e46939-3694-40f9-beec-20196183fcfd" alt="WaltonWare Trailer" width="500"/></a>
+
+The randomizer optimized for extremely short bingo games.  You will start on a random map, you'll instantly win after completing one bingo line, all bingo goals should be completable within 1 mission, all bingo goals are scaled down so they only need to be done once, and there are 5 free spaces (so all lines only require 4 goals).
 
 # WaltonWare Entrance Rando
 Both game modes combined for extra craziness!
 
+# Randomizer Lite
+The randomizer, except not as much stuff has been randomized. Mostly retains immersion and objects are where you would expect them to be.
+
+# Randomizer Medium
+Similar to Randomizer Lite but with many more randomization features enabled by default. Remember you can tweak the settings in the Advanced menu to play with any randomization level you want.
+
+# Zero Rando
+As close to vanilla as possible, with Randomizer quality of life improvements and extra functionality (like Bingo or Crowd Control).
+
+# Zero Rando Plus
+Same as Zero Rando, but with more of our [[Balance Changes]] included, such as hacking computers costing energy.
+
+# Serious Sam Mode
+The Randomizer experience, except enemy quantities have been cranked up, damage multipliers are decreased, and maximum health has been increased.
+
+# Speedrun Mode
+Randomizer, optimized for a slightly more consistent speedrun experience with fewer resets. Also enables the built-in timer with splits view!
+
+# Horde Mode
+Try to survive against waves of enemies in the Cathedral, with items spawning between waves.
+
+# Halloween Modes
+
+[Halloween Trailer](https://www.youtube.com/watch?v=FbzNkWJXZ1o&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1)
+
+<a href="https://www.youtube.com/watch?v=FbzNkWJXZ1o&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1" target="_blank">
+<img src="https://github.com/user-attachments/assets/d92bea02-55a3-462d-ac5f-45e3d56a7497" alt="Halloween Trailer" width="500"/></a>
+
+### There are multiple varietes of Halloween modes, that all have the same additions on the above game modes.
+
+- Halloween Mode (based on Normal Randomizer mode)
+- WaltonWare Halloween
+- Zombies Horde Mode
+- Halloween Entrance Randomization
+- WaltonWare Halloween Entrance Rando
+
+### The Halloween additions are:
+- Limited and Fixed saves (you need a Memory Containment Unit to save, and you must save at a computer), see: [[Save Behaviors]] (not available in Horde Mode)
+- Mr. H is immortal but you can hurt him to make him run away for a bit.
+- Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu).
+- You start with Run Silent instead of Speed aug (optional in Advanced settings).
+- You need to loot your Halloween costumes.
+- Halloween cosmetics: Jack 'o' Lanterns, and spiderwebs!
+
+## See Also:
+- [[Loadouts]]
+- [[Save Behaviors]]

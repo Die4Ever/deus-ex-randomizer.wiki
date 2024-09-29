@@ -1,9 +1,9 @@
 ## Welcome to the Deus Ex Randomizer wiki!
 
 - ### [[Goal Randomization]]
-- ### [[Installation Instructions and performance tweaks]]
 - [Releases Page](https://github.com/Die4Ever/deus-ex-randomizer/releases)
 - [Readme](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/README.md#deus-ex-randomizer)
+- [[Installation Instructions and performance tweaks]]
 - [[Balance Changes]]
 - [[Characters]]
 - [[Death Markers]]
@@ -14,6 +14,7 @@
 - [[Key Randomization]]
 - [[Game Modes]]
 - [[Loadouts]]
+- [[Save Behaviors]]
 
 [See a list of hints and tips here](https://github.com/Die4Ever/deus-ex-randomizer/blob/master/DXRModules/DeusEx/Classes/DXRHints.uc#L22)
 
