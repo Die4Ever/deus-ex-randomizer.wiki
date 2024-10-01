@@ -60,6 +60,7 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 - Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu).
 - You start with Run Silent instead of Speed aug (optional in Advanced settings).
 - You need to loot your Halloween costumes. (clothes looting option in Advanced)
+- Light aug level 1 is dim (like in vanilla) and costs more energy. Upgrade to level 2 to make it brighter and remove the energy cost!
 - Halloween cosmetics: Jack 'o' Lanterns, and spiderwebs!
 
 ## See Also:
