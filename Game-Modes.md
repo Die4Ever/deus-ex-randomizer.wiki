@@ -18,17 +18,23 @@ The randomizer optimized for extremely short bingo games.  You will start on a r
 # WaltonWare Entrance Rando
 Both game modes combined for extra craziness!
 
+# Zero Rando
+
+[Zero Rando and Randomizer Lite trailer](https://www.youtube.com/watch?v=ksoj1QMoGIc&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1)
+
+<a href="https://www.youtube.com/watch?v=ksoj1QMoGIc&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1" target="_blank">
+<img src="https://img.youtube.com/vi/ksoj1QMoGIc/maxresdefault.jpg" alt="Deus Ex Randomizer But You Don't Want A Randomizer" width="500"/></a>
+
+As close to vanilla as possible, with Randomizer quality of life improvements and extra functionality (like Bingo or Crowd Control).
+
+# Zero Rando Plus
+Same as Zero Rando, but with more of our [[Balance Changes]] included, such as hacking computers costing energy.
+
 # Randomizer Lite
 The randomizer, except not as much stuff has been randomized. Mostly retains immersion and objects are where you would expect them to be.
 
 # Randomizer Medium
 Similar to Randomizer Lite but with many more randomization features enabled by default. Remember you can tweak the settings in the Advanced menu to play with any randomization level you want.
-
-# Zero Rando
-As close to vanilla as possible, with Randomizer quality of life improvements and extra functionality (like Bingo or Crowd Control).
-
-# Zero Rando Plus
-Same as Zero Rando, but with more of our [[Balance Changes]] included, such as hacking computers costing energy.
 
 # Serious Sam Mode
 The Randomizer experience, except enemy quantities have been cranked up, damage multipliers are decreased, and maximum health has been increased.
