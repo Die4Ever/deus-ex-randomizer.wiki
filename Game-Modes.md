@@ -63,7 +63,7 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 ### The Halloween additions are:
 - Limited and Fixed saves (you need a Memory Containment Unit to save, and you must save at a computer), see: [[Save Behaviors]] (not available in Horde Mode)
 - Mr. H is immortal but you can hurt him to make him run away for a bit.
-- Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu).
+- Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu) (hint: gib the bodies).
 - You start with Run Silent instead of Speed aug (optional in Advanced settings).
 - You need to loot your Halloween costumes. (clothes looting option in Advanced)
 - Light aug level 1 is dim (like in vanilla) and costs more energy. Upgrade to level 2 to make it brighter and remove the energy cost!
