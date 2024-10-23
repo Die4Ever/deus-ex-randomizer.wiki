@@ -61,8 +61,8 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 - WaltonWare Halloween Entrance Rando
 
 ### The Halloween additions are:
-- Limited and Fixed saves (you need a Memory Containment Unit to save, and you must save at a computer), see: [[Save Behaviors]] (not available in Horde Mode)
-  - We've seen some confusion with Limited Fixed Saves. When you have an MCU in your inventory (or 2 for the new Extreme version) you only need to have the box highlight on the computer and then you can use the normal Save Game menu or Quicksave button. The only freebie autosave you get is at the very start of the game. Make sure to save before going to Battery Park! Remember that if you die not all is lost, because you now have a better plan!
+- Limited and Fixed saves (you need a Memory Containment Unit to save, and you must save near a computer), see: [[Save Behaviors]] (not available in Horde Mode)
+  - We've seen some confusion with Limited Fixed Saves. When you have a Memory Containment Unit in your inventory (or 2 for the new Extreme version) you only need to have the box highlight on the computer and then you can use the normal Save Game menu or Quicksave button. The only freebie autosave you get is at the very start of the game. Make sure to save before going to Battery Park! Remember that if you die not all is lost, because you now have a better plan!
 - Mr. H is immortal but you can hurt him to make him run away for a bit.
 - Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu) (hint: destroy the bodies).
 - You start with Run Silent instead of Speed aug (optional in Advanced settings).
