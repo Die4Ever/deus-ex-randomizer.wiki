@@ -18,6 +18,9 @@ The randomizer optimized for extremely short bingo games.  You will start on a r
 # WaltonWare Entrance Rando
 Both game modes combined for extra craziness!
 
+# Mr. Page's Mean Bingo Machine
+A new mode where you play through the whole game, but must complete a set number of bingo lines before being allowed to progress to the next mission. Once you get to the next mission, you are given a new bingo board!
+
 # Zero Rando
 
 [Zero Rando and Randomizer Lite trailer](https://www.youtube.com/watch?v=ksoj1QMoGIc&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1)
