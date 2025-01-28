@@ -31,7 +31,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 # Items
 
 * Wearable items (hazmat suits, ballistic armor, thermoptic camo, rebreathers, and tech googles) <sup>**1**</sup>
-  * Their inventory space is immediately freed when used. <sup>**1**</sup>
+  * Their inventory space is immediately freed when used. <sup>**2**</sup>
   * The hum sound is quieter. <sup>**1**</sup>
   * Fixed timer rounding issues. <sup>**1**</sup>
 * Tech Goggles are greatly buffed and can see through walls. Their strength is the same as Vision Enhancement augmentation level 2, which is 20 feet. They also last longer. <sup>**2**</sup>
@@ -67,14 +67,14 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 # Skills
 
 * Hacking computers now uses 5 bioelectric energy per second. <sup>**2**</sup>
-* Slightly reduced the hacking speed for Advanced and slightly increased the hacking speed for Master. <sup>**1**</sup>
+* Slightly reduced the hacking speed for Advanced and slightly increased the hacking speed for Master. <sup>**2**</sup>
 * Increased the skill cost for Trained Computers. <sup>**2**</sup>
-* Fire extinguishers now stack in your inventory, and the Environmental skill allows you to carry more. <sup>**1**</sup>
+* Fire extinguishers now stack in your inventory, and the Environmental skill allows you to carry more. <sup>**2**</sup>
 * The swimming, enviro, and demolition skills are slightly cheaper. <sup>**2**</sup>
 * Hazmat suits also help against fire, electricity, and explosions. <sup>**1**</sup>
 * Enviro skill now gives a little passive damage resistance for the same damage types as Hazmat suits. <sup>**2**</sup>
-* Demolition skill allows you to carry more grenades at once, increases damage and range for your grenade traps, speeds up your arming time for grenade traps, speeds up your fuse time for your thrown grenades, and gives you more time to defuse enemy grenade traps. <sup>**1**</sup>
-* Heavy Weapon skill (from 100% to 160%) linearly increases movement speed with heavy weapons instead of only increasing it at the 150% cutoff. Microfibral Muscle also helps with movement speed with heavy weapons. <sup>**1**</sup>
+* Demolition skill allows you to carry more grenades at once, increases damage and range for your grenade traps, speeds up your arming time for grenade traps, speeds up your fuse time for your thrown grenades, and gives you more time to defuse enemy grenade traps. <sup>**2**</sup>
+* Heavy Weapon skill (from 100% to 160%) linearly increases movement speed with heavy weapons instead of only increasing it at the 150% cutoff. Microfibral Muscle also helps with movement speed with heavy weapons. <sup>**2**</sup>
 
 # Augmentations
 
