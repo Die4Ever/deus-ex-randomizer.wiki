@@ -3,6 +3,9 @@ The Randomizer includes multiple game modes which can be selected from the New G
 # Normal Randomizer
 The totally normal Randomizer experience.
 
+# Full Randomizer
+This also enables randomization of starting locations and goal locations. As well as a few other more punishing settings, such as reduced ammo, and additional turrets.
+
 # Entrance Randomization
 The normal Randomizer, except every level transition is now shuffled to take you to a different level transition compared to normal.  For more information, [look here](https://github.com/Die4Ever/deus-ex-randomizer/wiki/Entrance-Randomizer).
 
