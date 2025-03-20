@@ -1,10 +1,10 @@
 The Randomizer includes multiple game modes which can be selected from the New Game screen.
 
 # Normal Randomizer
-The totally normal Randomizer experience.
+The totally normal Randomizer experience. Randomizes the costs and strengths of skills, and the strengths of augmentations. Shuffles locations of items/datacubes/nanokeys/crates/enemies. Randomizes passwords. Also randomizes which maps medical bots and repair bots are in, and much more!
 
 # Full Randomizer
-This also enables randomization of starting locations and goal locations. As well as a few other more punishing settings, such as reduced ammo, and additional turrets.
+The next step after completing Normal Randomizer. Also adds randomized goal locations and start locations, randomized auto turrets, reduced ammo, and more randomization in general.
 
 # Entrance Randomization
 The normal Randomizer, except every level transition is now shuffled to take you to a different level transition compared to normal.  For more information, [look here](https://github.com/Die4Ever/deus-ex-randomizer/wiki/Entrance-Randomizer).
