@@ -1,3 +1,5 @@
+If you're having trouble with D3D10 on Windows (typically it will revert to software rendering, which limits your resolution and performance, and causes objects to warp and draw on top of each other incorrectly), you probably need to install [vc_redist 17](https://aka.ms/vs/17/release/vc_redist.x64.exe) or [vc_redist 10](http://download.microsoft.com/download/C/6/D/C6D0FD4E-9E53-4897-9B91-836EBA2AACD3/vcredist_x86.exe). Otherwise use D3D9 or OpenGL (and check the Rando ➜ Visuals menu for Brightness Boost).
+
 When editing config files, lines that start with a semicolon (`;`) are ignored.
 
 For downloads or to read patch notes go to [the Releases page](https://github.com/Die4Ever/deus-ex-randomizer/releases) and look in the "Assets" section at the bottom of each release for downloads.
