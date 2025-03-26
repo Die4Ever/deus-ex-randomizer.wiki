@@ -1,4 +1,4 @@
-If you're having trouble with D3D10 on Windows (typically it will revert to software rendering, which limits your resolution and performance, and **causes objects to warp and draw on top of each other incorrectly**), you probably need to install [vc_redist 2010](http://download.microsoft.com/download/C/6/D/C6D0FD4E-9E53-4897-9B91-836EBA2AACD3/vcredist_x86.exe). Otherwise use D3D9 or OpenGL (and check the Rando ➜ Visuals menu for Brightness Boost).
+If you're having trouble with D3D10 on Windows (typically it will revert to software rendering, which limits your resolution and performance, and **causes objects to warp and draw on top of each other incorrectly**), you probably need to install [vc_redist 2010](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe). Otherwise use D3D9 or OpenGL (and check the Rando ➜ Visuals menu for Brightness Boost).
 
 When editing config files, lines that start with a semicolon (`;`) are ignored.
 
