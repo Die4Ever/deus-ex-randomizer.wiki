@@ -1,4 +1,4 @@
-If you're experiencing objects warping and drawing on top of each other incorrectly when using the D3D10 renderer, you need to install an x86 Visual C++ Redistributable package, which you can get [from Microsoft here](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe). Alternatively, you can use the D3D9 or OpenGL renderer (and check the Rando ➜ Visuals menu for Brightness Boost).
+If you're experiencing objects warping and drawing on top of each other incorrectly when using the D3D10 renderer, you need to install the 2010 x86 Visual C++ Redistributable package, which you can get [from Microsoft here](https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe). Alternatively, you can use the D3D9 or OpenGL renderer (and check the Rando ➜ Visuals menu for Brightness Boost).
 
 When editing config files, lines that start with a semicolon (`;`) are ignored.
 
