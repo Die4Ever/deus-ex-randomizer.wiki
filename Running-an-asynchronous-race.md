@@ -21,13 +21,14 @@ Steps:
     * Sync up their starting times
     * May also add info below the game screens, such as the current skill choices and skill strengths (we may eventually have a tool to make this easier)
     * Share output video file with commentators
-    * I recommend using [Kdenlive](https://kdenlive.org), it's free and cross-platform. This might also be good https://www.olivevideoeditor.org/
+    * I recommend using [Kdenlive](https://kdenlive.org), it's free and cross-platform.
 4. Commentators do a PRIVATE Discord call to record audio
     * Commentators can record their own mic audio locally, or record the whole Discord call
     * Playback the preview video received from the video editor together at the same time
     * Send commentary audio file(s) to video editor
 5. Video editor put commentary audio on video, with proper alignment
 6. Video editor upload to YouTube
-    * I recommend a scheduled Premier, so people can watch together and chat, but Premiers only support up to 1080p :(
+    * I recommend setting it as Unlisted and playing it in https://sync-tube.de/room/tnGc2GUj so people can watch together and chat
+    * A YouTube Premier also works ok with chat, but it maxes out at 1080p
 
 Example: https://www.youtube.com/watch?v=dC07bJ_O020
