@@ -152,7 +152,8 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Made VersaLife Labs 1 elevator doors breakable because they can get stuck otherwise. <sup>**1**</sup>
 * Added an alarm panel to the overlooking office in the VersaLife Level 1 Labs map. <sup>**1**</sup>
 * Hong Kong has more strict flag checks, so you must actually attend the Dragon Head meeting in the temple and destroy the UC in order for Jock to appear and take you to the next mission. <sup>**1**</sup>
-* Moved the laser triggers in the sewers in the final visit to Hell's Kitchen up a little bit so they are at the same height as other missions, letting you crouch under them. <sup>**1**</sup>
+* Moved the laser triggers in the sewers in the later visits to Hell's Kitchen up a little bit so they are at the same height as the first visit, letting you crouch under them. <sup>**2**</sup>
+* Fixes for Ford Schick. <sup>**1**</sup>
 * Fixed an exploit in the final visit to Hell's Kitchen that let you avoid the MJ12 spawn trigger. <sup>**1**</sup>
 * Fixed issue with raiding enemies during the final visit to Hell's Kitchen having omnipotent knowledge of where the player is despite stealth or camo. (Can be disabled) <sup>**2**</sup>
 * Jenny's phone number is now in a datacube since it's randomized (but it always ends in a 9 so it rhymes with the song).

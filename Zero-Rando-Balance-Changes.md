@@ -48,7 +48,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Made VersaLife Labs 1 elevator doors breakable because they can get stuck otherwise.
 * Added an alarm panel to the overlooking office in the VersaLife Level 1 Labs map.
 * Hong Kong has more strict flag checks, so you must actually attend the Dragon Head meeting in the temple and destroy the UC in order for Jock to appear and take you to the next mission.
-* Moved the laser triggers in the sewers in the final visit to Hell's Kitchen up a little bit so they are at the same height as other missions, letting you crouch under them.
+* Fixes for Ford Schick.
 * Fixed an exploit in the final visit to Hell's Kitchen that let you avoid the MJ12 spawn trigger.
 * The large fans in the superfreighter mission (the one in the roof entrance and the one below decks) can be disabled.
 * The Silo map slide has reduced friction.
