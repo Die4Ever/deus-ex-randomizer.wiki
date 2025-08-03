@@ -1,6 +1,6 @@
 Balance changes are mostly only in Vanilla and Lay D Denton, and do not apply for the other mods since they bring their own balance changes. Most of these can be toggled in the Rando->Gameplay menu, but the options default to "According to Game Mode".
 
-<sup>**1**</sup> The change applies to all modes including Zero Rando by default.
+<sup>**1**</sup> The change applies to all modes including Zero Rando by default. If you just want to read these, go to [[Zero Rando Balance Changes]].
 
 <sup>**2**</sup> The change does not apply to Zero Rando, but does apply to Zero Rando Plus, Rando Lite, and Rando Medium, along with all other modes by default.
 
@@ -15,9 +15,9 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * The large and medium metal crates are destructible, with 500 hp. <sup>**2**</sup>
 * Gibbed enemies drop all of their items. <sup>**2**</sup>
 * Water fountains and water coolers are buffed so you can heal way faster. <sup>**2**</sup>
-* Explosive barrels do more damage. This helps for Stick With the Prod modes, and for blowing up the weld points in the superfreighter. <sup>**1**</sup>
-* Security Computers can no longer be used from a large distance. They must stay within highlight range (9 feet). <sup>**1**</sup>
-* We allow saving during infolinks! <sup>**1**</sup>
+* Explosive barrels do more damage. This helps for Stick With the Prod modes, and for blowing up the weld points in the superfreighter. <sup>**2**</sup>
+* Security Computers can no longer be used from a large distance. They must stay within highlight range (9 feet). Their opening animation is twice as fast to compensate. <sup>**2**</sup>
+* We allow saving during infolinks! <sup>**2**</sup>
 * Lasers now have more consistent behavior: <sup>**2**</sup>
   * Lasers are now triggered by anything except NPCs/enemies, preventing the cheese of using a grenade or other object to block the lasers and safely walk past. <sup>**2**</sup>
   * Red lasers act as an alarm when triggered. <sup>**2**</sup>
@@ -27,6 +27,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Chairs have had their colission height lowered so you could stand on them or use them for stacking, like in real life. <sup>**2**</sup>
 * Animals can be knocked unconscious. <sup>**1**</sup>
 * Autoturret firing rate has been made consistent, with the small ones firing at half the rate of full sized turrets. <sup>**2**</sup>
+* Black vans and some wrecked cars now block AI vision so you can hide behind them. <sup>**1**</sup>
 
 # Items
 
@@ -37,10 +38,11 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Tech Goggles are greatly buffed and can see through walls. Their strength is the same as Vision Enhancement augmentation level 2, which is 20 feet. They also last longer. <sup>**2**</sup>
 * Nanokeys and datacubes emit a blue glow so they aren't as annoyingly hidden. (Only when they are shuffled.)
 * Medkits and Medbots now do somewhat balanced healing, so your arms and legs aren't ignored. <sup>**1**</sup>
-* Alcohol now gives 1 health to any dead legs before healing anything else, and gives a small amount of energy. <sup>**2**</sup>
-* Wine now gives 3 health and 1 energy. (Does not give energy in Zero Rando mode)
-* Forty now gives 2 health and 1 energy. (Does not give energy in Zero Rando mode)
-* Liquor now gives 2 health and 2 energy. (Does not give energy in Zero Rando mode)
+* Alcohol <sup>**2**</sup>
+  * Now gives 1 health to any dead legs before healing anything else, and gives a small amount of energy. <sup>**2**</sup>
+  * Wine now gives 3 health and 1 energy. <sup>**2**</sup>
+  * Forty now gives 2 health and 1 energy. <sup>**2**</sup>
+  * Liquor now gives 2 health and 2 energy. <sup>**2**</sup>
 * Flares are a bit brighter and no longer get extinguished when falling into water <sup>**1**</sup>
 
 # Enemies
@@ -62,7 +64,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * NPCs factor in their damage resistances when determining if a projectile is dangerous. (No more fire extinguisher cheese against Gunther.) <sup>**1**</sup>
 * Increased running speed for Maggie Chow and Tiffany Savage. <sup>**1**</sup>
 * Enemies with shields can get it disabled by EMP attacks, so you can deal full damage to them with damage types they were previously resistant to. <sup>**2**</sup>
-* Some bosses are slightly more aggressive. <sup>**1**</sup>
+* Some bosses are more likely to start fighting if you shoot them before talking to them. <sup>**1**</sup>
 
 # Skills
 
@@ -71,7 +73,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Increased the skill cost for Trained Computers. <sup>**2**</sup>
 * Fire extinguishers now stack in your inventory, and the Environmental skill allows you to carry more. <sup>**2**</sup>
 * The swimming, enviro, and demolition skills are slightly cheaper. <sup>**2**</sup>
-* Hazmat suits also help against fire, electricity, and explosions. <sup>**1**</sup>
+* Hazmat suits also help against fire, electricity, and explosions, but not poison. <sup>**2**</sup>
 * Enviro skill now gives a little passive damage resistance for the same damage types as Hazmat suits. <sup>**2**</sup>
 * Demolition skill allows you to carry more grenades at once, increases damage and range for your grenade traps, speeds up your arming time for grenade traps, speeds up your fuse time for your thrown grenades, and gives you more time to defuse enemy grenade traps. <sup>**2**</sup>
 * Heavy Weapon skill (from 100% to 160%) linearly increases movement speed with heavy weapons instead of only increasing it at the 150% cutoff. Microfibral Muscle also helps with movement speed with heavy weapons. <sup>**2**</sup>
@@ -101,10 +103,13 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 
 # Weapons
 
+* Stun Prod has fixed accuracy and range. <sup>**1**</sup>
+* The baton head damage has been fixed. <sup>**1**</sup>
 * Dragon's Tooth Sword now does 24x1 damage instead of 20x5 in vanilla, but if you aim for the head you can still kill most enemies in 1 hit. <sup>**2**</sup>
-* Sniper rifles no longer have almost perfect accuracy when not using their scope. <sup>**1**</sup>
+* Sniper rifles no longer have perfect accuracy when not using their scope. <sup>**1**</sup>
 * Throwing knives' speed and range increase with Low Tech skill. <sup>**2**</sup>
 * Flare darts now set enemies on fire for 3 seconds. <sup>**2**</sup>
+* Plain darts have a base damage of 17 instead of 15. <sup>**2**</sup>
 * Assault rifles have a base damage of 4 instead of 3, which gives it a better range for being randomized (50% up to 150% by default). <sup>**2**</sup>
 * Pistols have a base damage of 12 instead of 14. <sup>**2**</sup>
 * Stealth Pistols have a base damage of 9 instead of 8. <sup>**2**</sup>
@@ -114,18 +119,19 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Laser sight mods can be applied to crossbows and plasma rifles. <sup>**1**</sup>
 * Fixed a quick scope exploit. Scope view now has a very slight instant shake. <sup>**1**</sup>
 * The PS20 has been upgraded to the PS40 and does significantly more damage. <sup>**2**</sup>
+* PS20 does 25 damage as the vanilla description implied. <sup>**1**</sup>
 * PS20s and PS40s get thrown away more quickly after being fired. <sup>**2**</sup>
 * Plasma rifles do 18 damage instead of 8 and have a reduced blast radius (this brings it closer to the pre-GOTY damage value, and makes the weapon worth using). <sup>**1**</sup>
 * Robots have reduced resistance to plasma damage. <sup>**2**</sup>
 * EMP grenades and spy drone attacks now disable enemy shields (MJ12 Commandos, Gunther, etc). This causes them to take full damage from damage types like plasma, fire, the prod, and tranquilizer darts. Maybe now you'll have a chance in Stick With the Prod Plus mode? <sup>**2**</sup>
 * Scrambler grenades randomly toggle your augs on or off. They also work on turrets and cameras. <sup>**2**</sup>
-* Gas grenades deal 2 damage to the player instead of 1. They will not kill you, but they will bring your torso health down to 1. <sup>**2**</sup>
+* Gas grenades deal 2 damage to the player instead of 1. They will not kill you, but they will bring your torso health down to 1. The clouds fade slightly faster than vanilla. <sup>**2**</sup>
 * The sniper had a much longer cooldown than animation, especially on a bad seed, so we made it reload after every shot to reduce confusion. <sup>**2**</sup>
 * Both shotguns are slightly buffed. <sup>**2**</sup>
 * If you loot a weapon that you already have and you're full on ammo, the remaining ammo will stay on the ground. <sup>**1**</sup>
 * The regular sword has slightly buffed damage and speed. <sup>**2**</sup>
 * The regular sword has slightly buffed range. <sup>**1**</sup>
-* Fixed shooting LAWs through narrow walls. <sup>**1**</sup>
+* Fixed shooting LAWs through narrow walls and windows. <sup>**1**</sup>
 
 # Levels
 
