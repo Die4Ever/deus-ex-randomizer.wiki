@@ -34,7 +34,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Plasma rifles do 18 damage instead of 8 and have a reduced blast radius (this brings it closer to the pre-GOTY damage value, and makes the weapon worth using).
 * PS20 does 25 damage as the vanilla description implied.
 * If you loot a weapon that you already have and you're full on ammo, the remaining ammo will stay on the ground.
-* The regular sword has slightly buffed range.
+* The regular sword no longer has shorter range than the combat knife.
 * Fixed shooting LAWs through narrow walls and windows.
 
 # Levels

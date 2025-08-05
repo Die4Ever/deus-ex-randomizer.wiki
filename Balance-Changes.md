@@ -130,7 +130,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Both shotguns are slightly buffed. <sup>**2**</sup>
 * If you loot a weapon that you already have and you're full on ammo, the remaining ammo will stay on the ground. <sup>**1**</sup>
 * The regular sword has slightly buffed damage and speed. <sup>**2**</sup>
-* The regular sword has slightly buffed range. <sup>**1**</sup>
+* The regular sword no longer has shorter range than the combat knife. <sup>**1**</sup>
 * Fixed shooting LAWs through narrow walls and windows. <sup>**1**</sup>
 
 # Levels
