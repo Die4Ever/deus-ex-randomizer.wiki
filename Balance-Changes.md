@@ -142,7 +142,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * The NYC Airfield mission has a few extra rebreathers, mostly because of Entrance Rando mode. <sup>**2**</sup>
 * Lowered the alarm panel inside the LaGuardia airfield boat house, which was too high up for enemies to use <sup>**1**</sup>
 * NSF HQ made slightly easier by removing many crates and turrets. However, there's a karkian in the basement.
-* Fixed bugs with Paul's survival/death triggers, it now depends on killing all the enemies in the level instead of which exit you take. <sup>**1**</sup>
+* Fixed bugs with Paul's survival/death triggers, it now depends on killing all the enemies in the level instead of which exit you take. <sup>**1**</sup> (Can be disabled by setting Maps Balance Changes option to All Disabled)
   * With balance changes enabled, Paul will be mortal <sup>**2**</sup>
 * The MJ12 jail cabinet not working with Agent Serman's key is fixed. <sup>**1**</sup>
 * Slightly buffed the gas leak in the MJ12 Hong Kong helibase. <sup>**1**</sup>

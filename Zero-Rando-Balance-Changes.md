@@ -42,7 +42,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * The door to the closet in Osgood and Sons in the first visit to Hell's Kitchen was made frobbable so if you find the key you can unlock it, or sometimes lockpick it.
 * Smuggler remembers that he let you in. If you give him the password "bloodshot" then his security bot will not shoot at you.
 * Lowered the alarm panel inside the LaGuardia airfield boat house, which was too high up for enemies to use
-* Fixed bugs with Paul's survival/death triggers, it now depends on killing all the enemies in the level instead of which exit you take.
+* Fixed bugs with Paul's survival/death triggers, it now depends on killing all the enemies in the level instead of which exit you take. (Can be disabled by setting Maps Balance Changes option to All Disabled)
 * The MJ12 jail cabinet not working with Agent Serman's key is fixed.
 * Slightly buffed the gas leak in the MJ12 Hong Kong helibase.
 * Made VersaLife Labs 1 elevator doors breakable because they can get stuck otherwise.
