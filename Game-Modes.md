@@ -58,7 +58,7 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 <a href="https://www.youtube.com/watch?v=FbzNkWJXZ1o&list=PLZIQTa_kwZhBksj7UzcahPiRaHk87fWch&index=1" target="_blank">
 <img src="https://github.com/user-attachments/assets/d92bea02-55a3-462d-ac5f-45e3d56a7497" alt="Halloween Trailer" width="500"/></a>
 
-### There are multiple varietes of Halloween modes, that all have the same additions on the above game modes.
+### There are multiple varieties of Halloween modes that all have the same additions as the above game modes.
 
 - Halloween Mode (based on Normal Randomizer mode)
 - WaltonWare Halloween
@@ -67,9 +67,35 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 - WaltonWare Halloween Entrance Rando
 
 ### The Halloween additions are:
+
+- Stalkers that cannot be permanently killed.
+
+<details>
+<summary>Click to expand spoiler hints for Stalkers</summary>
+
+  - Stalkers cannot be killed permanently, but they can be damaged for temporary relief.  By default there will only be one type in each map.
+  - Mr. H
+    - Mr. H is immortal but you can hurt him to make him run away for a bit.
+  - Weeping Anna
+    - She can only move, attack, or take damage when you aren't looking.
+    - She's fast, faster than you can believe.
+    - Learn to run backwards and always keep her in sight.
+    - You can try to attach a LAM to the floor and look away before it explodes. Or shoot a projectile and turn away quickly. Even tranquilizer darts will work.
+  - Bobby
+    - Little guy with a big knife.
+    - Hangs out in packs but he doesn't have much health.
+    - Once you see him he will stay facing you. When you turn your back he will pull out his knife and attack with all his buddies.
+    - There will also be many unpossessed dolls on each map, even maps with no possessed Bobbys. They still face you because that's a function of the Page Industries toy: "We even turn our heads and blink our eyes."
+    - In default Halloween mode settings, if you see a Mr. H or Weeping Anna this means there cannot also be any possessed Bobbys in the same map.
+    - When he's low on health he will run away and try to find an unpossessed doll to transfer his soul into. The area will briefly go dark when he does this.
+    - You can destroy the unpossessed Bobbys in order to prevent his soul transfer.
+
+</details>
+
+---
+
 - Limited and Fixed saves (you need a Memory Containment Unit to save, and you must save near a computer), see: [[Save Behaviors]] (not available in Horde Mode)
   - We've seen some confusion with Limited Fixed Saves. When you have a Memory Containment Unit in your inventory (or 2 for the new Extreme version) you only need to have the box highlight on the computer and then you can use the normal Save Game menu or Quicksave button. The only freebie autosave you get is at the very start of the game. Make sure to save before going to Battery Park! Sometimes you might want to backtrack to save. Remember that if you die not all is lost, because you now have a better plan!
-- Mr. H is immortal but you can hurt him to make him run away for a bit.
 - Zombies will spawn from dead carcasses after about 20 seconds (adjustable using the "Enemies Respawn Seconds" option in the Advanced menu) (hint: destroy the bodies).
 - You start with Run Silent instead of Speed aug (optional in Advanced settings).
 - You need to loot your Halloween costumes. (clothes looting option in Advanced)
