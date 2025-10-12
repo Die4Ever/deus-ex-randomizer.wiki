@@ -18,9 +18,6 @@ The normal Randomizer, except every level transition is now shuffled to take you
 
 The randomizer optimized for extremely short bingo games.  You will start on a random map, you'll instantly win after completing one bingo line, all bingo goals should be completable within 1 mission, all bingo goals are scaled down so they only need to be done once, and there are 5 free spaces (so all lines only require 4 goals).
 
-# WaltonWare Entrance Rando
-Both game modes combined for extra craziness!
-
 # Mr. Page's Mean Bingo Machine
 A new mode where you play through the whole game, but must complete a set number of bingo lines before being allowed to progress to the next mission. Once you get to the next mission, you are given a new bingo board!
 
@@ -62,9 +59,8 @@ Try to survive against waves of enemies in the Cathedral, with items spawning be
 
 - Halloween Mode (based on Normal Randomizer mode)
 - WaltonWare Halloween
+- Mr. Page's Horryfing Bingo Machine
 - Zombies Horde Mode
-- Halloween Entrance Randomization
-- WaltonWare Halloween Entrance Rando
 
 ### The Halloween additions are:
 
