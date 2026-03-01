@@ -13,3 +13,4 @@
 - [[Game Modes]]
 - [[Loadouts]]
 - [[Save Behaviors]]
+- [[Media Kit]]
