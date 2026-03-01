@@ -1,8 +1,8 @@
 On this page you can find a selection of images and resources that can be used for material related to Deus Ex Randomizer (such as thumbnails for Youtube videos, stream schedules, or stream overlays).
 
-Most images are available in both a PNG and an XCF format (created with GIMP)
-
 # Images
+
+Most images are available in both a PNG and an XCF format (created with GIMP)
 
 ***
 
