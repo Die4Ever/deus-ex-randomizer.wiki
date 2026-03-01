@@ -30,6 +30,18 @@ Created by SilverStrings, based on the original title text above.
 
 ***
 
+### Combined Deus Ex Randomizer Title Text
+
+![Combined Deus Ex Randomizer Text](MediaKit/DXRandoTextCombined.png)
+
+A combined image of the Deus Ex Title Text above and the Randomizer Title Text above.
+
+[Combined Deus Ex Randomizer Text PNG Version](MediaKit/DXRandoTextCombined.png)
+
+[Combined Deus Ex Randomizer Text XCF Version](MediaKit/DXRandoTextCombined.xcf)
+
+***
+
 ### Deus Ex Randomizer Box Art
 
 ![Deus Ex Randomizer Box Art](MediaKit/DXRandoBoxArtThumbnail.png)
