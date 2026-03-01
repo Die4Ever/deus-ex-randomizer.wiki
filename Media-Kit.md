@@ -30,6 +30,18 @@ Created by SilverStrings, based on the original title text above.
 
 ***
 
+### Deus Ex Randomizer Box Art
+
+![Deus Ex Randomizer Box Art](MediaKit/DXRandoBoxArt.png)
+
+Created by TheAstropath, using the original game box art and the Randomizer text created by SilverStrings above.
+
+[Deus Ex Randomizer Box Art PNG Version](MediaKit/DXRandoBoxArt.png)
+
+[Deus Ex Randomizer Box Art XCF Version](MediaKit/DXRandoBoxArt.xcf)
+
+***
+
 ### Mods4Ever Logo
 
 ![Mods4Ever Logo](MediaKit/Mods4EverLogo.png)
