@@ -34,7 +34,7 @@ Created by SilverStrings, based on the original title text above.
 
 ![Deus Ex Randomizer Box Art](MediaKit/DXRandoBoxArtThumbnail.png)
 
-Created by TheAstropath, using the original game box art and the Randomizer text created by SilverStrings above.
+Created by TheAstropath, using the original game box art and the Randomizer text created by SilverStrings above.  Note that the image shown here is not the full resolution image.  Use the links below for the full quality version.
 
 [Deus Ex Randomizer Box Art PNG Version](MediaKit/DXRandoBoxArt.png)
 
