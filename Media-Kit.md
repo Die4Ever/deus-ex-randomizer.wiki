@@ -118,6 +118,10 @@ Created by Die4Ever for use in videos, but can also be used as a Twitch emote.
 
 [Sweating JC PNG Version](MediaKit/JCSweat.png)
 
+[Cleaned Up Sweating JC PNG Version](MediaKit/JCSweatCleanedUp.png)
+
+[Cleaned Up Sweating JC XCF Version](MediaKit/JCSweatCleanedUp.xcf)
+
 ***
 
 # Useful Fonts
