@@ -76,6 +76,10 @@ Created by TheAstropath to promote the WaltonWare bingo game mode.  This logo us
 
 [Full WaltonWare Logo XCF Version](MediaKit/WaltonWareLogoFull.xcf)
 
+[Full WaltonWare Logo, Sharpened, PNG Version](MediaKit/WaltonWareLogoFullSharpened.png)
+
+[Full WaltonWare Logo, Sharpened, XCF Version](MediaKit/WaltonWareLogoFullSharpened.xcf)
+
 ***
 
 ### Small WaltonWare Logo
@@ -87,6 +91,10 @@ Created by TheAstropath from the full WaltonWare logo above.  This version can a
 [Small WaltonWare Logo PNG Version](MediaKit/WaltonWareLogoSmall.png)
 
 [Small WaltonWare Logo XCF Version](MediaKit/WaltonWareLogoSmall.xcf)
+
+[Small WaltonWare Logo, Higher Resolution, Sharpened, PNG Version](MediaKit/WaltonWareLogoSharpened.png)
+
+[Small WaltonWare Logo, Higher Resolution, Sharpened, XCF Version](MediaKit/WaltonWareLogoSharpened.xcf)
 
 ***
 
