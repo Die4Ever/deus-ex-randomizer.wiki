@@ -138,7 +138,7 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * Paul will not give you a weapon on Liberty Island. We felt this just reduced variety because you could always take the same weapon.
 * The door to the closet in Osgood and Sons in the first visit to Hell's Kitchen was made frobbable so if you find the key you can unlock it, or sometimes lockpick it. <sup>**1**</sup>
 * Smuggler remembers that he let you in. If you give him the password "bloodshot" then his security bot will not shoot at you. <sup>**1**</sup>
-* The NYC Warehouse District map is made slightly easier by adding thermoptic camo, ballistic armor, and fire extinguishers. <sup>**2**</sup>
+* The NYC Warehouse District map is made slightly easier by adding thermoptic camo, ballistic armor, and fire extinguishers.
 * The NYC Airfield mission has a few extra rebreathers, mostly because of Entrance Rando mode. <sup>**2**</sup>
 * Lowered the alarm panel inside the LaGuardia airfield boat house, which was too high up for enemies to use <sup>**1**</sup>
 * NSF HQ made slightly easier by removing many crates and turrets. However, there's a karkian in the basement.
@@ -166,4 +166,4 @@ If you don't want any of these changes then check out our [Vanilla Fixer](https:
 * The Silo map slide has reduced friction. <sup>**1**</sup>
 * The Silo map requires you to use the security computer to redirect the missile, and to stop Howard Strong. <sup>**2**</sup>
 * The Area 51 surface map fan shaft route is a bit more difficult to take. <sup>**2**</sup>
-* The Area 51 Sector 4 map is made slightly easier by reducing the rate of enemy spawning by UCs. <sup>**2**</sup>
+* The Area 51 Sector 4 map is made slightly easier by reducing the rate of enemy spawning by UCs.
