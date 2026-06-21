@@ -45,6 +45,9 @@ The Randomizer experience, except enemy quantities have been cranked up, damage 
 # Speedrun Mode
 Randomizer, optimized for a slightly more consistent speedrun experience with fewer resets. Also enables the built-in timer with splits view!
 
+# Speedrun Shuffle
+Speedrun Mode, but also the mission order is shuffled!  You will get a selection of about 3 to 5 missions, targeting a playtime of under 1 hour.  Look at the splits to see which missions you drew, and see if you can beat the par time!
+
 # Horde Mode
 Try to survive against waves of enemies in the Cathedral, with items spawning between waves.
 
